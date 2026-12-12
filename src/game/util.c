@@ -21,3 +21,19 @@ int FUN_003E36B0(MyStruct *p) {
     __asm__ volatile("lw %0, 0x487(%1)" : "=r"(v) : "r"(p));
     return EXT_FUNC_0(v);
 }
+
+int FUN_003E36D4(void *a0) {
+    int v = *(int *)((char *)a0 + 0x14);
+    if ((unsigned)(v - 9) < 115) {
+        extern int FUN_003C112C(int);
+        FUN_003C112C(0);
+    }
+    return 0;
+}
+
+int FUN_0011957C(void);
+int FUN_003D5998(void) {
+    int tmp = FUN_0011957C();
+    if (tmp == 0 || tmp == -408) return 1;
+    return 0;
+}
