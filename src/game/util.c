@@ -10,3 +10,14 @@ extern int EXT_FUNC_0(int arg);
 int FUN_003F1E0C(void) {
     return EXT_FUNC_0(956);
 }
+
+// FUN_003E36B0 - ambil field 0x487 dari struct
+typedef struct __attribute__((packed)) {
+    char pad[0x487];
+    int field_487;
+} MyStruct;
+int FUN_003E36B0(MyStruct *p) {
+    int v;
+    __asm__ volatile("lw %0, 0x487(%1)" : "=r"(v) : "r"(p));
+    return EXT_FUNC_0(v);
+}
