@@ -4,3 +4,9 @@ extern int FUN_0011898C(void);
 int FUN_003CDD64(void) {
     return FUN_0011898C();
 }
+
+// FUN_003F1E0C - wrapper dengan konstanta 956 (0x3BC)
+extern int EXT_FUNC_0(int arg);
+int FUN_003F1E0C(void) {
+    return EXT_FUNC_0(956);
+}
