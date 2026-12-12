@@ -65,3 +65,14 @@ int FUN_003C336C(void) {
     *(int*)0x0D261C |= 0x4000;
     return FUN_0077B4(0, 0);
 }
+
+int FUN_003DC568(void) { FUN_00119994(); return 0; }
+void FUN_003E3F4C(int *a0) { FUN_000011D4(*a0); }
+int *FUN_003EC050(int *a0) { a0[3] = FUN_00003344(a0[4]); return a0; }
+int *FUN_003EC084(int *a0) { a0[3] = FUN_0000368C(a0); return a0; }
+int *FUN_003EC0B0(int *a0) { a0[3] = FUN_00003528(a0); return a0; }
+extern int FUN_00119994(void);
+extern void FUN_000011D4(int);
+extern int FUN_00003344(int);
+extern int FUN_0000368C(int);
+extern int FUN_00003528(int);
