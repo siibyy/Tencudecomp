@@ -1,0 +1,3 @@
+void FUN_003F1DB0(void) { __asm__(".word 0x3C02BF80\n\t.word 0x3442827C\n\t.word 0x8C420000\n\t.word 0x00000000"); } // 3C02BF80 3442827C 8C420000 00000000
+void FUN_003F1DE4(void) { __asm__(".word 0x3C02BF80\n\t.word 0x34428280\n\t.word 0xAC440000\n\t.word 0x00000000"); } // 3C02BF80 34428280 AC440000 00000000
+void FUN_003F1DF8(void) { __asm__(".word 0x3C02BF80\n\t.word 0x34428280\n\t.word 0x8C420000\n\t.word 0x00000000"); } // 3C02BF80 34428280 8C420000 00000000
