@@ -76,3 +76,24 @@ extern void FUN_000011D4(int);
 extern int FUN_00003344(int);
 extern int FUN_0000368C(int);
 extern int FUN_00003528(int);
+
+int *FUN_003EC0DC(int *a0) { a0[3] = FUN_00003630(a0); return a0; }
+int *FUN_003EC108(int *a0) { a0[2] = FUN_00004768(a0[1]); return a0; }
+int *FUN_003EC13C(int *a0) { a0[3] = FUN_00004758(a0); return a0; }
+int *FUN_003EC168(int *a0) { a0[3] = FUN_000037AC(a0[1], a0[2], a0[4], &a0[5]); return a0; }
+int *FUN_003EC1A4(int *a0) { a0[3] = FUN_00003A60(a0[1], a0[2], a0[4]); return a0; }
+int *FUN_003EC1E0(int *a0) { a0[5] = FUN_00003F98(a0[1], a0[2], a0[3], a0[4]); return a0; }
+int *FUN_003EC220(int *a0) { a0[5] = FUN_00004098(a0[1], a0[2], a0[3], a0[4]); return a0; }
+int *FUN_003EC260(int *a0) { a0[5] = FUN_00004184(a0[1], a0[2], a0[3], a0[4]); return a0; }
+int *FUN_003EC2A0(int *a0) { a0[5] = FUN_0000437C(a0[1], a0[2], a0[3], a0[4]); return a0; }
+int *FUN_003EC2E0(int *a0) { a0[5] = FUN_000042BC(a0[1], a0[2], &a0[3]); return a0; }
+extern int FUN_00003630(int*);
+extern int FUN_00004768(int);
+extern int FUN_00004758(int*);
+extern int FUN_000037AC(int,int,int,int*);
+extern int FUN_00003A60(int,int,int);
+extern int FUN_00003F98(int,int,int,int);
+extern int FUN_00004098(int,int,int,int);
+extern int FUN_00004184(int,int,int,int);
+extern int FUN_0000437C(int,int,int,int);
+extern int FUN_000042BC(int,int,int*);
