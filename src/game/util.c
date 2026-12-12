@@ -37,3 +37,31 @@ int FUN_003D5998(void) {
     if (tmp == 0 || tmp == -408) return 1;
     return 0;
 }
+
+extern int FUN_000002E0(int);
+int FUN_003BF78C(int a0) {
+    int r = FUN_000002E0(0x1700);
+    return r & (1 << a0);
+}
+extern int FUN_00106264(void);
+int FUN_003C0EBC(void) {
+    FUN_00106264();
+    return 1;
+}
+extern int FUN_00000058(int,int,int);
+int FUN_003C2314(int a0) {
+    int g = *(int*)0x0D2634;
+    int r = FUN_00000058(g, a0, 0);
+    *(int*)0x0D2624 = r;
+    return r;
+}
+extern int FUN_000001B8(int);
+int FUN_003C321C(void) {
+    *(short*)0x0D2630 |= 4;
+    return FUN_000001B8(*(int*)0x05A5B0);
+}
+extern int FUN_0077B4(int,int);
+int FUN_003C336C(void) {
+    *(int*)0x0D261C |= 0x4000;
+    return FUN_0077B4(0, 0);
+}
