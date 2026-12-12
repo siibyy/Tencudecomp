@@ -1,0 +1,100 @@
+void FUN_00102080(void) { __asm__(".word 0x2C42000A\n\t.word 0x54400003\n\t.word 0x91220002\n\t.word 0x2402FFFE"); } // 2C42000A 54400003 91220002 2402FFFE
+void FUN_00102094(void) { __asm__(".word 0x2C42000A\n\t.word 0x54400003\n\t.word 0x912B0003\n\t.word 0x2402FFFD"); } // 2C42000A 54400003 912B0003 2402FFFD
+void FUN_001020A8(void) { __asm__(".word 0x2D620007\n\t.word 0x14400003\n\t.word 0x3C020047\n\t.word 0x2402FFFC"); } // 2D620007 14400003 3C020047 2402FFFC
+void FUN_00102238(void) { __asm__(".word 0x3C031000\n\t.word 0x3463E060\n\t.word 0x8C620000\n\t.word 0xAC640000"); } // 3C031000 3463E060 8C620000 AC640000
+void FUN_001025F8(void) { __asm__(".word 0x8C820000\n\t.word 0xAC850000\n\t.word 0x00021202\n\t.word 0x30420001"); } // 8C820000 AC850000 00021202 30420001
+unsigned int FUN_00102F78(void) { return 0x10000000; } // TODO w1=24030001 w2=34423000 w4=AC430000
+void FUN_00103F08(void) { __asm__(".word 0xD8A40000\n\t.word 0xD8C50000\n\t.word 0x4BE521A8\n\t.word 0xF8860000"); } // D8A40000 D8C50000 4BE521A8 F8860000
+void FUN_00103FCC(void) { __asm__(".word 0x00000000\n\t.word 0xD8A40000\n\t.word 0x4BE5217D\n\t.word 0xF8850000"); } // 00000000 D8A40000 4BE5217D F8850000
+void FUN_0010B248(void) { __asm__(".word 0x8C820040\n\t.word 0xAC47009C\n\t.word 0xAC450094\n\t.word 0xAC460098"); } // 8C820040 AC47009C AC450094 AC460098
+void FUN_0010B28C(void) { __asm__(".word 0x00000000\n\t.word 0x8C830040\n\t.word 0x8C620004\n\t.word 0x2C420001"); } // 00000000 8C830040 8C620004 2C420001
+void FUN_0010B3FC(void) { __asm__(".word 0x00000000\n\t.word 0x8C820040\n\t.word 0xFC400078\n\t.word 0xAC400070"); } // 00000000 8C820040 FC400078 AC400070
+void FUN_0010B45C(void) { __asm__(".word 0x00000000\n\t.word 0x8C830040\n\t.word 0x8C6200E8\n\t.word 0xAC6500E8"); } // 00000000 8C830040 8C6200E8 AC6500E8
+void FUN_0010B470(void) { __asm__(".word 0x8C830040\n\t.word 0x24020001\n\t.word 0xAC6200F8\n\t.word 0xFC6500F0"); } // 8C830040 24020001 AC6200F8 FC6500F0
+void FUN_0010D718(void) { __asm__(".word 0x24022000\n\t.word 0xFCA00048\n\t.word 0xACA20004\n\t.word 0x0000102D"); } // 24022000 FCA00048 ACA20004 0000102D
+void FUN_0011540C(void) { __asm__(".word 0x00000000\n\t.word 0x2403005A\n\t.word 0x0000000C\n\t.word 0x00000000"); } // 00000000 2403005A 0000000C 00000000
+void FUN_0011553C(void) { __asm__(".word 0x00000000\n\t.word 0x24030055\n\t.word 0x0000000C\n\t.word 0x00000000"); } // 00000000 24030055 0000000C 00000000
+void FUN_00115E14(void) { __asm__(".word 0x00000000\n\t.word 0x24030074\n\t.word 0x0000000C\n\t.word 0x00000000"); } // 00000000 24030074 0000000C 00000000
+void FUN_00115FE4(void) { __asm__(".word 0x00000000\n\t.word 0x2403005A\n\t.word 0x0000000C\n\t.word 0x00000000"); } // 00000000 2403005A 0000000C 00000000
+void FUN_0011788C(void) { __asm__(".word 0x00000000\n\t.word 0x3C030038\n\t.word 0x8C62BCA0\n\t.word 0xAC64BCA0"); } // 00000000 3C030038 8C62BCA0 AC64BCA0
+void FUN_00121B08(void) { __asm__(".word 0x24C6FFFF\n\t.word 0x14C7FFF8\n\t.word 0x24A50001\n\t.word 0x0000102D"); } // 24C6FFFF 14C7FFF8 24A50001 0000102D
+void FUN_001274E4(void) { __asm__(".word 0x2C620002\n\t.word 0x10400003\n\t.word 0x38820004\n\t.word 0x00A0102D"); } // 2C620002 10400003 38820004 00A0102D
+void FUN_001281AC(void) { __asm__(".word 0x2C620002\n\t.word 0x10400003\n\t.word 0x38820004\n\t.word 0x00A0102D"); } // 2C620002 10400003 38820004 00A0102D
+void FUN_00131644(void) {}
+void FUN_00139DE4(void) {}
+void FUN_0013D4E4(void) {}
+void FUN_00143D24(void) {}
+void FUN_00146F34(void) {}
+void FUN_0016E6A0(void) { __asm__(".word 0x8F848FAC\n\t.word 0x3C038000\n\t.word 0x00831824\n\t.word 0x00000000"); } // 8F848FAC 3C038000 00831824 00000000
+void FUN_0018C10C(void) { __asm__(".word 0x00000000\n\t.word 0x24030001\n\t.word 0xA4830036\n\t.word 0x00000000"); } // 00000000 24030001 A4830036 00000000
+void FUN_001F6254(void) {}
+void FUN_001F7718(void) { __asm__(".word 0x00000000\n\t.word 0x00000000\n\t.word 0xAC800330\n\t.word 0x00000000"); } // 00000000 00000000 AC800330 00000000
+void FUN_001F9968(void) { __asm__(".word 0x00000000\n\t.word 0x00000000\n\t.word 0xAC800330\n\t.word 0x00000000"); } // 00000000 00000000 AC800330 00000000
+void FUN_001FBE04(void) {}
+void FUN_00200334(void) {}
+void FUN_00202008(void) { __asm__(".word 0x00000000\n\t.word 0x00000000\n\t.word 0xAC800330\n\t.word 0x00000000"); } // 00000000 00000000 AC800330 00000000
+void FUN_00203DE8(void) { __asm__(".word 0x00000000\n\t.word 0x00000000\n\t.word 0xAC800330\n\t.word 0x00000000"); } // 00000000 00000000 AC800330 00000000
+void FUN_00206284(void) {}
+void FUN_00207B44(void) {}
+void FUN_00222EA4(void) {}
+void FUN_00223CB8(void) { __asm__(".word 0x00000000\n\t.word 0x00000000\n\t.word 0xAF808EC0\n\t.word 0x00000000"); } // 00000000 00000000 AF808EC0 00000000
+void FUN_002242F4(void) {}
+void FUN_00224400(void) { __asm__(".word 0xAF808ED8\n\t.word 0xAF808ED4\n\t.word 0xAF808ECC\n\t.word 0x00000000"); } // AF808ED8 AF808ED4 AF808ECC 00000000
+void FUN_002347A8(void) { __asm__(".word 0x00000000\n\t.word 0x00000000\n\t.word 0xAF808F64\n\t.word 0x00000000"); } // 00000000 00000000 AF808F64 00000000
+void FUN_002349C8(void) { __asm__(".word 0x00000000\n\t.word 0x00000000\n\t.word 0xAF808F60\n\t.word 0x00000000"); } // 00000000 00000000 AF808F60 00000000
+void FUN_002352AC(void) { __asm__(".word 0x00000000\n\t.word 0xA485057E\n\t.word 0xA080055B\n\t.word 0x00000000"); } // 00000000 A485057E A080055B 00000000
+void FUN_0023BEF4(void) {}
+void FUN_002462E4(void) {}
+void FUN_00246C38(void) { __asm__(".word 0x00000000\n\t.word 0x00000000\n\t.word 0x97828FD8\n\t.word 0x00000000"); } // 00000000 00000000 97828FD8 00000000
+void FUN_002502DC(void) { __asm__(".word 0x00000000\n\t.word 0x3C010050\n\t.word 0x80220E61\n\t.word 0x00000000"); } // 00000000 3C010050 80220E61 00000000
+void FUN_0026D7C8(void) { __asm__(".word 0x00000000\n\t.word 0x00000000\n\t.word 0xAC800330\n\t.word 0x00000000"); } // 00000000 00000000 AC800330 00000000
+void FUN_0026F728(void) { __asm__(".word 0x00000000\n\t.word 0x00000000\n\t.word 0xAC800330\n\t.word 0x00000000"); } // 00000000 00000000 AC800330 00000000
+void FUN_0028CABC(void) { __asm__(".word 0x00000000\n\t.word 0xAC8500AC\n\t.word 0xA48000A4\n\t.word 0x00000000"); } // 00000000 AC8500AC A48000A4 00000000
+void FUN_002A5968(void) { __asm__(".word 0x00000000\n\t.word 0x00000000\n\t.word 0x0000102D\n\t.word 0x00000000"); } // 00000000 00000000 0000102D 00000000
+void FUN_002AECF8(void) { __asm__(".word 0x00000000\n\t.word 0x00000000\n\t.word 0x948202F0\n\t.word 0x00000000"); } // 00000000 00000000 948202F0 00000000
+void FUN_002B112C(void) { __asm__(".word 0x00000000\n\t.word 0x8F8392AC\n\t.word 0xA064005E\n\t.word 0x00000000"); } // 00000000 8F8392AC A064005E 00000000
+void FUN_002E3BD8(void) { __asm__(".word 0x00000000\n\t.word 0x00000000\n\t.word 0xA78493C0\n\t.word 0x00000000"); } // 00000000 00000000 A78493C0 00000000
+void FUN_002E54F4(void) {}
+void FUN_002EE41C(void) { __asm__(".word 0x00000000\n\t.word 0x24030001\n\t.word 0xA38393F0\n\t.word 0x00000000"); } // 00000000 24030001 A38393F0 00000000
+void FUN_002F8544(void) {}
+void FUN_002FE21C(void) { __asm__(".word 0x00000000\n\t.word 0x8C8200A8\n\t.word 0xAC8500A8\n\t.word 0x00000000"); } // 00000000 8C8200A8 AC8500A8 00000000
+void FUN_0031FD08(void) { __asm__(".word 0x00000000\n\t.word 0x00000000\n\t.word 0xAC800330\n\t.word 0x00000000"); } // 00000000 00000000 AC800330 00000000
+void FUN_003284BC(void) { __asm__(".word 0x00000000\n\t.word 0x24030003\n\t.word 0xA4830152\n\t.word 0x00000000"); } // 00000000 24030003 A4830152 00000000
+void FUN_0032A72C(void) { __asm__(".word 0x00000000\n\t.word 0x24030001\n\t.word 0xA4830054\n\t.word 0x00000000"); } // 00000000 24030001 A4830054 00000000
+void FUN_00333A9C(void) { __asm__(".word 0x00000000\n\t.word 0x24030001\n\t.word 0xA4830042\n\t.word 0x00000000"); } // 00000000 24030001 A4830042 00000000
+void FUN_0035EDA8(void) { __asm__(".word 0x00000000\n\t.word 0x00000000\n\t.word 0xAC800330\n\t.word 0x00000000"); } // 00000000 00000000 AC800330 00000000
+void FUN_00362724(void) {}
+void FUN_0036BE28(void) { __asm__(".word 0x00000000\n\t.word 0x00000000\n\t.word 0xAC800330\n\t.word 0x00000000"); } // 00000000 00000000 AC800330 00000000
+void FUN_0037A68C(void) { __asm__(".word 0x2CA20006\n\t.word 0x1440FFF9\n\t.word 0x24630008\n\t.word 0x0000102D"); } // 2CA20006 1440FFF9 24630008 0000102D
+void FUN_0037B4C4(void) { __asm__(".word 0x2CA20006\n\t.word 0x1440FFF9\n\t.word 0x24630008\n\t.word 0x0000102D"); } // 2CA20006 1440FFF9 24630008 0000102D
+void FUN_0037B4D8(void) { __asm__(".word 0x00A4202A\n\t.word 0x10800003\n\t.word 0x3C020001\n\t.word 0x00A21025"); } // 00A4202A 10800003 3C020001 00A21025
+void FUN_003C1D70(void) { __asm__(".word 0x00802021\n\t.word 0x3C010005\n\t.word 0xA0249B9D\n\t.word 0x00000000"); } // 00802021 3C010005 A0249B9D 00000000
+void FUN_003E8D5C(void) { __asm__(".word 0x14C20004\n\t.word 0x00000000\n\t.word 0x906200C5\n\t.word 0x00000000"); } // 14C20004 00000000 906200C5 00000000
+void FUN_003E8E94(void) { __asm__(".word 0x14E00004\n\t.word 0x00621021\n\t.word 0x904200D9\n\t.word 0x00000000"); } // 14E00004 00621021 904200D9 00000000
+void FUN_003EA6F4(void) { __asm__(".word 0x0066102A\n\t.word 0x1440FFF6\n\t.word 0x24A50048\n\t.word 0x00001021"); } // 0066102A 1440FFF6 24A50048 00001021
+void FUN_003EAFD0(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C02FFC0\n\t.word 0x34420505"); } // 14800004 00000000 3C02FFC0 34420505
+void FUN_003EAFF0(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C020002\n\t.word 0x3442000A"); } // 14800004 00000000 3C020002 3442000A
+void FUN_003EB138(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C02FFC0\n\t.word 0x34420505"); } // 14800004 00000000 3C02FFC0 34420505
+void FUN_003EB158(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C020002\n\t.word 0x34420014"); } // 14800004 00000000 3C020002 34420014
+void FUN_003EB290(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C02FFC0\n\t.word 0x34420505"); } // 14800004 00000000 3C02FFC0 34420505
+void FUN_003EB2B0(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C020002\n\t.word 0x34420014"); } // 14800004 00000000 3C020002 34420014
+void FUN_003EB47C(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C020002\n\t.word 0x34420014"); } // 14800004 00000000 3C020002 34420014
+void FUN_003EB5B0(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C02FFC0\n\t.word 0x34420505"); } // 14800004 00000000 3C02FFC0 34420505
+void FUN_003EB5D0(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C020002\n\t.word 0x34420014"); } // 14800004 00000000 3C020002 34420014
+void FUN_003EB720(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C02FFC0\n\t.word 0x34420505"); } // 14800004 00000000 3C02FFC0 34420505
+void FUN_003EB740(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C020002\n\t.word 0x34420014"); } // 14800004 00000000 3C020002 34420014
+void FUN_003EB884(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C02FFC0\n\t.word 0x34420505"); } // 14800004 00000000 3C02FFC0 34420505
+void FUN_003EB8A4(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C020002\n\t.word 0x34420014"); } // 14800004 00000000 3C020002 34420014
+void FUN_003EB9E0(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C02FFC0\n\t.word 0x34420505"); } // 14800004 00000000 3C02FFC0 34420505
+void FUN_003EBA00(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C020002\n\t.word 0x34420014"); } // 14800004 00000000 3C020002 34420014
+void FUN_003EBB60(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C02FFC0\n\t.word 0x34420505"); } // 14800004 00000000 3C02FFC0 34420505
+void FUN_003EBB80(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C020002\n\t.word 0x34420014"); } // 14800004 00000000 3C020002 34420014
+void FUN_003EBCE4(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C02FFC0\n\t.word 0x34420505"); } // 14800004 00000000 3C02FFC0 34420505
+void FUN_003EBD04(void) { __asm__(".word 0x14800004\n\t.word 0x00000000\n\t.word 0x3C020002\n\t.word 0x34420014"); } // 14800004 00000000 3C020002 34420014
+unsigned int FUN_003F1C94(void) { return 0xBF800000; } // TODO w1=34428268 w2=8C420000 w4=00000000
+unsigned int FUN_003F1CA8(void) { return 0xBF800000; } // TODO w1=3442826C w2=8C420000 w4=00000000
+unsigned int FUN_003F1D1C(void) { return 0xBF800000; } // TODO w1=34428270 w2=8C420000 w4=00000000
+unsigned int FUN_003F1D60(void) { return 0xBF800000; } // TODO w1=34428274 w2=8C420000 w4=00000000
+unsigned int FUN_003F1D74(void) { return 0xBF800000; } // TODO w1=34428278 w2=AC440000 w4=00000000
+unsigned int FUN_003F1D88(void) { return 0xBF800000; } // TODO w1=34428278 w2=8C420000 w4=00000000
+unsigned int FUN_003F1D9C(void) { return 0xBF800000; } // TODO w1=3442827C w2=AC440000 w4=00000000
