@@ -97,3 +97,28 @@ extern int FUN_00004098(int,int,int,int);
 extern int FUN_00004184(int,int,int,int);
 extern int FUN_0000437C(int,int,int,int);
 extern int FUN_000042BC(int,int,int*);
+
+int FUN_003D5890(int a0) { FUN_000021D0(a0); return FUN_0011940(28); }
+int FUN_003DC66C(void) { FUN_0011A08(0); return FUN_0011A10(0); }
+int FUN_003F24FC(int a0) { FUN_00000EC4(a0); return FUN_000008D4(a0); }
+int *FUN_003EC3FC(int *a0) { a0[3] = FUN_00004730(a0); return a0; }
+int FUN_003BEFCC(int a0) { FUN_00004368(a0); return FUN_00004170(9, 2); }
+int FUN_003C0D54(int a0) { FUN_00006098(a0); return FUN_00004170(9, 1); }
+int FUN_003EC68C(int a0, int a1) { FUN_00007BD8(0x1824, a1); return a1; }
+int FUN_003F2524(int a0) { FUN_00000ABC(a0); return FUN_00000EBC(*(int*)0xF90); }
+int FUN_003C38B8(int a0) { FUN_00008BD4(a0); return FUN_00423C(9, *(int*)0xD0604); }
+int *FUN_003EC428(int *a0) { a0[3] = FUN_00004738(a0[1]); return a0; }
+int *FUN_003EC318(int *a0) { a0[5] = FUN_0000442C(a0[1], a0[2], &a0[3]); return a0; }
+extern int FUN_0000442C(int, int, int);
+int *FUN_003EC350(int *a0) { a0[3] = FUN_0000468C(a0[1], a0[2]); return a0; }
+extern int FUN_0000468C(int, int);
+int *FUN_003EC388(int *a0) { a0[4] = FUN_000045A8(a0[1], a0[2], a0[3]); return a0; }
+extern int FUN_000045A8(int, int, int);
+int *FUN_003EC3C4(int *a0) { a0[7] = FUN_000044E0(a0[1], a0[2], &a0[3]); return a0; }
+extern int FUN_000044E0(int, int, int);
+int *FUN_003EC3FC(int *a0) { a0[3] = FUN_00004730(a0); return a0; }
+extern int FUN_00004730(int);
+int *FUN_003EC428(int *a0) { a0[3] = FUN_00004738(a0[1]); return a0; }
+extern int FUN_00004738(int);
+int *FUN_003EC68C(int *a0) { FUN_00007BD8(a0); return a0; }
+extern int FUN_00007BD8(int);
