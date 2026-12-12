@@ -1,0 +1,4 @@
+orig/SLUS_*
+orig/*.iso
+build/
+*.o
