@@ -4,6 +4,7 @@ PATH="/sdcard/Download/Tenchu - Wrath of Heaven/SLUS_203.97"
 data=open(PATH,"rb").read()
 REGS=["$zero","$at","$v0","$v1","$a0","$a1","$a2","$a3","$t0","$t1","$t2","$t3","$t4","$t5","$t6","$t7","$s0","$s1","$s2","$s3","$s4","$s5","$s6","$s7","$t8","$t9","$k0","$k1","$gp","$sp","$fp","$ra"]
 def dec(w, addr):
+    sa = (w>>6)&0x1f  # FIX: shift amount buat sll/sra
     op=(w>>26)&0x3f; rs=(w>>21)&0x1f; rt=(w>>16)&0x1f; rd=(w>>11)&0x1f; imm=w&0xffff; simm=imm-0x10000 if imm>=0x8000 else imm; funct=w&0x3f
     if w==0: return "nop"
     if op==0x0f: return f"lui {REGS[rt]}, 0x{imm:04x}"
