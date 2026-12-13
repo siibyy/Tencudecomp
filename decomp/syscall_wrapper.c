@@ -1,22 +1,13 @@
-// decomp/syscall_wrapper.c - DEKOMPILASI BENERAN #1
+// decomp/syscall_wrapper.c - STUB, BUKAN DIHITUNG SEBAGAI DEKOMPILASI
 // Alamat asli: 0x0010D1E0
-// Batas beneran: 0x0010D1E0 - 0x0010D1EC (16 byte, 4 instruksi)
-// Bukti asm (dari asm/ps2_disasm/):
+// Instruksi terakhir: 0x0010D1EC, fungsi berikutnya: 0x0010D1F0
+// Asm:
 //   addiu $v1, $zero, 100
-//   syscall
+//   syscall  // a0 diteruskan, v1 = nomor syscall
 //   jr $ra
-//   nop (delay slot)
-
 #include <stdint.h>
+extern int64_t tenchu_ps2_syscall(int num, int64_t a0);
 
-// Di PS2, $v1 = nomor syscall, $v0 = return value
-// Di port native, kita ganti syscall PS2 dengan fungsi native
-extern int64_t tenchu_ps2_syscall(int num);
-
-int64_t tenchu_syscall_100(void) {
-    // addiu $v1, $zero, 100 -> v1 = 100
-    // syscall -> panggil kernel dengan v1=100
-    int64_t result = tenchu_ps2_syscall(100);
-    // jr $ra -> return result
-    return result;
+int64_t tenchu_syscall_100(int64_t a0) {
+    return tenchu_ps2_syscall(100, a0);
 }

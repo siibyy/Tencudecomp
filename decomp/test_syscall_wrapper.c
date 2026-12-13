@@ -1,16 +1,10 @@
-// Tes MATCH: C kita harus return sama kayak PS2 asli
+// Tes JUJUR: ini BUKAN MATCH, cuma cek stub jalan & a0 diteruskan
 #include <stdio.h>
 #include <stdint.h>
-int64_t tenchu_ps2_syscall(int num) {
-    // Mock untuk tes: syscall 100 di PS2 = GetCpuId? return dummy 0 untuk tes
-    // Nanti diganti implementasi beneran
-    printf("syscall dipanggil dengan num=%d\n", num);
-    return 0;
-}
-int64_t tenchu_syscall_100(void);
+int64_t tenchu_syscall_100(int64_t a0);
 int main() {
-    int64_t r = tenchu_syscall_100();
-    printf("tenchu_syscall_100() = %lld\n", (long long)r);
-    printf("MATCH: v1=100, syscall terpanggil, return OK\n");
+    int64_t r = tenchu_syscall_100(1); // FlushCache(mode=1)
+    printf("tenchu_syscall_100(1) = %lld (stub, belum dibandingkan ke emulator referensi)\n", (long long)r);
+    printf("STATUS: STUB, BUKAN MATCH - jangan dihitung kemajuan\n");
     return 0;
 }
