@@ -1,0 +1,19 @@
+// Tenchu Wrath of Heaven PS2 - FUN_0011CCA0 size 64
+int FUN_0011CCA0(){
+  // 0x0011cca0: unknown op=0x11 raw=0x44026000
+  // 0x0011cca4: daddu $a0, $v0, $zero // 64-bit PS2
+  // 0x0011cca8: lui $v1, 0x7fff
+  // 0x0011ccac: ori $v1, $v1, 0xffff
+  // 0x0011ccb0: lui $v0, 0x31ff
+  // 0x0011ccb4: unknown op=0x00 raw=0x00832024
+  // 0x0011ccb8: ori $v0, $v0, 0xffff
+  // 0x0011ccbc: unknown op=0x00 raw=0x0044102a
+  // 0x0011ccc0: unknown op=0x15 raw=0x5440000b
+  // 0x0011ccc4: unknown op=0x11 raw=0x460c6182
+  // 0x0011ccc8: unknown op=0x11 raw=0x46006024
+  // 0x0011cccc: unknown op=0x11 raw=0x44020000
+  // 0x0011ccd0: nop
+  // 0x0011ccd4: unknown op=0x15 raw=0x54400006
+  // 0x0011ccd8: unknown op=0x11 raw=0x460c6182
+  // 0x0011ccdc: lui $at, 0x3f80
+}
