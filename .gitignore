@@ -2,3 +2,14 @@ orig/SLUS_*
 orig/*.iso
 build/
 *.o
+orig/
+uploads/
+build/
+*.o
+__pycache__/
+test1
+test_rand
+test_range
+*.iso
+*.bin
+SLUS_*
