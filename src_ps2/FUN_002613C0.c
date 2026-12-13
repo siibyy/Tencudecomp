@@ -15,5 +15,5 @@ int FUN_002613C0(){
   // 0x002613f0: addiu $s2, $zero, 1
   // 0x002613f4: daddu $s5, $s2, $zero // 64-bit PS2
   // 0x002613f8: sw $zero, 0($a0)
-  // 0x002613fc: unknown op=0x29 raw=0xa4920004
+  // 0x002613fc: sh $s2, 4($a0)
 }

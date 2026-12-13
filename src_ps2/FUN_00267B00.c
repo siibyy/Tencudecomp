@@ -13,7 +13,7 @@ int FUN_00267B00(){
   // 0x00267b28: jal 0x00267e50
   // 0x00267b2c: nop
   // 0x00267b30: addiu $v0, $s0, 288
-  // 0x00267b34: unknown op=0x36 raw=0xd84e0000
-  // 0x00267b38: unknown op=0x36 raw=0xd84f0010
-  // 0x00267b3c: unknown op=0x36 raw=0xd8500020
+  // 0x00267b34: ldc1 $f14, 0($v0) // FPU double
+  // 0x00267b38: ldc1 $f15, 16($v0) // FPU double
+  // 0x00267b3c: ldc1 $f16, 32($v0) // FPU double
 }

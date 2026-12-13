@@ -15,5 +15,5 @@ int FUN_00372B70(){
   // 0x00372ba0: jal 0x002e37c0
   // 0x00372ba4: nop
   // 0x00372ba8: sw $zero, 32($v0)
-  // 0x00372bac: unknown op=0x29 raw=0xa4510024
+  // 0x00372bac: sh $s1, 36($v0)
 }

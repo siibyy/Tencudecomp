@@ -6,11 +6,11 @@ int FUN_001DB0D0(){
   // 0x001db0dc: VU/COP2 0x7fb00000
   // 0x001db0e0: daddu $s1, $a0, $zero // 64-bit PS2
   // 0x001db0e4: daddu $s0, $a1, $zero // 64-bit PS2
-  // 0x001db0e8: unknown op=0x21 raw=0x84830042
+  // 0x001db0e8: lh $v1, 66($a0)
   // 0x001db0ec: bne $v1, $zero, -> 0x001db104
   // 0x001db0f0: nop
-  // 0x001db0f4: unknown op=0x21 raw=0x86230040
-  // 0x001db0f8: unknown op=0x0a raw=0x2861001f
+  // 0x001db0f4: lh $v1, 64($s1)
+  // 0x001db0f8: slti $at, $v1, 31
   // 0x001db0fc: beq $at, $zero, -> 0x001db190
   // 0x001db100: nop
   // 0x001db104: lw $a0, -28464($gp)

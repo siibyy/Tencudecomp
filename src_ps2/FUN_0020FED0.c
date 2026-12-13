@@ -8,9 +8,9 @@ int FUN_0020FED0(){
   // 0x0020fee4: daddu $s2, $a0, $zero // 64-bit PS2
   // 0x0020fee8: lw $a0, -28756($gp)
   // 0x0020feec: lui $v1, 0x0400
-  // 0x0020fef0: unknown op=0x00 raw=0x00831824
+  // 0x0020fef0: and $v1, $a0, $v1
   // 0x0020fef4: addiu $s1, $zero, 1
-  // 0x0020fef8: unknown op=0x00 raw=0x0003880a
+  // 0x0020fef8: movz $s1, $zero, $v1 // pindah kalau nol
   // 0x0020fefc: daddu $s0, $zero, $zero // 64-bit PS2
   // 0x0020ff00: beq $zero, $zero, -> 0x0020ff3c
   // 0x0020ff04: nop

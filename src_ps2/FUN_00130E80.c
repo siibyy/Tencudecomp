@@ -11,7 +11,7 @@ int FUN_00130E80(){
   // 0x00130ea0: addiu $a1, $s0, 32
   // 0x00130ea4: jal 0x00152070
   // 0x00130ea8: nop
-  // 0x00130eac: unknown op=0x39 raw=0xe6000124
+  // 0x00130eac: swc1 $f0, 292($s0) // FPU float
   // 0x00130eb0: ld $ra, 16($sp) // PS2 64-bit Load Doubleword
   // 0x00130eb4: lq $s0, 0($sp) // PS2 128-bit
   // 0x00130eb8: addiu $sp, $sp, 32

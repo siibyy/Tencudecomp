@@ -13,7 +13,7 @@ int FUN_0010B818(){
   // 0x0010b840: lw $s0, 64($s2)
   // 0x0010b844: beq $a2, $v0, -> 0x0010b858
   // 0x0010b848: sw $zero, 288($s0)
-  // 0x0010b84c: unknown op=0x00 raw=0x00a6102a
-  // 0x0010b850: unknown op=0x14 raw=0x50400003
+  // 0x0010b84c: slt $v0, $a1, $a2 // 1 kalau rs < rt
+  // 0x0010b850: beql $v0, $zero, -> 0x0010b860
   // 0x0010b854: lw $v0, 8($s0)
 }

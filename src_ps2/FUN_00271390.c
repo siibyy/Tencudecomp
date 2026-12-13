@@ -10,7 +10,7 @@ int FUN_00271390(){
   // 0x002713ac: bne $v0, $zero, -> 0x002713e0
   // 0x002713b0: nop
   // 0x002713b4: lui $v0, 0x0400
-  // 0x002713b8: unknown op=0x00 raw=0x00621024
+  // 0x002713b8: and $v0, $v1, $v0
   // 0x002713bc: bne $v0, $zero, -> 0x002713cc
   // 0x002713c0: nop
   // 0x002713c4: beq $zero, $zero, -> 0x002713e0

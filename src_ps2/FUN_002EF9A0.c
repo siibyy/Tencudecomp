@@ -13,7 +13,7 @@ int FUN_002EF9A0(){
   // 0x002ef9c8: jal 0x001515a0
   // 0x002ef9cc: nop
   // 0x002ef9d0: lui $v0, 0xbf00
-  // 0x002ef9d4: unknown op=0x11 raw=0x44820800
+  // 0x002ef9d4: COP1 FPU 0x44820800 // hitung 3D
   // 0x002ef9d8: nop
-  // 0x002ef9dc: unknown op=0x11 raw=0x46000840
+  // 0x002ef9dc: COP1 FPU 0x46000840 // hitung 3D
 }

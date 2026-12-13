@@ -8,7 +8,7 @@ int FUN_002F7A20(){
   // 0x002f7a34: sw $v0, 0($a1)
   // 0x002f7a38: sw $v0, 1288($a0)
   // 0x002f7a3c: addiu $v0, $zero, 35
-  // 0x002f7a40: unknown op=0x29 raw=0xa48204f8
+  // 0x002f7a40: sh $v0, 1272($a0)
   // 0x002f7a44: addiu $a0, $zero, 100
   // 0x002f7a48: jal 0x00151650
   // 0x002f7a4c: nop

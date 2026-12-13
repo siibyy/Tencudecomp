@@ -5,7 +5,7 @@ int FUN_0016D190(){
   // 0x0016d198: lw $a0, -31048($gp)
   // 0x0016d19c: jal 0x002a45b0
   // 0x0016d1a0: nop
-  // 0x0016d1a4: unknown op=0x0b raw=0x2c410009
+  // 0x0016d1a4: sltiu $at, $v0, 9
   // 0x0016d1a8: beq $at, $zero, -> 0x0016d280
   // 0x0016d1ac: nop
   // 0x0016d1b0: lui $v1, 0x0047

@@ -1,14 +1,14 @@
 // Tenchu Wrath of Heaven PS2 - FUN_00102610 size 64
 int FUN_00102610(){
-  // 0x00102610: unknown op=0x12 raw=0x4842e800
+  // 0x00102610: COP2 VU 0x4842e800 // Vector Unit PS2
   // 0x00102614: andi $v0, $v0, 0x000f
-  // 0x00102618: unknown op=0x0e raw=0x38420001
+  // 0x00102618: xori $v0, $v0, 1 // flip bit
   // 0x0010261c: jr $ra
-  // 0x00102620: unknown op=0x0b raw=0x2c420001
+  // 0x00102620: sltiu $v0, $v0, 1
   // 0x00102624: nop
-  // 0x00102628: unknown op=0x12 raw=0x4842e000
+  // 0x00102628: COP2 VU 0x4842e000 // Vector Unit PS2
   // 0x0010262c: ori $v0, $v0, 0x0002
-  // 0x00102630: unknown op=0x12 raw=0x48c2e000
+  // 0x00102630: COP2 VU 0x48c2e000 // Vector Unit PS2
   // 0x00102634: jr $ra
   // 0x00102638: nop
   // 0x0010263c: nop

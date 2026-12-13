@@ -8,10 +8,10 @@ int FUN_0020C9E0(){
   // 0x0020c9f4: daddu $s0, $zero, $zero // 64-bit PS2
   // 0x0020c9f8: lw $v1, 1224($a0)
   // 0x0020c9fc: lui $v0, 0x0001
-  // 0x0020ca00: unknown op=0x00 raw=0x00621024
+  // 0x0020ca00: and $v0, $v1, $v0
   // 0x0020ca04: bne $v0, $zero, -> 0x0020cbdc
   // 0x0020ca08: nop
-  // 0x0020ca0c: unknown op=0x25 raw=0x962304f8
+  // 0x0020ca0c: lhu $v1, 1272($s1)
   // 0x0020ca10: addiu $v0, $zero, 1
   // 0x0020ca14: beq $v1, $v0, -> 0x0020cba0
   // 0x0020ca18: nop

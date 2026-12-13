@@ -14,6 +14,3 @@ int FUN_002E6850(){
   // 0x002e687c: jal 0x002e66b0
   // 0x002e6880: nop
   // 0x002e6884: lw $v0, 0($s0)
-  // 0x002e6888: unknown op=0x00 raw=0x00022b3c
-  // 0x002e688c: unknown op=0x00 raw=0x00052b3e
-}

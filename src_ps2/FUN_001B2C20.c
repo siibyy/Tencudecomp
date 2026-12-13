@@ -12,7 +12,7 @@ int FUN_001B2C20(){
   // 0x001b2c44: lw $v1, -29056($gp)
   // 0x001b2c48: sll $v0, $s0, 1
   // 0x001b2c4c: addu $v0, $v0, $v1
-  // 0x001b2c50: unknown op=0x21 raw=0x84420048
+  // 0x001b2c50: lh $v0, 72($v0)
   // 0x001b2c54: beq $v0, $zero, -> 0x001b2c90
   // 0x001b2c58: nop
   // 0x001b2c5c: sll $a2, $s0, 2

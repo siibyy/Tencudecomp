@@ -6,14 +6,14 @@ int FUN_003589B0(){
   // 0x003589bc: andi $v1, $v1, 0x0001
   // 0x003589c0: bne $v1, $zero, -> 0x00358a04
   // 0x003589c4: nop
-  // 0x003589c8: unknown op=0x21 raw=0x84850024
+  // 0x003589c8: lh $a1, 36($a0)
   // 0x003589cc: lui $at, 0x0050
-  // 0x003589d0: unknown op=0x20 raw=0x80230e61
+  // 0x003589d0: lb $v1, 3681($at)
   // 0x003589d4: bne $a1, $v1, -> 0x00358a04
   // 0x003589d8: nop
-  // 0x003589dc: unknown op=0x21 raw=0x84850026
+  // 0x003589dc: lh $a1, 38($a0)
   // 0x003589e0: lui $at, 0x0050
-  // 0x003589e4: unknown op=0x21 raw=0x84230e72
+  // 0x003589e4: lh $v1, 3698($at)
   // 0x003589e8: bne $a1, $v1, -> 0x00358a04
   // 0x003589ec: nop
 }

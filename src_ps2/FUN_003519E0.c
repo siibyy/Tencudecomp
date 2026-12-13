@@ -15,5 +15,5 @@ int FUN_003519E0(){
   // 0x00351a10: daddu $s3, $t0, $zero // 64-bit PS2
   // 0x00351a14: lw $v1, -28608($gp)
   // 0x00351a18: addiu $v1, $v1, 112
-  // 0x00351a1c: unknown op=0x36 raw=0xd8640000
+  // 0x00351a1c: ldc1 $f4, 0($v1) // FPU double
 }

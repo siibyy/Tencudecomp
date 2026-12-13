@@ -1,19 +1,19 @@
 // Tenchu Wrath of Heaven PS2 - FUN_00150C70 size 64
 int FUN_00150C70(){
-  // 0x00150c70: unknown op=0x39 raw=0xe78c90f8
-  // 0x00150c74: unknown op=0x39 raw=0xe78d90fc
-  // 0x00150c78: unknown op=0x11 raw=0x460d6842
+  // 0x00150c70: swc1 $f12, -28424($gp) // FPU float
+  // 0x00150c74: swc1 $f13, -28420($gp) // FPU float
+  // 0x00150c78: COP1 FPU 0x460d6842 // hitung 3D
   // 0x00150c7c: lui $v1, 0x4974
   // 0x00150c80: ori $v1, $v1, 0x2400
-  // 0x00150c84: unknown op=0x11 raw=0x44830000
+  // 0x00150c84: COP1 FPU 0x44830000 // hitung 3D
   // 0x00150c88: nop
-  // 0x00150c8c: unknown op=0x11 raw=0x46010000
-  // 0x00150c90: unknown op=0x11 raw=0x460f0003
-  // 0x00150c94: unknown op=0x39 raw=0xe7809100
-  // 0x00150c98: unknown op=0x11 raw=0x460004e4
-  // 0x00150c9c: unknown op=0x11 raw=0x44039800
+  // 0x00150c8c: COP1 FPU 0x46010000 // hitung 3D
+  // 0x00150c90: COP1 FPU 0x460f0003 // hitung 3D
+  // 0x00150c94: swc1 $f0, -28416($gp) // FPU float
+  // 0x00150c98: COP1 FPU 0x460004e4 // hitung 3D
+  // 0x00150c9c: COP1 FPU 0x44039800 // hitung 3D
   // 0x00150ca0: nop
   // 0x00150ca4: sw $v1, -28412($gp)
-  // 0x00150ca8: unknown op=0x39 raw=0xe78f90f4
-  // 0x00150cac: unknown op=0x28 raw=0xa38490dc
+  // 0x00150ca8: swc1 $f15, -28428($gp) // FPU float
+  // 0x00150cac: sb $a0, -28452($gp)
 }

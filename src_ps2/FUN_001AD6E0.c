@@ -11,9 +11,9 @@ int FUN_001AD6E0(){
   // 0x001ad700: addiu $v1, $s2, 64
   // 0x001ad704: lui $v0, 0x3e4c
   // 0x001ad708: ori $v0, $v0, 0xcccd
-  // 0x001ad70c: unknown op=0x36 raw=0xd8680000
-  // 0x001ad710: unknown op=0x12 raw=0x48a24800
-  // 0x001ad714: unknown op=0x12 raw=0x4bc94218
-  // 0x001ad718: unknown op=0x3e raw=0xf8880000
+  // 0x001ad70c: ldc1 $f8, 0($v1) // FPU double
+  // 0x001ad710: COP2 VU 0x48a24800 // Vector Unit PS2
+  // 0x001ad714: COP2 VU 0x4bc94218 // Vector Unit PS2
+  // 0x001ad718: lwu $t0, 0($a0) // PS2 LWU
   // 0x001ad71c: daddu $s0, $zero, $zero // 64-bit PS2
 }

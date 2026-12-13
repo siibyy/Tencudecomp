@@ -15,5 +15,5 @@ int FUN_0010AF30(){
   // 0x0010af60: addiu $v1, $s0, 3
   // 0x0010af64: srl $v1, $v1, 2
   // 0x0010af68: sll $s2, $v1, 2
-  // 0x0010af6c: unknown op=0x00 raw=0x02508023
+  // 0x0010af6c: subu $s0, $s2, $s0
 }

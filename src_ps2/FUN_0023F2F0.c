@@ -8,12 +8,12 @@ int FUN_0023F2F0(){
   // 0x0023f304: addiu $s0, $s1, 1744
   // 0x0023f308: addiu $a1, $s1, 624
   // 0x0023f30c: addiu $v1, $s1, 272
-  // 0x0023f310: unknown op=0x36 raw=0xda080000
-  // 0x0023f314: unknown op=0x36 raw=0xd8690000
-  // 0x0023f318: unknown op=0x12 raw=0x4be9426c
-  // 0x0023f31c: unknown op=0x3e raw=0xf8a90000
-  // 0x0023f320: unknown op=0x31 raw=0xc48106ec
-  // 0x0023f324: unknown op=0x11 raw=0x44800000
+  // 0x0023f310: ldc1 $f8, 0($s0) // FPU double
+  // 0x0023f314: ldc1 $f9, 0($v1) // FPU double
+  // 0x0023f318: COP2 VU 0x4be9426c // Vector Unit PS2
+  // 0x0023f31c: lwu $t1, 0($a1) // PS2 LWU
+  // 0x0023f320: lwc2 $vf1, 1772($a0) // VU PS2
+  // 0x0023f324: COP1 FPU 0x44800000 // hitung 3D
   // 0x0023f328: nop
-  // 0x0023f32c: unknown op=0x11 raw=0x46000834
+  // 0x0023f32c: COP1 FPU 0x46000834 // hitung 3D
 }

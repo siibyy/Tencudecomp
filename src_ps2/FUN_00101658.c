@@ -14,6 +14,6 @@ int FUN_00101658(){
   // 0x00101684: lui $a0, 0x0100
   // 0x00101688: ori $v1, $v1, 0xa000
   // 0x0010168c: daddu $v0, $a2, $zero // 64-bit PS2
-  // 0x00101690: unknown op=0x00 raw=0x0082102b
+  // 0x00101690: sltu $v0, $a0, $v0
   // 0x00101694: bne $v0, $zero, -> 0x0010178c
 }

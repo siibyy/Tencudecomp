@@ -9,7 +9,7 @@ int FUN_0028B320(){
   // 0x0028b338: lw $s0, 36($v1)
   // 0x0028b33c: beq $zero, $zero, -> 0x0028b480
   // 0x0028b340: nop
-  // 0x0028b344: unknown op=0x21 raw=0x86030084
+  // 0x0028b344: lh $v1, 132($s0)
   // 0x0028b348: addiu $a0, $zero, 10048
   // 0x0028b34c: beq $v1, $a0, -> 0x0028b44c
   // 0x0028b350: nop

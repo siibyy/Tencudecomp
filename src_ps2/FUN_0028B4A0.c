@@ -9,7 +9,7 @@ int FUN_0028B4A0(){
   // 0x0028b4b8: lw $s0, 36($v1)
   // 0x0028b4bc: beq $zero, $zero, -> 0x0028b4e8
   // 0x0028b4c0: nop
-  // 0x0028b4c4: unknown op=0x21 raw=0x86030084
+  // 0x0028b4c4: lh $v1, 132($s0)
   // 0x0028b4c8: bne $v1, $s1, -> 0x0028b4dc
   // 0x0028b4cc: nop
   // 0x0028b4d0: daddu $a0, $s0, $zero // 64-bit PS2

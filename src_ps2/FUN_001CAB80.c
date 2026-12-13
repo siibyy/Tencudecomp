@@ -7,10 +7,10 @@ int FUN_001CAB80(){
   // 0x001cab90: daddu $s1, $a0, $zero // 64-bit PS2
   // 0x001cab94: lw $v1, -28608($gp)
   // 0x001cab98: addiu $v1, $v1, 112
-  // 0x001cab9c: unknown op=0x36 raw=0xd8640000
-  // 0x001caba0: unknown op=0x36 raw=0xd8650010
-  // 0x001caba4: unknown op=0x36 raw=0xd8660020
-  // 0x001caba8: unknown op=0x36 raw=0xd8670030
+  // 0x001cab9c: ldc1 $f4, 0($v1) // FPU double
+  // 0x001caba0: ldc1 $f5, 16($v1) // FPU double
+  // 0x001caba4: ldc1 $f6, 32($v1) // FPU double
+  // 0x001caba8: ldc1 $f7, 48($v1) // FPU double
   // 0x001cabac: addiu $v1, $zero, 72
   // 0x001cabb0: sw $v1, 88($sp)
   // 0x001cabb4: daddu $s0, $zero, $zero // 64-bit PS2

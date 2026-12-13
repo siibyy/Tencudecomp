@@ -12,8 +12,8 @@ int FUN_0017BB20(){
   // 0x0017bb44: lui $v0, 0x3f80
   // 0x0017bb48: sw $v0, 112($sp)
   // 0x0017bb4c: sw $zero, 208($sp)
-  // 0x0017bb50: unknown op=0x31 raw=0xc7a00054
-  // 0x0017bb54: unknown op=0x11 raw=0x46000007
-  // 0x0017bb58: unknown op=0x39 raw=0xe7a000d4
+  // 0x0017bb50: lwc2 $vf0, 84($sp) // VU PS2
+  // 0x0017bb54: COP1 FPU 0x46000007 // hitung 3D
+  // 0x0017bb58: swc1 $f0, 212($sp) // FPU float
   // 0x0017bb5c: sw $zero, 216($sp)
 }

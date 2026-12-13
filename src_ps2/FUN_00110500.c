@@ -15,5 +15,5 @@ int FUN_00110500(){
   // 0x00110530: jalr $ra, $v0
   // 0x00110534: lw $a2, 12($s1)
   // 0x00110538: daddu $s2, $v0, $zero // 64-bit PS2
-  // 0x0011053c: unknown op=0x15 raw=0x56400001
+  // 0x0011053c: bnel $s2, $zero, -> 0x00110544
 }

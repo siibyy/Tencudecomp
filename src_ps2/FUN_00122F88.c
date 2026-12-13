@@ -7,7 +7,7 @@ int FUN_00122F88(){
   // 0x00122f98: sd $s0, 0($sp) // PS2 64-bit Store Doubleword
   // 0x00122f9c: daddu $s2, $zero, $zero // 64-bit PS2
   // 0x00122fa0: sd $ra, 48($sp) // PS2 64-bit Store Doubleword
-  // 0x00122fa4: unknown op=0x0b raw=0x2e220020
+  // 0x00122fa4: sltiu $v0, $s1, 32
   // 0x00122fa8: bne $v0, $zero, -> 0x00122fc0
   // 0x00122fac: daddu $s0, $a0, $zero // 64-bit PS2
   // 0x00122fb0: addiu $v1, $zero, 22

@@ -13,7 +13,7 @@ int FUN_0021C6A0(){
   // 0x0021c6c8: daddu $v0, $zero, $zero // 64-bit PS2
   // 0x0021c6cc: beq $zero, $zero, -> 0x0021c6fc
   // 0x0021c6d0: nop
-  // 0x0021c6d4: unknown op=0x21 raw=0x84420084
+  // 0x0021c6d4: lh $v0, 132($v0)
   // 0x0021c6d8: blez $v0, -> 0x0021c6f8 // if <=0
   // 0x0021c6dc: nop
 }

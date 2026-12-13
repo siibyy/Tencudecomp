@@ -6,7 +6,7 @@ int FUN_002102D0(){
   // 0x002102dc: sll $a1, $v1, 1
   // 0x002102e0: lw $v1, 1168($a0)
   // 0x002102e4: addu $v1, $v1, $a1
-  // 0x002102e8: unknown op=0x25 raw=0x94650000
+  // 0x002102e8: lhu $a1, 0($v1)
   // 0x002102ec: addiu $v1, $zero, 38
   // 0x002102f0: beq $a1, $v1, -> 0x00210358
   // 0x002102f4: nop

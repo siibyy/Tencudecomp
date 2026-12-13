@@ -3,7 +3,7 @@ int FUN_00175610(){
   // 0x00175610: daddu $v0, $zero, $zero // 64-bit PS2
   // 0x00175614: daddu $v1, $a0, $zero // 64-bit PS2
   // 0x00175618: addiu $a0, $v1, 2
-  // 0x0017561c: unknown op=0x25 raw=0x94650000
+  // 0x0017561c: lhu $a1, 0($v1)
   // 0x00175620: ori $v1, $zero, 0xffff
   // 0x00175624: bne $a1, $v1, -> 0x00175634
   // 0x00175628: nop

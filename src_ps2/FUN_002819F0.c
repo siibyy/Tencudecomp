@@ -12,8 +12,8 @@ int FUN_002819F0(){
   // 0x00281a14: addiu $v0, $zero, 60
   // 0x00281a18: bne $v1, $v0, -> 0x00281a40
   // 0x00281a1c: nop
-  // 0x00281a20: unknown op=0x31 raw=0xc6410114
+  // 0x00281a20: lwc2 $vf1, 276($s2) // VU PS2
   // 0x00281a24: lui $v0, 0x4270
-  // 0x00281a28: unknown op=0x11 raw=0x44820000
+  // 0x00281a28: COP1 FPU 0x44820000 // hitung 3D
   // 0x00281a2c: nop
 }

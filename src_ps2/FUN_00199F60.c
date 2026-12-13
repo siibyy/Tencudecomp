@@ -9,11 +9,11 @@ int FUN_00199F60(){
   // 0x00199f78: daddu $s1, $a1, $zero // 64-bit PS2
   // 0x00199f7c: lw $v1, -28756($gp)
   // 0x00199f80: lui $v0, 0x0400
-  // 0x00199f84: unknown op=0x00 raw=0x00621024
+  // 0x00199f84: and $v0, $v1, $v0
   // 0x00199f88: beq $v0, $zero, -> 0x00199fac
   // 0x00199f8c: nop
-  // 0x00199f90: unknown op=0x21 raw=0x87828e70
-  // 0x00199f94: unknown op=0x0a raw=0x28420002
+  // 0x00199f90: lh $v0, -29072($gp)
+  // 0x00199f94: slti $v0, $v0, 2
   // 0x00199f98: bne $v0, $zero, -> 0x00199fac
   // 0x00199f9c: nop
 }

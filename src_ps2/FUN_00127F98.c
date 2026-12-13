@@ -10,10 +10,3 @@ int FUN_00127F98(){
   // 0x00127fb4: lui $v1, 0x3fff
   // 0x00127fb8: ori $v1, $v1, 0xffff
   // 0x00127fbc: lw $a0, 0($sp)
-  // 0x00127fc0: unknown op=0x00 raw=0x000240b8
-  // 0x00127fc4: unknown op=0x00 raw=0x0008403f
-  // 0x00127fc8: lw $a1, 4($sp)
-  // 0x00127fcc: unknown op=0x00 raw=0x00431024
-  // 0x00127fd0: ori $a3, $t0, 0x0001
-  // 0x00127fd4: lw $a2, 8($sp)
-}

@@ -9,7 +9,7 @@ int FUN_00129C70(){
   // 0x00129c88: addiu $v1, $s0, 16
   // 0x00129c8c: sw $v1, 672($a0)
   // 0x00129c90: lw $v1, 0($s0)
-  // 0x00129c94: unknown op=0x0b raw=0x2c610007
+  // 0x00129c94: sltiu $at, $v1, 7
   // 0x00129c98: beq $at, $zero, -> 0x00129e70
   // 0x00129c9c: nop
   // 0x00129ca0: lui $a1, 0x0047

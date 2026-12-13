@@ -13,7 +13,7 @@ int FUN_00175A00(){
   // 0x00175a28: nop
   // 0x00175a2c: nop
   // 0x00175a30: lw $v0, -29176($gp)
-  // 0x00175a34: unknown op=0x0a raw=0x28420020
+  // 0x00175a34: slti $v0, $v0, 32
   // 0x00175a38: bne $v0, $zero, -> 0x00175a44
   // 0x00175a3c: nop
 }

@@ -2,7 +2,7 @@
 int FUN_002C00F0(){
   // 0x002c00f0: lw $a2, -28640($gp)
   // 0x002c00f4: addiu $v1, $zero, -8
-  // 0x002c00f8: unknown op=0x00 raw=0x00c31824
+  // 0x002c00f8: and $v1, $a2, $v1
   // 0x002c00fc: or $v1, $a0, $v1
   // 0x002c0100: sw $v1, -28640($gp)
   // 0x002c0104: addiu $v1, $zero, -1

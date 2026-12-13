@@ -8,12 +8,12 @@ int FUN_00260170(){
   // 0x00260184: VU/COP2 0x7fb00000
   // 0x00260188: daddu $s3, $a0, $zero // 64-bit PS2
   // 0x0026018c: daddu $s2, $a1, $zero // 64-bit PS2
-  // 0x00260190: unknown op=0x21 raw=0x87839010
+  // 0x00260190: lh $v1, -28656($gp)
   // 0x00260194: addiu $v0, $zero, 128
   // 0x00260198: bne $v1, $v0, -> 0x002601ac
   // 0x0026019c: nop
   // 0x002601a0: addiu $v0, $zero, -1
   // 0x002601a4: beq $zero, $zero, -> 0x00260610
   // 0x002601a8: nop
-  // 0x002601ac: unknown op=0x25 raw=0x966300d8
+  // 0x002601ac: lhu $v1, 216($s3)
 }

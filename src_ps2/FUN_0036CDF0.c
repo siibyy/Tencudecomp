@@ -8,7 +8,7 @@ int FUN_0036CDF0(){
   // 0x0036ce04: nop
   // 0x0036ce08: jal 0x0024bdf0
   // 0x0036ce0c: nop
-  // 0x0036ce10: unknown op=0x00 raw=0x0002102b
+  // 0x0036ce10: sltu $v0, $zero, $v0
   // 0x0036ce14: ld $ra, 0($sp) // PS2 64-bit Load Doubleword
   // 0x0036ce18: addiu $sp, $sp, 16
   // 0x0036ce1c: jr $ra

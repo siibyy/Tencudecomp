@@ -8,12 +8,12 @@ int FUN_00146E30(){
   // 0x00146e44: sw $v0, 0($a1)
   // 0x00146e48: sw $v0, 1288($a0)
   // 0x00146e4c: addiu $v0, $zero, 35
-  // 0x00146e50: unknown op=0x29 raw=0xa48204f8
+  // 0x00146e50: sh $v0, 1272($a0)
   // 0x00146e54: sw $zero, 1276($a0)
   // 0x00146e58: lw $v0, 1264($a0)
   // 0x00146e5c: addiu $a0, $v0, 32
   // 0x00146e60: addiu $a1, $s0, 32
   // 0x00146e64: jal 0x00152070
   // 0x00146e68: nop
-  // 0x00146e6c: unknown op=0x39 raw=0xe6000124
+  // 0x00146e6c: swc1 $f0, 292($s0) // FPU float
 }

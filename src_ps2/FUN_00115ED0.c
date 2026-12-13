@@ -9,7 +9,7 @@ int FUN_00115ED0(){
   // 0x00115ee8: lui $v0, 0xffff
   // 0x00115eec: ori $v0, $v0, 0x1fff
   // 0x00115ef0: addiu $s0, $sp, 4
-  // 0x00115ef4: unknown op=0x00 raw=0x00621824
+  // 0x00115ef4: and $v1, $v1, $v0
   // 0x00115ef8: daddu $a0, $s0, $zero // 64-bit PS2
   // 0x00115efc: ori $v1, $v1, 0x2000
   // 0x00115f00: jal 0x0010d000

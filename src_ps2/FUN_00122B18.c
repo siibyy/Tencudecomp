@@ -14,6 +14,3 @@ int FUN_00122B18(){
   // 0x00122b44: jal 0x00121da8
   // 0x00122b48: addiu $a1, $zero, 1
   // 0x00122b4c: daddu $s1, $v0, $zero // 64-bit PS2
-  // 0x00122b50: unknown op=0x00 raw=0x0010283f
-  // 0x00122b54: lui $v0, 0x7fff
-}

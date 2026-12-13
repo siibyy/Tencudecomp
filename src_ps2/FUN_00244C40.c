@@ -2,7 +2,7 @@
 int FUN_00244C40(){
   // 0x00244c40: addiu $sp, $sp, -16
   // 0x00244c44: sd $ra, 0($sp) // PS2 64-bit Store Doubleword
-  // 0x00244c48: unknown op=0x0a raw=0x29010040
+  // 0x00244c48: slti $at, $t0, 64
   // 0x00244c4c: beq $at, $zero, -> 0x00244c78
   // 0x00244c50: nop
   // 0x00244c54: sll $v0, $t0, 1
@@ -15,5 +15,5 @@ int FUN_00244C40(){
   // 0x00244c70: bne $v0, $zero, -> 0x00244c7c
   // 0x00244c74: nop
   // 0x00244c78: daddu $t0, $zero, $zero // 64-bit PS2
-  // 0x00244c7c: unknown op=0x0a raw=0x29210040
+  // 0x00244c7c: slti $at, $t1, 64
 }

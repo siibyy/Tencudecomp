@@ -14,6 +14,6 @@ int FUN_002AC230(){
   // 0x002ac25c: addiu $v1, $sp, 48
   // 0x002ac260: lq $v0, 0($v0) // PS2 128-bit
   // 0x002ac264: VU/COP2 0x7c620000
-  // 0x002ac268: unknown op=0x21 raw=0x87839004
+  // 0x002ac268: lh $v1, -28668($gp)
   // 0x002ac26c: addiu $v0, $zero, 17
 }

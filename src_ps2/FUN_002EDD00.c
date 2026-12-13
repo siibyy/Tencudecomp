@@ -13,7 +13,7 @@ int FUN_002EDD00(){
   // 0x002edd28: nop
   // 0x002edd2c: lq $t0, 0($a0) // PS2 128-bit
   // 0x002edd30: VU/COP2 0x7cc80000
-  // 0x002edd34: unknown op=0x39 raw=0xe4cc0018
-  // 0x002edd38: unknown op=0x39 raw=0xe4cd0010
-  // 0x002edd3c: unknown op=0x39 raw=0xe4ce0014
+  // 0x002edd34: swc1 $f12, 24($a2) // FPU float
+  // 0x002edd38: swc1 $f13, 16($a2) // FPU float
+  // 0x002edd3c: swc1 $f14, 20($a2) // FPU float
 }

@@ -14,6 +14,6 @@ int FUN_00267E00(){
   // 0x00267e2c: VU/COP2 0x7cc900c0
   // 0x00267e30: addiu $a2, $a2, 208
   // 0x00267e34: addiu $a1, $a1, 1
-  // 0x00267e38: unknown op=0x25 raw=0x9483016a
-  // 0x00267e3c: unknown op=0x00 raw=0x00a3182a
+  // 0x00267e38: lhu $v1, 362($a0)
+  // 0x00267e3c: slt $v1, $a1, $v1 // 1 kalau rs < rt
 }

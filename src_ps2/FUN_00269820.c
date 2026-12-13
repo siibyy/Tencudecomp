@@ -2,7 +2,7 @@
 int FUN_00269820(){
   // 0x00269820: beq $a1, $zero, -> 0x0026985c
   // 0x00269824: nop
-  // 0x00269828: unknown op=0x0a raw=0x28c10022
+  // 0x00269828: slti $at, $a2, 34
   // 0x0026982c: bne $at, $zero, -> 0x00269838
   // 0x00269830: nop
   // 0x00269834: daddu $a2, $zero, $zero // 64-bit PS2

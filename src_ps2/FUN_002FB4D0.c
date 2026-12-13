@@ -9,7 +9,7 @@ int FUN_002FB4D0(){
   // 0x002fb4e8: sw $v1, 0($a1)
   // 0x002fb4ec: lw $a1, 44($a0)
   // 0x002fb4f0: addiu $v1, $zero, 40
-  // 0x002fb4f4: unknown op=0x00 raw=0x00651823
+  // 0x002fb4f4: subu $v1, $v1, $a1
   // 0x002fb4f8: sw $v1, 0($a2)
   // 0x002fb4fc: lw $v1, 48($a0)
   // 0x002fb500: sw $v1, 0($a3)

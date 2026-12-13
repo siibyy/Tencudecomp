@@ -4,9 +4,9 @@ int FUN_0029D3A0(){
   // 0x0029d3a4: lui $v1, 0x004f
   // 0x0029d3a8: addiu $v1, $v1, 31048
   // 0x0029d3ac: addu $v1, $v1, $a1
-  // 0x0029d3b0: unknown op=0x31 raw=0xc4600000
+  // 0x0029d3b0: lwc2 $vf0, 0($v1) // VU PS2
   // 0x0029d3b4: lw $v1, 628($a0)
-  // 0x0029d3b8: unknown op=0x39 raw=0xe4600050
+  // 0x0029d3b8: swc1 $f0, 80($v1) // FPU float
   // 0x0029d3bc: jr $ra
   // 0x0029d3c0: nop
   // 0x0029d3c4: nop

@@ -6,7 +6,7 @@ int FUN_00101D68(){
   // 0x00101d74: sd $s0, 0($sp) // PS2 64-bit Store Doubleword
   // 0x00101d78: andi $s0, $a1, 0x0001
   // 0x00101d7c: addiu $a0, $zero, 40
-  // 0x00101d80: unknown op=0x00 raw=0x02041018
+  // 0x00101d80: mult $s0, $a0
   // 0x00101d84: sd $ra, 32($sp) // PS2 64-bit Store Doubleword
   // 0x00101d88: jal 0x00100868
   // 0x00101d8c: addu $a0, $v0, $s1

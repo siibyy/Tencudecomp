@@ -9,11 +9,11 @@ int FUN_00290970(){
   // 0x00290988: daddu $s1, $a2, $zero // 64-bit PS2
   // 0x0029098c: daddu $s0, $a3, $zero // 64-bit PS2
   // 0x00290990: lw $v0, 168($a0)
-  // 0x00290994: unknown op=0x31 raw=0xc4410034
+  // 0x00290994: lwc2 $vf1, 52($v0) // VU PS2
   // 0x00290998: lui $v0, 0x3fc9
   // 0x0029099c: ori $v0, $v0, 0x0fdb
-  // 0x002909a0: unknown op=0x11 raw=0x44820000
+  // 0x002909a0: COP1 FPU 0x44820000 // hitung 3D
   // 0x002909a4: nop
-  // 0x002909a8: unknown op=0x11 raw=0x46010300
+  // 0x002909a8: COP1 FPU 0x46010300 // hitung 3D
   // 0x002909ac: jal 0x00151c50
 }

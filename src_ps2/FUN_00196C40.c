@@ -10,7 +10,7 @@ int FUN_00196C40(){
   // 0x00196c5c: daddu $a1, $zero, $zero // 64-bit PS2
   // 0x00196c60: jal 0x00240520
   // 0x00196c64: nop
-  // 0x00196c68: unknown op=0x21 raw=0x86230032
+  // 0x00196c68: lh $v1, 50($s1)
   // 0x00196c6c: beq $v1, $zero, -> 0x00196d0c
   // 0x00196c70: nop
   // 0x00196c74: lw $a0, -28464($gp)

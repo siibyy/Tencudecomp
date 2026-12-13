@@ -6,7 +6,7 @@ int FUN_0021F700(){
   // 0x0021f70c: andi $v0, $v0, 0x0007
   // 0x0021f710: beq $v0, $zero, -> 0x0021f820
   // 0x0021f714: nop
-  // 0x0021f718: unknown op=0x0b raw=0x2c410008
+  // 0x0021f718: sltiu $at, $v0, 8
   // 0x0021f71c: beq $at, $zero, -> 0x0021f7fc
   // 0x0021f720: nop
   // 0x0021f724: lui $v1, 0x0047

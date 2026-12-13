@@ -15,5 +15,5 @@ int FUN_00101F48(){
   // 0x00101f78: addiu $a0, $zero, 9
   // 0x00101f7c: andi $s1, $a1, 0x0001
   // 0x00101f80: lw $v0, 0($a2)
-  // 0x00101f84: unknown op=0x14 raw=0x50400009
+  // 0x00101f84: beql $v0, $zero, -> 0x00101fac
 }

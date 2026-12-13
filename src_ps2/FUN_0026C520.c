@@ -2,7 +2,7 @@
 int FUN_0026C520(){
   // 0x0026c520: daddu $v0, $zero, $zero // 64-bit PS2
   // 0x0026c524: lw $a2, 140($a0)
-  // 0x0026c528: unknown op=0x21 raw=0x84c50000
+  // 0x0026c528: lh $a1, 0($a2)
   // 0x0026c52c: addiu $v1, $zero, 3
   // 0x0026c530: beq $a1, $v1, -> 0x0026c620
   // 0x0026c534: nop

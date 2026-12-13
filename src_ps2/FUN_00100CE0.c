@@ -14,6 +14,6 @@ int FUN_00100CE0(){
   // 0x00100d0c: ori $v1, $v1, 0xa000
   // 0x00100d10: daddu $v0, $a0, $zero // 64-bit PS2
   // 0x00100d14: nop
-  // 0x00100d18: unknown op=0x00 raw=0x00a2102b
+  // 0x00100d18: sltu $v0, $a1, $v0
   // 0x00100d1c: bne $v0, $zero, -> 0x00100d80
 }

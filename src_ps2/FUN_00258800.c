@@ -8,11 +8,11 @@ int FUN_00258800(){
   // 0x00258814: daddu $s2, $a0, $zero // 64-bit PS2
   // 0x00258818: daddu $s1, $a1, $zero // 64-bit PS2
   // 0x0025881c: lui $at, 0x0164
-  // 0x00258820: unknown op=0x25 raw=0x9423a440
+  // 0x00258820: lhu $v1, -23488($at)
   // 0x00258824: bne $v1, $zero, -> 0x00258a88
   // 0x00258828: nop
   // 0x0025882c: andi $v0, $s1, 0x00ff
-  // 0x00258830: unknown op=0x0b raw=0x2c410009
+  // 0x00258830: sltiu $at, $v0, 9
   // 0x00258834: beq $at, $zero, -> 0x00258f20
   // 0x00258838: nop
   // 0x0025883c: lui $v1, 0x0047

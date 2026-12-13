@@ -6,7 +6,7 @@ int FUN_0023C3E0(){
   // 0x0023c3ec: andi $v0, $v0, 0x0200
   // 0x0023c3f0: beq $v0, $zero, -> 0x0023c3fc
   // 0x0023c3f4: nop
-  // 0x0023c3f8: unknown op=0x11 raw=0x460e6b42
+  // 0x0023c3f8: COP1 FPU 0x460e6b42 // hitung 3D
   // 0x0023c3fc: jal 0x0023c370
   // 0x0023c400: nop
   // 0x0023c404: ld $ra, 0($sp) // PS2 64-bit Load Doubleword

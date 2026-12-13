@@ -8,12 +8,12 @@ int FUN_0021D470(){
   // 0x0021d484: addiu $a1, $s0, 736
   // 0x0021d488: jal 0x00152490
   // 0x0021d48c: nop
-  // 0x0021d490: unknown op=0x31 raw=0xc6010124
-  // 0x0021d494: unknown op=0x31 raw=0xc7a00024
-  // 0x0021d498: unknown op=0x11 raw=0x46010301
+  // 0x0021d490: lwc2 $vf1, 292($s0) // VU PS2
+  // 0x0021d494: lwc2 $vf0, 36($sp) // VU PS2
+  // 0x0021d498: COP1 FPU 0x46010301 // hitung 3D
   // 0x0021d49c: jal 0x00151c50
   // 0x0021d4a0: nop
-  // 0x0021d4a4: unknown op=0x11 raw=0x46000045
+  // 0x0021d4a4: COP1 FPU 0x46000045 // hitung 3D
   // 0x0021d4a8: lui $v0, 0x4049
   // 0x0021d4ac: ori $v0, $v0, 0x0fdb
 }

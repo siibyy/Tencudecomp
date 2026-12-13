@@ -8,10 +8,10 @@ int FUN_0034FE10(){
   // 0x0034fe24: andi $v0, $v0, 0x0001
   // 0x0034fe28: bne $v0, $zero, -> 0x0034fe48
   // 0x0034fe2c: nop
-  // 0x0034fe30: unknown op=0x24 raw=0x92020040
+  // 0x0034fe30: lbu $v0, 64($s0)
   // 0x0034fe34: bne $v0, $zero, -> 0x0034fe5c
   // 0x0034fe38: nop
-  // 0x0034fe3c: unknown op=0x24 raw=0x92020064
+  // 0x0034fe3c: lbu $v0, 100($s0)
   // 0x0034fe40: bne $v0, $zero, -> 0x0034fe5c
   // 0x0034fe44: nop
   // 0x0034fe48: daddu $a0, $s0, $zero // 64-bit PS2

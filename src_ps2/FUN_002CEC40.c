@@ -12,7 +12,7 @@ int FUN_002CEC40(){
   // 0x002cec64: daddu $v0, $zero, $zero // 64-bit PS2
   // 0x002cec68: beq $zero, $zero, -> 0x002cecd8
   // 0x002cec6c: nop
-  // 0x002cec70: unknown op=0x29 raw=0xa790900c
+  // 0x002cec70: sh $s0, -28660($gp)
   // 0x002cec74: addiu $a0, $sp, 32
   // 0x002cec78: daddu $a1, $zero, $zero // 64-bit PS2
   // 0x002cec7c: addiu $a2, $zero, 128

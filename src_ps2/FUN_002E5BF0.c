@@ -14,6 +14,6 @@ int FUN_002E5BF0(){
   // 0x002e5c1c: daddu $s7, $a2, $zero // 64-bit PS2
   // 0x002e5c20: addiu $s4, $s6, 272
   // 0x002e5c24: lw $s2, 0($a1)
-  // 0x002e5c28: unknown op=0x0a raw=0x2a410011
+  // 0x002e5c28: slti $at, $s2, 17
   // 0x002e5c2c: bne $at, $zero, -> 0x002e5c38
 }

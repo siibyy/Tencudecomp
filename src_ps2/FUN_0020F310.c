@@ -10,7 +10,7 @@ int FUN_0020F310(){
   // 0x0020f32c: daddu $s2, $a1, $zero // 64-bit PS2
   // 0x0020f330: daddu $s1, $zero, $zero // 64-bit PS2
   // 0x0020f334: daddu $a0, $zero, $zero // 64-bit PS2
-  // 0x0020f338: unknown op=0x21 raw=0x87829004
+  // 0x0020f338: lh $v0, -28668($gp)
   // 0x0020f33c: sll $v1, $v0, 2
   // 0x0020f340: lui $v0, 0x003b
   // 0x0020f344: addiu $v0, $v0, -1824

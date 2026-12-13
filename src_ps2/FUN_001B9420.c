@@ -9,7 +9,7 @@ int FUN_001B9420(){
   // 0x001b9438: daddu $s1, $a1, $zero // 64-bit PS2
   // 0x001b943c: sll $v1, $a1, 1
   // 0x001b9440: addu $v1, $v1, $a0
-  // 0x001b9444: unknown op=0x21 raw=0x846300ec
+  // 0x001b9444: lh $v1, 236($v1)
   // 0x001b9448: beq $v1, $zero, -> 0x001b9694
   // 0x001b944c: nop
   // 0x001b9450: daddu $s0, $zero, $zero // 64-bit PS2

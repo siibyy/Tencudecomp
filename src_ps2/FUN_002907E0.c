@@ -8,7 +8,7 @@ int FUN_002907E0(){
   // 0x002907f4: andi $v0, $v0, 0x0400
   // 0x002907f8: jr $ra
   // 0x002907fc: nop
-  // 0x00290800: unknown op=0x29 raw=0xa48002dc
+  // 0x00290800: sh $zero, 732($a0)
   // 0x00290804: jr $ra
   // 0x00290808: nop
   // 0x0029080c: nop

@@ -14,6 +14,6 @@ int FUN_002E6A40(){
   // 0x002e6a6c: nop
   // 0x002e6a70: sll $v1, $s1, 2
   // 0x002e6a74: addiu $v1, $v1, -128
-  // 0x002e6a78: unknown op=0x11 raw=0x44830000
+  // 0x002e6a78: COP1 FPU 0x44830000 // hitung 3D
   // 0x002e6a7c: nop
 }

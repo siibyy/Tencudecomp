@@ -2,7 +2,7 @@
 int FUN_001BAF30(){
   // 0x001baf30: addiu $sp, $sp, -16
   // 0x001baf34: sd $ra, 0($sp) // PS2 64-bit Store Doubleword
-  // 0x001baf38: unknown op=0x21 raw=0x87829004
+  // 0x001baf38: lh $v0, -28668($gp)
   // 0x001baf3c: bne $v0, $zero, -> 0x001baf50
   // 0x001baf40: nop
   // 0x001baf44: daddu $v0, $zero, $zero // 64-bit PS2

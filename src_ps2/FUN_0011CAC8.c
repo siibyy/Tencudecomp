@@ -11,9 +11,3 @@ int FUN_0011CAC8(){
   // 0x0011cae8: sd $s4, 64($sp) // PS2 64-bit Store Doubleword
   // 0x0011caec: sd $s3, 48($sp) // PS2 64-bit Store Doubleword
   // 0x0011caf0: daddu $v0, $s2, $zero // 64-bit PS2
-  // 0x0011caf4: unknown op=0x00 raw=0x0002103f
-  // 0x0011caf8: lui $a0, 0x7fff
-  // 0x0011cafc: ori $a0, $a0, 0xffff
-  // 0x0011cb00: lui $v1, 0x3e3f
-  // 0x0011cb04: unknown op=0x00 raw=0x00441024
-}

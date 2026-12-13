@@ -10,7 +10,7 @@ int FUN_0022B320(){
   // 0x0022b33c: bne $v0, $zero, -> 0x0022b480
   // 0x0022b340: nop
   // 0x0022b344: addiu $v0, $sp, 48
-  // 0x0022b348: unknown op=0x3e raw=0xf8400000
+  // 0x0022b348: lwu $zero, 0($v0) // PS2 LWU
   // 0x0022b34c: lui $a0, 0x0013
   // 0x0022b350: addiu $a0, $a0, -4128
   // 0x0022b354: addiu $a1, $zero, 7000

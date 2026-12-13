@@ -14,6 +14,6 @@ int FUN_0030B840(){
   // 0x0030b86c: lw $s0, 52($v1)
   // 0x0030b870: beq $s0, $zero, -> 0x0030b99c
   // 0x0030b874: nop
-  // 0x0030b878: unknown op=0x21 raw=0x87839004
+  // 0x0030b878: lh $v1, -28668($gp)
   // 0x0030b87c: addiu $v0, $zero, 17
 }

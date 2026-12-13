@@ -13,7 +13,7 @@ int FUN_002F2900(){
   // 0x002f2928: jal 0x002e37c0
   // 0x002f292c: nop
   // 0x002f2930: lui $at, 0x0187
-  // 0x002f2934: unknown op=0x28 raw=0xa0202a39
+  // 0x002f2934: sb $zero, 10809($at)
   // 0x002f2938: lui $at, 0x0187
   // 0x002f293c: sw $zero, 10820($at)
 }

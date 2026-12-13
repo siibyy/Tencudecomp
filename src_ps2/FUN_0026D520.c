@@ -9,7 +9,7 @@ int FUN_0026D520(){
   // 0x0026d538: andi $a1, $v1, 0x0001
   // 0x0026d53c: addiu $v1, $zero, 5
   // 0x0026d540: addiu $v0, $zero, 4
-  // 0x0026d544: unknown op=0x00 raw=0x0045180a
+  // 0x0026d544: movz $v1, $v0, $a1 // pindah kalau nol
   // 0x0026d548: andi $a1, $v1, 0x00ff
   // 0x0026d54c: jal 0x0023c280
   // 0x0026d550: nop

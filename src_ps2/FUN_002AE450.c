@@ -8,10 +8,10 @@ int FUN_002AE450(){
   // 0x002ae464: addiu $v0, $v0, -7680
   // 0x002ae468: sw $v0, 0($a0)
   // 0x002ae46c: sw $v0, 4($a0)
-  // 0x002ae470: unknown op=0x29 raw=0xa48002f2
+  // 0x002ae470: sh $zero, 754($a0)
   // 0x002ae474: jal 0x0023eec0
   // 0x002ae478: nop
-  // 0x002ae47c: unknown op=0x24 raw=0x9203038b
+  // 0x002ae47c: lbu $v1, 907($s0)
   // 0x002ae480: sll $a0, $v1, 2
   // 0x002ae484: addiu $v1, $gp, -28016
   // 0x002ae488: addu $v1, $v1, $a0

@@ -7,8 +7,8 @@ int FUN_0023C250(){
   // 0x0023c260: lw $v1, 0($v0)
   // 0x0023c264: lui $v0, 0x0016
   // 0x0023c268: addiu $v0, $v0, 13632
-  // 0x0023c26c: unknown op=0x00 raw=0x00621026
-  // 0x0023c270: unknown op=0x00 raw=0x0002102b
+  // 0x0023c26c: xor $v0, $v1, $v0
+  // 0x0023c270: sltu $v0, $zero, $v0
   // 0x0023c274: jr $ra
   // 0x0023c278: nop
   // 0x0023c27c: nop

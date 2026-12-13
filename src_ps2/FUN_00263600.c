@@ -7,8 +7,8 @@ int FUN_00263600(){
   // 0x00263610: andi $v0, $v0, 0x000f
   // 0x00263614: beq $v0, $zero, -> 0x00263620
   // 0x00263618: nop
-  // 0x0026361c: unknown op=0x00 raw=0x0000000d
-  // 0x00263620: unknown op=0x21 raw=0x87839010
+  // 0x0026361c: break // breakpoint
+  // 0x00263620: lh $v1, -28656($gp)
   // 0x00263624: addiu $v0, $zero, 128
   // 0x00263628: bne $v1, $v0, -> 0x0026363c
   // 0x0026362c: nop

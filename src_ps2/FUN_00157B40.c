@@ -8,11 +8,11 @@ int FUN_00157B40(){
   // 0x00157b54: lw $v0, 0($v0)
   // 0x00157b58: beq $v0, $zero, -> 0x00157b7c
   // 0x00157b5c: nop
-  // 0x00157b60: unknown op=0x25 raw=0x94430178
+  // 0x00157b60: lhu $v1, 376($v0)
   // 0x00157b64: bne $v1, $a0, -> 0x00157b7c
   // 0x00157b68: nop
   // 0x00157b6c: addiu $v1, $zero, 8
-  // 0x00157b70: unknown op=0x29 raw=0xa44304c4
+  // 0x00157b70: sh $v1, 1220($v0)
   // 0x00157b74: beq $zero, $zero, -> 0x00157b9c
   // 0x00157b78: nop
   // 0x00157b7c: nop

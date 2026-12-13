@@ -12,7 +12,7 @@ int FUN_0010D480(){
   // 0x0010d4a4: addiu $a0, $zero, 4
   // 0x0010d4a8: ori $v1, $v1, 0xf000
   // 0x0010d4ac: sw $a0, 0($v1)
-  // 0x0010d4b0: unknown op=0x00 raw=0x0000000f
+  // 0x0010d4b0: sync // sinkron PS2
   // 0x0010d4b4: beq $v0, $zero, -> 0x0010d4c8
   // 0x0010d4b8: lui $v1, 0x1000
   // 0x0010d4bc: jal 0x00115be8

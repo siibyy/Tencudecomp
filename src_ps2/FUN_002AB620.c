@@ -9,7 +9,7 @@ int FUN_002AB620(){
   // 0x002ab638: VU/COP2 0x7cc30000
   // 0x002ab63c: VU/COP2 0x7cc20010
   // 0x002ab640: addiu $v0, $zero, -256
-  // 0x002ab644: unknown op=0x00 raw=0x00821024
+  // 0x002ab644: and $v0, $a0, $v0
   // 0x002ab648: andi $v1, $a0, 0x0080
   // 0x002ab64c: beq $v1, $zero, -> 0x002ab678
   // 0x002ab650: nop

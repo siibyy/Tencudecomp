@@ -1,7 +1,7 @@
 // Tenchu Wrath of Heaven PS2 - FUN_002D6790 size 64
 int FUN_002D6790(){
   // 0x002d6790: sll $v1, $a1, 3
-  // 0x002d6794: unknown op=0x00 raw=0x00651823
+  // 0x002d6794: subu $v1, $v1, $a1
   // 0x002d6798: sll $a1, $v1, 2
   // 0x002d679c: addu $a0, $a0, $a1
   // 0x002d67a0: lui $v1, 0x0044

@@ -6,7 +6,7 @@ int FUN_001A3430(){
   // 0x001a343c: VU/COP2 0x7fb00000
   // 0x001a3440: daddu $s1, $a0, $zero // 64-bit PS2
   // 0x001a3444: daddu $s0, $a1, $zero // 64-bit PS2
-  // 0x001a3448: unknown op=0x21 raw=0x84a305d2
+  // 0x001a3448: lh $v1, 1490($a1)
   // 0x001a344c: beq $v1, $zero, -> 0x001a3500
   // 0x001a3450: nop
   // 0x001a3454: addiu $a0, $zero, 6

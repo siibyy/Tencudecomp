@@ -5,7 +5,7 @@ int FUN_001CCBE0(){
   // 0x001ccbe8: VU/COP2 0x7fb10010
   // 0x001ccbec: VU/COP2 0x7fb00000
   // 0x001ccbf0: lui $at, 0x0164
-  // 0x001ccbf4: unknown op=0x25 raw=0x9423a440
+  // 0x001ccbf4: lhu $v1, -23488($at)
   // 0x001ccbf8: addiu $v0, $zero, 1
   // 0x001ccbfc: beq $v1, $v0, -> 0x001ccc10
   // 0x001ccc00: nop

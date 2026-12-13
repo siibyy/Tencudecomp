@@ -5,8 +5,8 @@ int FUN_002D57A0(){
   // 0x002d57a8: VU/COP2 0x7fb10010
   // 0x002d57ac: VU/COP2 0x7fb00000
   // 0x002d57b0: daddu $s0, $a0, $zero // 64-bit PS2
-  // 0x002d57b4: unknown op=0x21 raw=0x848363cc
-  // 0x002d57b8: unknown op=0x0a raw=0x28610010
+  // 0x002d57b4: lh $v1, 25548($a0)
+  // 0x002d57b8: slti $at, $v1, 16
   // 0x002d57bc: beq $at, $zero, -> 0x002d58c4
   // 0x002d57c0: nop
   // 0x002d57c4: addiu $a0, $zero, 6

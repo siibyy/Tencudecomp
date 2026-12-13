@@ -5,7 +5,7 @@ int FUN_0016C1D0(){
   // 0x0016c1d8: jal 0x0016c0b0
   // 0x0016c1dc: nop
   // 0x0016c1e0: lui $at, 0x0164
-  // 0x0016c1e4: unknown op=0x25 raw=0x9424a440
+  // 0x0016c1e4: lhu $a0, -23488($at)
   // 0x0016c1e8: addiu $v1, $zero, 2
   // 0x0016c1ec: beq $a0, $v1, -> 0x0016c260
   // 0x0016c1f0: nop

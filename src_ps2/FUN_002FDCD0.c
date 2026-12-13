@@ -13,7 +13,7 @@ int FUN_002FDCD0(){
   // 0x002fdcf8: nop
   // 0x002fdcfc: lw $v1, 88($s1)
   // 0x002fdd00: lw $v0, 84($s1)
-  // 0x002fdd04: unknown op=0x00 raw=0x0062082a
+  // 0x002fdd04: slt $at, $v1, $v0 // 1 kalau rs < rt
   // 0x002fdd08: beq $at, $zero, -> 0x002fdde4
   // 0x002fdd0c: nop
 }

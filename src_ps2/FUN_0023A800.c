@@ -14,6 +14,6 @@ int FUN_0023A800(){
   // 0x0023a82c: daddu $v0, $zero, $zero // 64-bit PS2
   // 0x0023a830: beq $zero, $zero, -> 0x0023b508
   // 0x0023a834: nop
-  // 0x0023a838: unknown op=0x21 raw=0x86020580
+  // 0x0023a838: lh $v0, 1408($s0)
   // 0x0023a83c: blez $v0, -> 0x0023a850 // if <=0
 }

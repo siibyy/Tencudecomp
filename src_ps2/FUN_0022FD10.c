@@ -6,7 +6,7 @@ int FUN_0022FD10(){
   // 0x0022fd1c: addiu $s0, $zero, 1
   // 0x0022fd20: lw $v1, -28736($gp)
   // 0x0022fd24: lui $v0, 0x0004
-  // 0x0022fd28: unknown op=0x00 raw=0x00621024
+  // 0x0022fd28: and $v0, $v1, $v0
   // 0x0022fd2c: bne $v0, $zero, -> 0x0022fd78
   // 0x0022fd30: nop
   // 0x0022fd34: lui $at, 0x0050

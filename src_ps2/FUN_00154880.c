@@ -8,9 +8,9 @@ int FUN_00154880(){
   // 0x00154894: addu $v0, $v0, $v1
   // 0x00154898: lw $s0, 0($v0)
   // 0x0015489c: lui $at, 0x004f
-  // 0x001548a0: unknown op=0x31 raw=0xc4207948
+  // 0x001548a0: lwc2 $vf0, 31048($at) // VU PS2
   // 0x001548a4: lw $v0, 628($s0)
-  // 0x001548a8: unknown op=0x39 raw=0xe4400050
+  // 0x001548a8: swc1 $f0, 80($v0) // FPU float
   // 0x001548ac: lw $v1, 684($s0)
   // 0x001548b0: addiu $v0, $zero, 49
   // 0x001548b4: beq $v1, $v0, -> 0x001548c8

@@ -5,7 +5,7 @@ int FUN_002DD0C0(){
   // 0x002dd0c8: lw $v0, -27732($gp)
   // 0x002dd0cc: addiu $v0, $v0, 1
   // 0x002dd0d0: sw $v0, -27732($gp)
-  // 0x002dd0d4: unknown op=0x29 raw=0xa4850006
+  // 0x002dd0d4: sh $a1, 6($a0)
   // 0x002dd0d8: andi $v0, $a1, 0x7f00
   // 0x002dd0dc: sll $v0, $v0, 17
   // 0x002dd0e0: sw $v0, 0($a0)

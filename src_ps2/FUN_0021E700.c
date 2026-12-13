@@ -12,8 +12,6 @@ int FUN_0021E700(){
   // 0x0021e724: beq $zero, $zero, -> 0x0021e764
   // 0x0021e728: nop
   // 0x0021e72c: addu $v1, $a1, $s0
-  // 0x0021e730: unknown op=0x20 raw=0x80630002
+  // 0x0021e730: lb $v1, 2($v1)
   // 0x0021e734: beq $v1, $zero, -> 0x0021e760
   // 0x0021e738: nop
-  // 0x0021e73c: unknown op=0x00 raw=0x00031e3c
-}

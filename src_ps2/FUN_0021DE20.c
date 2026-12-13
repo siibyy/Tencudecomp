@@ -2,8 +2,8 @@
 int FUN_0021DE20(){
   // 0x0021de20: daddu $v0, $zero, $zero // 64-bit PS2
   // 0x0021de24: lw $a1, 1264($a0)
-  // 0x0021de28: unknown op=0x24 raw=0x90a7038b
-  // 0x0021de2c: unknown op=0x24 raw=0x9083009c
+  // 0x0021de28: lbu $a3, 907($a1)
+  // 0x0021de2c: lbu $v1, 156($a0)
   // 0x0021de30: beq $v1, $zero, -> 0x0021de44
   // 0x0021de34: nop
   // 0x0021de38: addiu $v0, $zero, 1

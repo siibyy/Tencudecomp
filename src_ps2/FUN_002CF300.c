@@ -4,7 +4,7 @@ int FUN_002CF300(){
   // 0x002cf304: sd $ra, 16($sp) // PS2 64-bit Store Doubleword
   // 0x002cf308: VU/COP2 0x7fb00000
   // 0x002cf30c: andi $s0, $a0, 0xffff
-  // 0x002cf310: unknown op=0x0a raw=0x2a010018
+  // 0x002cf310: slti $at, $s0, 24
   // 0x002cf314: bne $at, $zero, -> 0x002cf328
   // 0x002cf318: nop
   // 0x002cf31c: addiu $v0, $zero, -1

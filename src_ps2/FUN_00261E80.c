@@ -13,7 +13,7 @@ int FUN_00261E80(){
   // 0x00261ea8: daddu $s6, $a1, $zero // 64-bit PS2
   // 0x00261eac: daddu $s2, $a2, $zero // 64-bit PS2
   // 0x00261eb0: addiu $s0, $zero, 1
-  // 0x00261eb4: unknown op=0x24 raw=0x90830184
+  // 0x00261eb4: lbu $v1, 388($a0)
   // 0x00261eb8: bne $v1, $zero, -> 0x002621c0
   // 0x00261ebc: nop
 }

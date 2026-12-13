@@ -10,7 +10,7 @@ int FUN_002426C0(){
   // 0x002426dc: addu $v1, $v1, $a0
   // 0x002426e0: sw $a2, 16($v1)
   // 0x002426e4: addiu $a3, $a3, 1
-  // 0x002426e8: unknown op=0x0a raw=0x28e3003c
+  // 0x002426e8: slti $v1, $a3, 60
   // 0x002426ec: bne $v1, $zero, -> 0x002426d0
   // 0x002426f0: nop
   // 0x002426f4: sw $a1, 4($a0)

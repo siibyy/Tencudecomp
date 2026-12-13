@@ -9,11 +9,11 @@ int FUN_00213F60(){
   // 0x00213f78: lw $s0, 168($v0)
   // 0x00213f7c: lw $v1, -28756($gp)
   // 0x00213f80: lui $v0, 0x0800
-  // 0x00213f84: unknown op=0x00 raw=0x00621024
+  // 0x00213f84: and $v0, $v1, $v0
   // 0x00213f88: beq $v0, $zero, -> 0x00213fa0
   // 0x00213f8c: nop
   // 0x00213f90: lui $v0, 0x4248
-  // 0x00213f94: unknown op=0x11 raw=0x44820000
+  // 0x00213f94: COP1 FPU 0x44820000 // hitung 3D
   // 0x00213f98: beq $zero, $zero, -> 0x00213fa8
   // 0x00213f9c: nop
 }

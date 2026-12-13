@@ -13,7 +13,7 @@ int FUN_002FE980(){
   // 0x002fe9a8: sll $v0, $v0, 1
   // 0x002fe9ac: addu $v0, $v0, $v1
   // 0x002fe9b0: sll $v0, $v0, 6
-  // 0x002fe9b4: unknown op=0x00 raw=0x00431823
+  // 0x002fe9b4: subu $v1, $v0, $v1
   // 0x002fe9b8: sll $v0, $v1, 3
-  // 0x002fe9bc: unknown op=0x00 raw=0x00431023
+  // 0x002fe9bc: subu $v0, $v0, $v1
 }

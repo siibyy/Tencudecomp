@@ -8,7 +8,7 @@ int FUN_001B05F0(){
   // 0x001b0604: VU/COP2 0x7fb20020
   // 0x001b0608: VU/COP2 0x7fb10010
   // 0x001b060c: VU/COP2 0x7fb00000
-  // 0x001b0610: unknown op=0x21 raw=0x87849004
+  // 0x001b0610: lh $a0, -28668($gp)
   // 0x001b0614: addiu $v1, $zero, 6
   // 0x001b0618: bne $a0, $v1, -> 0x001b0730
   // 0x001b061c: nop

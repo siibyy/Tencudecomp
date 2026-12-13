@@ -9,11 +9,11 @@ int FUN_00139400(){
   // 0x00139418: addiu $a0, $zero, 100
   // 0x0013941c: jal 0x00151650
   // 0x00139420: nop
-  // 0x00139424: unknown op=0x0a raw=0x2841003d
+  // 0x00139424: slti $at, $v0, 61
   // 0x00139428: bne $at, $zero, -> 0x00139440
   // 0x0013942c: nop
   // 0x00139430: addiu $v0, $zero, 10
-  // 0x00139434: unknown op=0x29 raw=0xa62202f6
+  // 0x00139434: sh $v0, 758($s1)
   // 0x00139438: beq $zero, $zero, -> 0x00139448
   // 0x0013943c: nop
 }

@@ -15,5 +15,5 @@ int FUN_00114318(){
   // 0x00114348: ori $a1, $a1, 0x0006
   // 0x0011434c: jal 0x0010fe18
   // 0x00114350: daddu $a2, $zero, $zero // 64-bit PS2
-  // 0x00114354: unknown op=0x01 raw=0x04430003
+  // 0x00114354: bgezl $v0, -> 0x00114364 // LAST ONE!
 }

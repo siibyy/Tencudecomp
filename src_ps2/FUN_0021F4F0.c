@@ -5,8 +5,8 @@ int FUN_0021F4F0(){
   // 0x0021f4f8: daddu $a2, $a1, $zero // 64-bit PS2
   // 0x0021f4fc: addiu $v0, $zero, 1
   // 0x0021f500: lui $at, 0x0059
-  // 0x0021f504: unknown op=0x28 raw=0xa022eb3a
-  // 0x0021f508: unknown op=0x21 raw=0x87839004
+  // 0x0021f504: sb $v0, -5318($at)
+  // 0x0021f508: lh $v1, -28668($gp)
   // 0x0021f50c: addiu $v0, $zero, 18
   // 0x0021f510: beq $v1, $v0, -> 0x0021f58c
   // 0x0021f514: nop

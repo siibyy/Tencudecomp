@@ -12,8 +12,8 @@ int FUN_00223F40(){
   // 0x00223f64: lw $a0, -28764($gp)
   // 0x00223f68: addiu $v1, $s2, 63
   // 0x00223f6c: addiu $v0, $zero, -64
-  // 0x00223f70: unknown op=0x00 raw=0x00621024
+  // 0x00223f70: and $v0, $v1, $v0
   // 0x00223f74: addiu $s1, $v0, 64
-  // 0x00223f78: unknown op=0x00 raw=0x0224082a
+  // 0x00223f78: slt $at, $s1, $a0 // 1 kalau rs < rt
   // 0x00223f7c: bne $at, $zero, -> 0x00223f90
 }

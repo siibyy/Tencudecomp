@@ -12,8 +12,8 @@ int FUN_002CEDD0(){
   // 0x002cedf4: jal 0x00121cd8
   // 0x002cedf8: nop
   // 0x002cedfc: addiu $v0, $zero, 848
-  // 0x002cee00: unknown op=0x29 raw=0xa7a20030
+  // 0x002cee00: sh $v0, 48($sp)
   // 0x002cee04: sll $v0, $s1, 1
   // 0x002cee08: andi $v0, $v0, 0xffff
-  // 0x002cee0c: unknown op=0x28 raw=0xa3a20040
+  // 0x002cee0c: sb $v0, 64($sp)
 }

@@ -5,10 +5,10 @@ int FUN_0029D410(){
   // 0x0029d418: nop
   // 0x0029d41c: sll $v1, $a0, 4
   // 0x0029d420: addu $v1, $a1, $v1
-  // 0x0029d424: unknown op=0x3e raw=0xf8600000
+  // 0x0029d424: lwu $zero, 0($v1) // PS2 LWU
   // 0x0029d428: addiu $a0, $a0, 1
   // 0x0029d42c: nop
-  // 0x0029d430: unknown op=0x0a raw=0x28830003
+  // 0x0029d430: slti $v1, $a0, 3
   // 0x0029d434: bne $v1, $zero, -> 0x0029d41c
   // 0x0029d438: nop
   // 0x0029d43c: jr $ra

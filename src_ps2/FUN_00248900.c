@@ -8,7 +8,7 @@ int FUN_00248900(){
   // 0x00248914: VU/COP2 0x7fb20030
   // 0x00248918: VU/COP2 0x7fb10020
   // 0x0024891c: VU/COP2 0x7fb00010
-  // 0x00248920: unknown op=0x39 raw=0xe7b40000
+  // 0x00248920: swc1 $f20, 0($sp) // FPU float
   // 0x00248924: daddu $s0, $a0, $zero // 64-bit PS2
   // 0x00248928: daddu $s1, $a1, $zero // 64-bit PS2
   // 0x0024892c: daddu $s5, $a2, $zero // 64-bit PS2

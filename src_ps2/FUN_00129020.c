@@ -14,6 +14,6 @@ int FUN_00129020(){
   // 0x0012904c: daddu $s7, $a0, $zero // 64-bit PS2
   // 0x00129050: daddu $s6, $a1, $zero // 64-bit PS2
   // 0x00129054: daddu $s5, $a2, $zero // 64-bit PS2
-  // 0x00129058: unknown op=0x24 raw=0x90a4043e
-  // 0x0012905c: unknown op=0x0a raw=0x28810006
+  // 0x00129058: lbu $a0, 1086($a1)
+  // 0x0012905c: slti $at, $a0, 6
 }

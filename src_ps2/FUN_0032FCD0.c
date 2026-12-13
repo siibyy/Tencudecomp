@@ -14,6 +14,6 @@ int FUN_0032FCD0(){
   // 0x0032fcfc: beq $zero, $zero, -> 0x0032fd6c
   // 0x0032fd00: nop
   // 0x0032fd04: lui $at, 0x0164
-  // 0x0032fd08: unknown op=0x25 raw=0x9423a440
+  // 0x0032fd08: lhu $v1, -23488($at)
   // 0x0032fd0c: addiu $v0, $zero, 1
 }

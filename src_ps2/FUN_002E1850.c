@@ -11,8 +11,8 @@ int FUN_002E1850(){
   // 0x002e1870: lq $t0, 32($v0) // PS2 128-bit
   // 0x002e1874: VU/COP2 0x7c880000
   // 0x002e1878: lw $v0, -31048($gp)
-  // 0x002e187c: unknown op=0x31 raw=0xc4400034
-  // 0x002e1880: unknown op=0x39 raw=0xe7a00050
+  // 0x002e187c: lwc2 $vf0, 52($v0) // VU PS2
+  // 0x002e1880: swc1 $f0, 80($sp) // FPU float
   // 0x002e1884: addiu $v0, $sp, 64
   // 0x002e1888: lq $t0, 0($a2) // PS2 128-bit
   // 0x002e188c: VU/COP2 0x7c480000

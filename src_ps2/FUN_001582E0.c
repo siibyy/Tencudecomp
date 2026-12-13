@@ -10,10 +10,10 @@ int FUN_001582E0(){
   // 0x001582fc: daddu $s0, $a2, $zero // 64-bit PS2
   // 0x00158300: lw $v1, -28756($gp)
   // 0x00158304: lui $v0, 0x0800
-  // 0x00158308: unknown op=0x00 raw=0x00621024
+  // 0x00158308: and $v0, $v1, $v0
   // 0x0015830c: addiu $a3, $zero, 50
   // 0x00158310: addiu $a1, $zero, 60
-  // 0x00158314: unknown op=0x00 raw=0x00a2380a
+  // 0x00158314: movz $a3, $a1, $v0 // pindah kalau nol
   // 0x00158318: lui $v0, 0x8888
   // 0x0015831c: ori $v0, $v0, 0x8889
 }

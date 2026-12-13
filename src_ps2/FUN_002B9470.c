@@ -10,10 +10,10 @@ int FUN_002B9470(){
   // 0x002b948c: VU/COP2 0x7fb00000
   // 0x002b9490: daddu $s5, $a0, $zero // 64-bit PS2
   // 0x002b9494: daddu $s4, $a1, $zero // 64-bit PS2
-  // 0x002b9498: unknown op=0x00 raw=0x012b001a
+  // 0x002b9498: div $t1, $t3
   // 0x002b949c: nop
   // 0x002b94a0: nop
-  // 0x002b94a4: unknown op=0x00 raw=0x00009012
+  // 0x002b94a4: mflo $s2
   // 0x002b94a8: MMI PS2 0x714b001a
   // 0x002b94ac: nop
 }

@@ -14,6 +14,6 @@ int FUN_00229D70(){
   // 0x00229d9c: nop
   // 0x00229da0: sw $zero, 144($v1)
   // 0x00229da4: sw $zero, 140($v1)
-  // 0x00229da8: unknown op=0x21 raw=0x87838ef0
+  // 0x00229da8: lh $v1, -28944($gp)
   // 0x00229dac: beq $v1, $zero, -> 0x00229df0
 }

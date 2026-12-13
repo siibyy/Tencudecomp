@@ -13,7 +13,7 @@ int FUN_00127A70(){
   // 0x00127a98: jal 0x00127428
   // 0x00127a9c: daddu $a1, $s0, $zero // 64-bit PS2
   // 0x00127aa0: lw $a3, 0($sp)
-  // 0x00127aa4: unknown op=0x0b raw=0x2ce20002
+  // 0x00127aa4: sltiu $v0, $a3, 2
   // 0x00127aa8: beq $v0, $zero, -> 0x00127ab8
   // 0x00127aac: daddu $a1, $sp, $zero // 64-bit PS2
 }

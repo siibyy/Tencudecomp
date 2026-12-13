@@ -13,7 +13,7 @@ int FUN_0019CB20(){
   // 0x0019cb48: nop
   // 0x0019cb4c: sll $v0, $s1, 2
   // 0x0019cb50: addu $v0, $v0, $s2
-  // 0x0019cb54: unknown op=0x31 raw=0xc4410080
+  // 0x0019cb54: lwc2 $vf1, 128($v0) // VU PS2
   // 0x0019cb58: lui $v0, 0x3ca3
   // 0x0019cb5c: ori $v0, $v0, 0xd70a
 }

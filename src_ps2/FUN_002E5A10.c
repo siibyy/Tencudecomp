@@ -15,5 +15,5 @@ int FUN_002E5A10(){
   // 0x002e5a40: lw $v1, 4($a1)
   // 0x002e5a44: andi $s1, $v1, 0x007f
   // 0x002e5a48: addiu $s5, $s5, 8
-  // 0x002e5a4c: unknown op=0x0a raw=0x2a210011
+  // 0x002e5a4c: slti $at, $s1, 17
 }

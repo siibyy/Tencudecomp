@@ -8,7 +8,7 @@ int FUN_00157BF0(){
   // 0x00157c04: jal 0x00246b50
   // 0x00157c08: nop
   // 0x00157c0c: sll $v1, $s0, 3
-  // 0x00157c10: unknown op=0x00 raw=0x00701823
+  // 0x00157c10: subu $v1, $v1, $s0
   // 0x00157c14: sll $a0, $v1, 2
   // 0x00157c18: lui $v1, 0x0164
   // 0x00157c1c: addiu $v1, $v1, -23504

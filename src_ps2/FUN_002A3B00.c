@@ -8,7 +8,7 @@ int FUN_002A3B00(){
   // 0x002a3b14: addu $v1, $v1, $a0
   // 0x002a3b18: sw $zero, 0($v1)
   // 0x002a3b1c: addiu $a1, $a1, 1
-  // 0x002a3b20: unknown op=0x0a raw=0x28a30002
+  // 0x002a3b20: slti $v1, $a1, 2
   // 0x002a3b24: bne $v1, $zero, -> 0x002a3b0c
   // 0x002a3b28: nop
   // 0x002a3b2c: jr $ra

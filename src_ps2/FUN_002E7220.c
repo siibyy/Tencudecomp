@@ -10,10 +10,10 @@ int FUN_002E7220(){
   // 0x002e723c: sll $v0, $v0, 2
   // 0x002e7240: addu $v1, $a0, $v0
   // 0x002e7244: addiu $v0, $v1, 80
-  // 0x002e7248: unknown op=0x25 raw=0x94630078
+  // 0x002e7248: lhu $v1, 120($v1)
   // 0x002e724c: bne $v1, $zero, -> 0x002e7264
   // 0x002e7250: nop
   // 0x002e7254: addiu $v1, $zero, 1
-  // 0x002e7258: unknown op=0x29 raw=0xa4430028
+  // 0x002e7258: sh $v1, 40($v0)
   // 0x002e725c: beq $zero, $zero, -> 0x002e7280
 }

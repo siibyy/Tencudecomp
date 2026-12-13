@@ -10,7 +10,7 @@ int FUN_00107FA8(){
   // 0x00107fc4: ori $v0, $v0, 0x2020
   // 0x00107fc8: lw $v1, 0($v0)
   // 0x00107fcc: andi $v1, $v1, 0x0007
-  // 0x00107fd0: unknown op=0x00 raw=0x00031823
+  // 0x00107fd0: subu $v1, $zero, $v1
   // 0x00107fd4: andi $a1, $v1, 0x0007
   // 0x00107fd8: beq $a1, $zero, -> 0x00107ff8
   // 0x00107fdc: addiu $s1, $zero, 1

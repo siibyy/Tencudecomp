@@ -2,7 +2,7 @@
 int FUN_002E6660(){
   // 0x002e6660: addiu $sp, $sp, -16
   // 0x002e6664: sd $ra, 0($sp) // PS2 64-bit Store Doubleword
-  // 0x002e6668: unknown op=0x25 raw=0x94820000
+  // 0x002e6668: lhu $v0, 0($a0)
   // 0x002e666c: beq $a1, $zero, -> 0x002e668c
   // 0x002e6670: nop
   // 0x002e6674: addiu $a0, $a0, 16

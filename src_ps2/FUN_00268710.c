@@ -11,8 +11,8 @@ int FUN_00268710(){
   // 0x00268730: VU/COP2 0x7e030090
   // 0x00268734: beq $zero, $zero, -> 0x00268770
   // 0x00268738: nop
-  // 0x0026873c: unknown op=0x25 raw=0x9603016a
-  // 0x00268740: unknown op=0x0a raw=0x28610002
+  // 0x0026873c: lhu $v1, 362($s0)
+  // 0x00268740: slti $at, $v1, 2
   // 0x00268744: bne $at, $zero, -> 0x00268768
   // 0x00268748: nop
   // 0x0026874c: addiu $a0, $s0, 144

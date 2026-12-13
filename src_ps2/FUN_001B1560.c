@@ -5,9 +5,9 @@ int FUN_001B1560(){
   // 0x001b1568: VU/COP2 0x7fb20030
   // 0x001b156c: VU/COP2 0x7fb10020
   // 0x001b1570: VU/COP2 0x7fb00010
-  // 0x001b1574: unknown op=0x39 raw=0xe7b40000
+  // 0x001b1574: swc1 $f20, 0($sp) // FPU float
   // 0x001b1578: daddu $s2, $a0, $zero // 64-bit PS2
-  // 0x001b157c: unknown op=0x11 raw=0x46006506
+  // 0x001b157c: COP1 FPU 0x46006506 // hitung 3D
   // 0x001b1580: daddu $s1, $a1, $zero // 64-bit PS2
   // 0x001b1584: daddu $s0, $a2, $zero // 64-bit PS2
   // 0x001b1588: lui $a0, 0x001b

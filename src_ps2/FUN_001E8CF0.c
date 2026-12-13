@@ -6,7 +6,7 @@ int FUN_001E8CF0(){
   // 0x001e8cfc: VU/COP2 0x7fb10010
   // 0x001e8d00: VU/COP2 0x7fb00000
   // 0x001e8d04: lui $v0, 0xc47a
-  // 0x001e8d08: unknown op=0x11 raw=0x44826000
+  // 0x001e8d08: COP1 FPU 0x44826000 // hitung 3D
   // 0x001e8d0c: lui $v0, 0x44b5
   // 0x001e8d10: ori $v0, $v0, 0x4000
   // 0x001e8d14: sw $v0, 64($sp)

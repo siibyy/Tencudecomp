@@ -14,6 +14,6 @@ int FUN_002EBB00(){
   // 0x002ebb2c: lw $v1, 580($s2)
   // 0x002ebb30: lw $a0, 212($v1)
   // 0x002ebb34: lui $v1, 0x0200
-  // 0x002ebb38: unknown op=0x00 raw=0x00831824
+  // 0x002ebb38: and $v1, $a0, $v1
   // 0x002ebb3c: bne $v1, $zero, -> 0x002ebb8c
 }

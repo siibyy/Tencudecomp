@@ -3,9 +3,9 @@ int FUN_002A4EE0(){
   // 0x002a4ee0: beq $a0, $zero, -> 0x002a4ef8
   // 0x002a4ee4: nop
   // 0x002a4ee8: andi $a1, $a1, 0xffff
-  // 0x002a4eec: unknown op=0x25 raw=0x948302f0
+  // 0x002a4eec: lhu $v1, 752($a0)
   // 0x002a4ef0: or $v1, $v1, $a1
-  // 0x002a4ef4: unknown op=0x29 raw=0xa48302f0
+  // 0x002a4ef4: sh $v1, 752($a0)
   // 0x002a4ef8: jr $ra
   // 0x002a4efc: nop
   // 0x002a4f00: addiu $sp, $sp, -80

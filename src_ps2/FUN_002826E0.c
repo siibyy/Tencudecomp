@@ -7,13 +7,13 @@ int FUN_002826E0(){
   // 0x002826f0: VU/COP2 0x7fb20040
   // 0x002826f4: VU/COP2 0x7fb10030
   // 0x002826f8: VU/COP2 0x7fb00020
-  // 0x002826fc: unknown op=0x39 raw=0xe7b80010
-  // 0x00282700: unknown op=0x39 raw=0xe7b7000c
-  // 0x00282704: unknown op=0x39 raw=0xe7b60008
-  // 0x00282708: unknown op=0x39 raw=0xe7b50004
-  // 0x0028270c: unknown op=0x39 raw=0xe7b40000
+  // 0x002826fc: swc1 $f24, 16($sp) // FPU float
+  // 0x00282700: swc1 $f23, 12($sp) // FPU float
+  // 0x00282704: swc1 $f22, 8($sp) // FPU float
+  // 0x00282708: swc1 $f21, 4($sp) // FPU float
+  // 0x0028270c: swc1 $f20, 0($sp) // FPU float
   // 0x00282710: daddu $s3, $a0, $zero // 64-bit PS2
   // 0x00282714: daddu $s2, $zero, $zero // 64-bit PS2
   // 0x00282718: lw $s1, 1176($a0)
-  // 0x0028271c: unknown op=0x31 raw=0xc6200110
+  // 0x0028271c: lwc2 $vf0, 272($s1) // VU PS2
 }

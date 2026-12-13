@@ -15,5 +15,5 @@ int FUN_00120140(){
   // 0x00120170: ori $v0, $v0, 0xfffe
   // 0x00120174: lui $t5, 0x0038
   // 0x00120178: lui $v1, 0xffff
-  // 0x0012017c: unknown op=0x00 raw=0x00e24824
+  // 0x0012017c: and $t1, $a3, $v0
 }

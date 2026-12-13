@@ -14,6 +14,6 @@ int FUN_002234C0(){
   // 0x002234ec: daddu $a0, $s0, $zero // 64-bit PS2
   // 0x002234f0: jal 0x00223260
   // 0x002234f4: nop
-  // 0x002234f8: unknown op=0x00 raw=0x0002102b
+  // 0x002234f8: sltu $v0, $zero, $v0
   // 0x002234fc: ld $ra, 16($sp) // PS2 64-bit Load Doubleword
 }

@@ -7,8 +7,8 @@ int FUN_002B0EE0(){
   // 0x002b0ef0: jal 0x002b0e50
   // 0x002b0ef4: nop
   // 0x002b0ef8: sw $zero, 44($s0)
-  // 0x002b0efc: unknown op=0x28 raw=0xa200005e
-  // 0x002b0f00: unknown op=0x28 raw=0xa200005f
+  // 0x002b0efc: sb $zero, 94($s0)
+  // 0x002b0f00: sb $zero, 95($s0)
   // 0x002b0f04: sw $zero, 32($s0)
   // 0x002b0f08: sw $zero, 36($s0)
   // 0x002b0f0c: sw $zero, 40($s0)

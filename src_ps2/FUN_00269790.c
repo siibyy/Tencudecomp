@@ -6,7 +6,7 @@ int FUN_00269790(){
   // 0x0026979c: daddu $s0, $a0, $zero // 64-bit PS2
   // 0x002697a0: bne $s0, $zero, -> 0x002697b4
   // 0x002697a4: nop
-  // 0x002697a8: unknown op=0x11 raw=0x44800000
+  // 0x002697a8: COP1 FPU 0x44800000 // hitung 3D
   // 0x002697ac: beq $zero, $zero, -> 0x00269800
   // 0x002697b0: nop
   // 0x002697b4: addiu $a0, $sp, 32

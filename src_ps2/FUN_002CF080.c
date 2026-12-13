@@ -11,7 +11,7 @@ int FUN_002CF080(){
   // 0x002cf0a0: jal 0x00121cd8
   // 0x002cf0a4: nop
   // 0x002cf0a8: addiu $v0, $zero, 384
-  // 0x002cf0ac: unknown op=0x29 raw=0xa7a20010
+  // 0x002cf0ac: sh $v0, 16($sp)
   // 0x002cf0b0: sw $zero, 20($sp)
   // 0x002cf0b4: addiu $a0, $sp, 16
   // 0x002cf0b8: jal 0x002ce6a0

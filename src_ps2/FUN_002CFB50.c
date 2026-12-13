@@ -15,5 +15,5 @@ int FUN_002CFB50(){
   // 0x002cfb80: addiu $sp, $sp, -32
   // 0x002cfb84: sd $ra, 0($sp) // PS2 64-bit Store Doubleword
   // 0x002cfb88: andi $v0, $a0, 0x00ff
-  // 0x002cfb8c: unknown op=0x0a raw=0x28410018
+  // 0x002cfb8c: slti $at, $v0, 24
 }

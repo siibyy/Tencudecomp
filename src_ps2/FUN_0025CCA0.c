@@ -8,7 +8,7 @@ int FUN_0025CCA0(){
   // 0x0025ccb4: daddu $s2, $a0, $zero // 64-bit PS2
   // 0x0025ccb8: lui $at, 0x0176
   // 0x0025ccbc: lw $s1, -9920($at)
-  // 0x0025ccc0: unknown op=0x21 raw=0x87849004
+  // 0x0025ccc0: lh $a0, -28668($gp)
   // 0x0025ccc4: addiu $v1, $zero, 17
   // 0x0025ccc8: beq $a0, $v1, -> 0x0025cd44
   // 0x0025cccc: nop

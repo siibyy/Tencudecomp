@@ -7,13 +7,13 @@ int FUN_0023EE50(){
   // 0x0023ee60: beq $v1, $zero, -> 0x0023eeac
   // 0x0023ee64: nop
   // 0x0023ee68: addiu $v0, $zero, 2
-  // 0x0023ee6c: unknown op=0x28 raw=0xa0820088
-  // 0x0023ee70: unknown op=0x28 raw=0xa0800089
+  // 0x0023ee6c: sb $v0, 136($a0)
+  // 0x0023ee70: sb $zero, 137($a0)
   // 0x0023ee74: lw $v1, 788($a0)
   // 0x0023ee78: addiu $v0, $zero, -16385
-  // 0x0023ee7c: unknown op=0x00 raw=0x00621024
+  // 0x0023ee7c: and $v0, $v1, $v0
   // 0x0023ee80: sw $v0, 788($a0)
-  // 0x0023ee84: unknown op=0x24 raw=0x9085038b
-  // 0x0023ee88: unknown op=0x0a raw=0x28a10002
+  // 0x0023ee84: lbu $a1, 907($a0)
+  // 0x0023ee88: slti $at, $a1, 2
   // 0x0023ee8c: beq $at, $zero, -> 0x0023eea4
 }

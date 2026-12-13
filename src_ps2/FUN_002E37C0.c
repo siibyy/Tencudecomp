@@ -9,11 +9,3 @@ int FUN_002E37C0(){
   // 0x002e37d8: lw $a1, -27700($gp)
   // 0x002e37dc: nop
   // 0x002e37e0: lw $a2, 16($a1)
-  // 0x002e37e4: unknown op=0x00 raw=0x0010243c
-  // 0x002e37e8: unknown op=0x00 raw=0x0004243f
-  // 0x002e37ec: unknown op=0x21 raw=0x84c30008
-  // 0x002e37f0: unknown op=0x00 raw=0x0064082a
-  // 0x002e37f4: bne $at, $zero, -> 0x002e3814
-  // 0x002e37f8: nop
-  // 0x002e37fc: sw $a2, 16($v0)
-}

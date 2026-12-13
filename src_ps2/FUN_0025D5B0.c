@@ -15,5 +15,5 @@ int FUN_0025D5B0(){
   // 0x0025d5e0: lui $v1, 0x0187
   // 0x0025d5e4: addiu $v1, $v1, -30836
   // 0x0025d5e8: addu $v1, $v1, $a3
-  // 0x0025d5ec: unknown op=0x28 raw=0xa0650000
+  // 0x0025d5ec: sb $a1, 0($v1)
 }

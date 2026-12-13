@@ -15,5 +15,5 @@ int FUN_00344E80(){
   // 0x00344eb0: nop
   // 0x00344eb4: sll $v1, $s0, 1
   // 0x00344eb8: addu $a0, $v1, $s3
-  // 0x00344ebc: unknown op=0x21 raw=0x84830660
+  // 0x00344ebc: lh $v1, 1632($a0)
 }

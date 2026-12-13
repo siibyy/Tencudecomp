@@ -9,11 +9,11 @@ int FUN_002D2BC0(){
   // 0x002d2bd8: addu $v1, $v0, $v1
   // 0x002d2bdc: sll $v0, $a3, 2
   // 0x002d2be0: addu $v0, $v0, $v1
-  // 0x002d2be4: unknown op=0x21 raw=0x84420000
+  // 0x002d2be4: lh $v0, 0($v0)
   // 0x002d2be8: beq $a2, $v0, -> 0x002d2c20
   // 0x002d2bec: nop
   // 0x002d2bf0: addiu $a3, $a3, 1
   // 0x002d2bf4: nop
   // 0x002d2bf8: sll $v0, $a0, 3
-  // 0x002d2bfc: unknown op=0x00 raw=0x00441023
+  // 0x002d2bfc: subu $v0, $v0, $a0
 }

@@ -14,6 +14,6 @@ int FUN_00244D40(){
   // 0x00244d6c: nop
   // 0x00244d70: lw $a3, 0($v1)
   // 0x00244d74: addiu $v1, $v1, 4
-  // 0x00244d78: unknown op=0x00 raw=0x00e65024
+  // 0x00244d78: and $t2, $a3, $a2
   // 0x00244d7c: addiu $t3, $zero, 1
 }

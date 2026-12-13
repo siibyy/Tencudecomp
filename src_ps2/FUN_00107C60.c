@@ -10,8 +10,8 @@ int FUN_00107C60(){
   // 0x00107c7c: bne $v0, $zero, -> 0x00107c94
   // 0x00107c80: daddu $s2, $a1, $zero // 64-bit PS2
   // 0x00107c84: lw $v0, 2108($s0)
-  // 0x00107c88: unknown op=0x00 raw=0x0052102a
-  // 0x00107c8c: unknown op=0x14 raw=0x5040002e
+  // 0x00107c88: slt $v0, $v0, $s2 // 1 kalau rs < rt
+  // 0x00107c8c: beql $v0, $zero, -> 0x00107d48
   // 0x00107c90: lw $v1, 2104($s0)
   // 0x00107c94: lui $v0, 0x1000
   // 0x00107c98: lui $a0, 0x8000

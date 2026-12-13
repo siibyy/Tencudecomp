@@ -9,7 +9,7 @@ int FUN_001EAE70(){
   // 0x001eae88: andi $v0, $v0, 0x8000
   // 0x001eae8c: beq $v0, $zero, -> 0x001eaeb0
   // 0x001eae90: nop
-  // 0x001eae94: unknown op=0x21 raw=0x862604b8
+  // 0x001eae94: lh $a2, 1208($s1)
   // 0x001eae98: jal 0x0023bf20
   // 0x001eae9c: nop
   // 0x001eaea0: addiu $s0, $zero, 1

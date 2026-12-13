@@ -2,9 +2,9 @@
 int FUN_002D2020(){
   // 0x002d2020: addiu $sp, $sp, -16
   // 0x002d2024: sd $ra, 0($sp) // PS2 64-bit Store Doubleword
-  // 0x002d2028: unknown op=0x29 raw=0xa780939c
-  // 0x002d202c: unknown op=0x29 raw=0xa78093a0
-  // 0x002d2030: unknown op=0x29 raw=0xa7808fdc
+  // 0x002d2028: sh $zero, -27748($gp)
+  // 0x002d202c: sh $zero, -27744($gp)
+  // 0x002d2030: sh $zero, -28708($gp)
   // 0x002d2034: lui $a0, 0x0187
   // 0x002d2038: addiu $a0, $a0, 4224
   // 0x002d203c: daddu $a1, $zero, $zero // 64-bit PS2

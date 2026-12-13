@@ -7,13 +7,13 @@ int FUN_0020A220(){
   // 0x0020a230: beq $s0, $zero, -> 0x0020a404
   // 0x0020a234: nop
   // 0x0020a238: lw $v0, 808($s0)
-  // 0x0020a23c: unknown op=0x24 raw=0x90440001
+  // 0x0020a23c: lbu $a0, 1($v0)
   // 0x0020a240: jal 0x0028b320
   // 0x0020a244: nop
   // 0x0020a248: lw $v0, 788($s0)
   // 0x0020a24c: andi $v0, $v0, 0x0001
   // 0x0020a250: beq $v0, $zero, -> 0x0020a404
   // 0x0020a254: nop
-  // 0x0020a258: unknown op=0x25 raw=0x96030178
+  // 0x0020a258: lhu $v1, 376($s0)
   // 0x0020a25c: addiu $v0, $zero, 71
 }

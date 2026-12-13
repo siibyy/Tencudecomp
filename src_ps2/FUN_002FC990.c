@@ -12,8 +12,8 @@ int FUN_002FC990(){
   // 0x002fc9b4: lui $at, 0x0005
   // 0x002fc9b8: addu $at, $a0, $at
   // 0x002fc9bc: lw $v0, 0($at)
-  // 0x002fc9c0: unknown op=0x00 raw=0x00431023
+  // 0x002fc9c0: subu $v0, $v0, $v1
   // 0x002fc9c4: addu $v0, $a2, $v0
-  // 0x002fc9c8: unknown op=0x00 raw=0x0046001a
+  // 0x002fc9c8: div $v0, $a2
   // 0x002fc9cc: nop
 }

@@ -7,9 +7,9 @@ int FUN_002466A0(){
   // 0x002466b0: sw $zero, -28640($gp)
   // 0x002466b4: addiu $v0, $zero, 64
   // 0x002466b8: sw $v0, -28644($gp)
-  // 0x002466bc: unknown op=0x29 raw=0xa7829018
+  // 0x002466bc: sh $v0, -28648($gp)
   // 0x002466c0: addiu $v0, $zero, 32
-  // 0x002466c4: unknown op=0x29 raw=0xa7829014
+  // 0x002466c4: sh $v0, -28652($gp)
   // 0x002466c8: lui $a0, 0x0164
   // 0x002466cc: addiu $a0, $a0, -23136
   // 0x002466d0: jal 0x00104010

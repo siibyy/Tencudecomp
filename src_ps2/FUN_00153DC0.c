@@ -8,7 +8,7 @@ int FUN_00153DC0(){
   // 0x00153dd4: beq $zero, $zero, -> 0x00153e10
   // 0x00153dd8: nop
   // 0x00153ddc: sll $v1, $s0, 3
-  // 0x00153de0: unknown op=0x00 raw=0x00701823
+  // 0x00153de0: subu $v1, $v1, $s0
   // 0x00153de4: sll $a0, $v1, 2
   // 0x00153de8: lui $v1, 0x0187
   // 0x00153dec: addiu $v1, $v1, 1504

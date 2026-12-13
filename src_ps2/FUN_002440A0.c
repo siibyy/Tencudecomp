@@ -12,7 +12,7 @@ int FUN_002440A0(){
   // 0x002440c4: sw $zero, 0($v1)
   // 0x002440c8: addiu $a1, $a1, 1
   // 0x002440cc: nop
-  // 0x002440d0: unknown op=0x0a raw=0x28a30040
+  // 0x002440d0: slti $v1, $a1, 64
   // 0x002440d4: bne $v1, $zero, -> 0x002440ac
   // 0x002440d8: nop
   // 0x002440dc: sw $zero, -28796($gp)

@@ -12,7 +12,7 @@ int FUN_0024B860(){
   // 0x0024b884: nop
   // 0x0024b888: addiu $s0, $s0, 1
   // 0x0024b88c: nop
-  // 0x0024b890: unknown op=0x0a raw=0x2a03001a
+  // 0x0024b890: slti $v1, $s0, 26
   // 0x0024b894: bne $v1, $zero, -> 0x0024b878
   // 0x0024b898: nop
   // 0x0024b89c: ld $ra, 16($sp) // PS2 64-bit Load Doubleword

@@ -2,8 +2,8 @@
 int FUN_00256AF0(){
   // 0x00256af0: lui $at, 0x0176
   // 0x00256af4: lw $v0, -9968($at)
-  // 0x00256af8: unknown op=0x00 raw=0x00441024
-  // 0x00256afc: unknown op=0x00 raw=0x0002102b
+  // 0x00256af8: and $v0, $v0, $a0
+  // 0x00256afc: sltu $v0, $zero, $v0
   // 0x00256b00: jr $ra
   // 0x00256b04: nop
   // 0x00256b08: nop

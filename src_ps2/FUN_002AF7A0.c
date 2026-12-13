@@ -7,7 +7,7 @@ int FUN_002AF7A0(){
   // 0x002af7b0: lw $v1, 372($a0)
   // 0x002af7b4: ori $v1, $v1, 0x0400
   // 0x002af7b8: sw $v1, 372($a0)
-  // 0x002af7bc: unknown op=0x29 raw=0xa48002f6
+  // 0x002af7bc: sh $zero, 758($a0)
   // 0x002af7c0: jr $ra
   // 0x002af7c4: nop
   // 0x002af7c8: nop

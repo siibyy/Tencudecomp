@@ -10,7 +10,7 @@ int FUN_00175E20(){
   // 0x00175e3c: daddu $s1, $zero, $zero // 64-bit PS2
   // 0x00175e40: lui $v0, 0xcfff
   // 0x00175e44: ori $v0, $v0, 0xffff
-  // 0x00175e48: unknown op=0x00 raw=0x00828024
+  // 0x00175e48: and $s0, $a0, $v0
   // 0x00175e4c: jal 0x00175a50
   // 0x00175e50: nop
   // 0x00175e54: bne $s2, $zero, -> 0x00175ec0

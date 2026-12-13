@@ -15,5 +15,5 @@ int FUN_00267E80(){
   // 0x00267eb0: addiu $a0, $s1, 288
   // 0x00267eb4: lui $a1, 0x0164
   // 0x00267eb8: addiu $a1, $a1, -23136
-  // 0x00267ebc: unknown op=0x31 raw=0xc62c0080
+  // 0x00267ebc: lwc2 $vf12, 128($s1) // VU PS2
 }

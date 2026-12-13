@@ -11,9 +11,3 @@ int FUN_002D2060(){
   // 0x002d2080: daddu $v0, $zero, $zero // 64-bit PS2
   // 0x002d2084: beq $a0, $zero, -> 0x002d20bc
   // 0x002d2088: nop
-  // 0x002d208c: unknown op=0x00 raw=0x00041e3c
-  // 0x002d2090: unknown op=0x00 raw=0x00031e3f
-  // 0x002d2094: sll $v0, $v1, 2
-  // 0x002d2098: addu $v0, $v0, $v1
-  // 0x002d209c: sll $v0, $v0, 3
-}

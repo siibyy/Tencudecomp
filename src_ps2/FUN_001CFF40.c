@@ -14,6 +14,6 @@ int FUN_001CFF40(){
   // 0x001cff6c: VU/COP2 0x7ce80000
   // 0x001cff70: lw $v0, -28608($gp)
   // 0x001cff74: addiu $v0, $v0, 112
-  // 0x001cff78: unknown op=0x36 raw=0xd8440000
-  // 0x001cff7c: unknown op=0x36 raw=0xd8450010
+  // 0x001cff78: ldc1 $f4, 0($v0) // FPU double
+  // 0x001cff7c: ldc1 $f5, 16($v0) // FPU double
 }

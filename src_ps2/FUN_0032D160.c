@@ -7,13 +7,13 @@ int FUN_0032D160(){
   // 0x0032d170: daddu $t0, $a1, $zero // 64-bit PS2
   // 0x0032d174: daddu $s0, $a3, $zero // 64-bit PS2
   // 0x0032d178: addiu $v1, $sp, 48
-  // 0x0032d17c: unknown op=0x36 raw=0xd8c80000
-  // 0x0032d180: unknown op=0x12 raw=0x4bc8426a
-  // 0x0032d184: unknown op=0x12 raw=0x4be00293
-  // 0x0032d188: unknown op=0x12 raw=0x4b09483d
-  // 0x0032d18c: unknown op=0x12 raw=0x4b09524a
-  // 0x0032d190: unknown op=0x12 raw=0x4a6903be
-  // 0x0032d194: unknown op=0x12 raw=0x4be002ac
-  // 0x0032d198: unknown op=0x12 raw=0x4be85283
-  // 0x0032d19c: unknown op=0x12 raw=0x4a0003bf
+  // 0x0032d17c: ldc1 $f8, 0($a2) // FPU double
+  // 0x0032d180: COP2 VU 0x4bc8426a // Vector Unit PS2
+  // 0x0032d184: COP2 VU 0x4be00293 // Vector Unit PS2
+  // 0x0032d188: COP2 VU 0x4b09483d // Vector Unit PS2
+  // 0x0032d18c: COP2 VU 0x4b09524a // Vector Unit PS2
+  // 0x0032d190: COP2 VU 0x4a6903be // Vector Unit PS2
+  // 0x0032d194: COP2 VU 0x4be002ac // Vector Unit PS2
+  // 0x0032d198: COP2 VU 0x4be85283 // Vector Unit PS2
+  // 0x0032d19c: COP2 VU 0x4a0003bf // Vector Unit PS2
 }

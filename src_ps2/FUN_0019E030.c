@@ -7,7 +7,7 @@ int FUN_0019E030(){
   // 0x0019e040: daddu $s1, $a0, $zero // 64-bit PS2
   // 0x0019e044: lw $v1, -28756($gp)
   // 0x0019e048: lui $v0, 0x0400
-  // 0x0019e04c: unknown op=0x00 raw=0x00621024
+  // 0x0019e04c: and $v0, $v1, $v0
   // 0x0019e050: beq $v0, $zero, -> 0x0019e064
   // 0x0019e054: nop
   // 0x0019e058: daddu $v0, $zero, $zero // 64-bit PS2

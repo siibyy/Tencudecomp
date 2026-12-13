@@ -9,7 +9,7 @@ int FUN_002C1720(){
   // 0x002c1738: daddu $s2, $a1, $zero // 64-bit PS2
   // 0x002c173c: lw $v1, -28756($gp)
   // 0x002c1740: lui $v0, 0x0400
-  // 0x002c1744: unknown op=0x00 raw=0x00621024
+  // 0x002c1744: and $v0, $v1, $v0
   // 0x002c1748: beq $v0, $zero, -> 0x002c175c
   // 0x002c174c: nop
   // 0x002c1750: daddu $v0, $zero, $zero // 64-bit PS2

@@ -11,7 +11,7 @@ int FUN_00319D80(){
   // 0x00319da0: daddu $s3, $a1, $zero // 64-bit PS2
   // 0x00319da4: daddu $s2, $a2, $zero // 64-bit PS2
   // 0x00319da8: addiu $s1, $zero, 2
-  // 0x00319dac: unknown op=0x19 raw=0x64060002
+  // 0x00319dac: daddiu $a2, $zero, 2 // 64-bit
   // 0x00319db0: lui $a0, 0x0032
   // 0x00319db4: addiu $a0, $a0, -25024
   // 0x00319db8: daddu $a1, $a0, $zero // 64-bit PS2

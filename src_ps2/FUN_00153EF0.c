@@ -11,9 +11,9 @@ int FUN_00153EF0(){
   // 0x00153f10: sw $v1, 548($a0)
   // 0x00153f14: sw $a2, 668($a0)
   // 0x00153f18: sw $a3, 672($a0)
-  // 0x00153f1c: unknown op=0x29 raw=0xa48002a4
-  // 0x00153f20: unknown op=0x29 raw=0xa48002a6
-  // 0x00153f24: unknown op=0x28 raw=0xa08002aa
-  // 0x00153f28: unknown op=0x28 raw=0xa08802ab
+  // 0x00153f1c: sh $zero, 676($a0)
+  // 0x00153f20: sh $zero, 678($a0)
+  // 0x00153f24: sb $zero, 682($a0)
+  // 0x00153f28: sb $t0, 683($a0)
   // 0x00153f2c: daddu $a2, $zero, $zero // 64-bit PS2
 }

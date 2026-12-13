@@ -12,7 +12,7 @@ int FUN_00122260(){
   // 0x00122284: sd $s2, 32($sp) // PS2 64-bit Store Doubleword
   // 0x00122288: lw $s2, 16($s0)
   // 0x0012228c: lw $s3, 16($s1)
-  // 0x00122290: unknown op=0x00 raw=0x0253102a
+  // 0x00122290: slt $v0, $s2, $s3 // 1 kalau rs < rt
   // 0x00122294: beq $v0, $zero, -> 0x001222ac
   // 0x00122298: daddu $t9, $s0, $zero // 64-bit PS2
   // 0x0012229c: daddu $s0, $s1, $zero // 64-bit PS2

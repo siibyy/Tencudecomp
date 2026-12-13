@@ -15,5 +15,5 @@ int FUN_00192370(){
   // 0x001923a0: sw $v1, 88($sp)
   // 0x001923a4: sw $v1, 72($sp)
   // 0x001923a8: addiu $v1, $zero, 1544
-  // 0x001923ac: unknown op=0x29 raw=0xa7a300c6
+  // 0x001923ac: sh $v1, 198($sp)
 }

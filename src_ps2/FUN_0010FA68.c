@@ -4,8 +4,8 @@ int FUN_0010FA68(){
   // 0x0010fa6c: bltz $a1, -> 0x0010fa84
   // 0x0010fa70: sd $ra, 0($sp) // PS2 64-bit Store Doubleword
   // 0x0010fa74: lw $v0, 32($a0)
-  // 0x0010fa78: unknown op=0x00 raw=0x00a2102a
-  // 0x0010fa7c: unknown op=0x15 raw=0x54400005
+  // 0x0010fa78: slt $v0, $a1, $v0 // 1 kalau rs < rt
+  // 0x0010fa7c: bnel $v0, $zero, -> 0x0010fa94
   // 0x0010fa80: lw $v1, 28($a0)
   // 0x0010fa84: jal 0x0010fa38
   // 0x0010fa88: nop

@@ -14,6 +14,6 @@ int FUN_0029CE30(){
   // 0x0029ce5c: daddu $s2, $t0, $zero // 64-bit PS2
   // 0x0029ce60: addiu $a0, $sp, 96
   // 0x0029ce64: addiu $a1, $s1, 384
-  // 0x0029ce68: unknown op=0x31 raw=0xc62c01f4
+  // 0x0029ce68: lwc2 $vf12, 500($s1) // VU PS2
   // 0x0029ce6c: jal 0x00104200
 }

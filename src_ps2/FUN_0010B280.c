@@ -7,7 +7,7 @@ int FUN_0010B280(){
   // 0x0010b290: lw $v1, 64($a0)
   // 0x0010b294: lw $v0, 4($v1)
   // 0x0010b298: jr $ra
-  // 0x0010b29c: unknown op=0x0b raw=0x2c420001
+  // 0x0010b29c: sltiu $v0, $v0, 1
   // 0x0010b2a0: addiu $sp, $sp, -32
   // 0x0010b2a4: daddu $v0, $a0, $zero // 64-bit PS2
   // 0x0010b2a8: sd $ra, 16($sp) // PS2 64-bit Store Doubleword

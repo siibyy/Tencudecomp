@@ -14,6 +14,6 @@ int FUN_00350AE0(){
   // 0x00350b0c: addiu $v1, $v1, 1344
   // 0x00350b10: sw $v1, 4($v0)
   // 0x00350b14: addiu $v1, $zero, 17
-  // 0x00350b18: unknown op=0x28 raw=0xa043001a
+  // 0x00350b18: sb $v1, 26($v0)
   // 0x00350b1c: ld $ra, 0($sp) // PS2 64-bit Load Doubleword
 }

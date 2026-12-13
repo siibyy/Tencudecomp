@@ -11,9 +11,9 @@ int FUN_0021DA00(){
   // 0x0021da20: daddu $s2, $zero, $zero // 64-bit PS2
   // 0x0021da24: beq $zero, $zero, -> 0x0021daec
   // 0x0021da28: nop
-  // 0x0021da2c: unknown op=0x31 raw=0xc66c0048
+  // 0x0021da2c: lwc2 $vf12, 72($s3) // VU PS2
   // 0x0021da30: jal 0x00128b90
   // 0x0021da34: nop
   // 0x0021da38: daddu $s0, $v0, $zero // 64-bit PS2
-  // 0x0021da3c: unknown op=0x31 raw=0xc66c0050
+  // 0x0021da3c: lwc2 $vf12, 80($s3) // VU PS2
 }

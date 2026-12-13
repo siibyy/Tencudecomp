@@ -8,12 +8,12 @@ int FUN_00246B50(){
   // 0x00246b64: jr $ra
   // 0x00246b68: nop
   // 0x00246b6c: nop
-  // 0x00246b70: unknown op=0x25 raw=0x97858fd8
+  // 0x00246b70: lhu $a1, -28712($gp)
   // 0x00246b74: addiu $v1, $zero, 13
   // 0x00246b78: beq $a1, $v1, -> 0x00246b88
   // 0x00246b7c: nop
-  // 0x00246b80: unknown op=0x29 raw=0xa7848fd4
-  // 0x00246b84: unknown op=0x29 raw=0xa7848fd8
+  // 0x00246b80: sh $a0, -28716($gp)
+  // 0x00246b84: sh $a0, -28712($gp)
   // 0x00246b88: jr $ra
   // 0x00246b8c: nop
 }

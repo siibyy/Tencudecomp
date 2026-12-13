@@ -11,7 +11,7 @@ int FUN_00336EA0(){
   // 0x00336ec0: beq $a0, $zero, -> 0x00336ed0
   // 0x00336ec4: nop
   // 0x00336ec8: addiu $v1, $zero, 2
-  // 0x00336ecc: unknown op=0x29 raw=0xa4830030
+  // 0x00336ecc: sh $v1, 48($a0)
   // 0x00336ed0: jr $ra
   // 0x00336ed4: nop
   // 0x00336ed8: nop

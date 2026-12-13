@@ -12,7 +12,7 @@ int FUN_002AC1E0(){
   // 0x002ac204: lui $v1, 0x2000
   // 0x002ac208: sw $v1, 792($s0)
   // 0x002ac20c: addiu $v1, $zero, 13
-  // 0x002ac210: unknown op=0x29 raw=0xa60302f2
+  // 0x002ac210: sh $v1, 754($s0)
   // 0x002ac214: ld $ra, 16($sp) // PS2 64-bit Load Doubleword
   // 0x002ac218: lq $s0, 0($sp) // PS2 128-bit
   // 0x002ac21c: addiu $sp, $sp, 32

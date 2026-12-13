@@ -15,5 +15,5 @@ int FUN_0025DDF0(){
   // 0x0025de20: lw $v1, 0($v1)
   // 0x0025de24: beq $v1, $zero, -> 0x0025dec8
   // 0x0025de28: nop
-  // 0x0025de2c: unknown op=0x25 raw=0x946404c4
+  // 0x0025de2c: lhu $a0, 1220($v1)
 }

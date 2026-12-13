@@ -9,9 +9,9 @@ int FUN_002A5A10(){
   // 0x002a5a28: nop
   // 0x002a5a2c: beq $v0, $zero, -> 0x002a5a54
   // 0x002a5a30: nop
-  // 0x002a5a34: unknown op=0x24 raw=0x9204038b
+  // 0x002a5a34: lbu $a0, 907($s0)
   // 0x002a5a38: sll $v1, $a0, 3
-  // 0x002a5a3c: unknown op=0x00 raw=0x00641823
+  // 0x002a5a3c: subu $v1, $v1, $a0
   // 0x002a5a40: sll $a0, $v1, 2
   // 0x002a5a44: lui $v1, 0x0164
   // 0x002a5a48: addiu $v1, $v1, -23500

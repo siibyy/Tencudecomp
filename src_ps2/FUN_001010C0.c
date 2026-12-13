@@ -11,7 +11,7 @@ int FUN_001010C0(){
   // 0x001010e0: nop
   // 0x001010e4: jal 0x0010d3f0
   // 0x001010e8: nop
-  // 0x001010ec: unknown op=0x21 raw=0x86030000
+  // 0x001010ec: lh $v1, 0($s0)
   // 0x001010f0: addiu $v0, $zero, 1
   // 0x001010f4: bne $v1, $v0, -> 0x00101148
   // 0x001010f8: ld $ra, 16($sp) // PS2 64-bit Load Doubleword

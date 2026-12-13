@@ -11,9 +11,9 @@ int FUN_002F2D70(){
   // 0x002f2d90: jal 0x002e37c0
   // 0x002f2d94: nop
   // 0x002f2d98: lui $at, 0x0187
-  // 0x002f2d9c: unknown op=0x28 raw=0xa0202a39
+  // 0x002f2d9c: sb $zero, 10809($at)
   // 0x002f2da0: sw $zero, 36($v0)
-  // 0x002f2da4: unknown op=0x28 raw=0xa0400028
+  // 0x002f2da4: sb $zero, 40($v0)
   // 0x002f2da8: lui $at, 0x0187
-  // 0x002f2dac: unknown op=0x29 raw=0xa42034ae
+  // 0x002f2dac: sh $zero, 13486($at)
 }

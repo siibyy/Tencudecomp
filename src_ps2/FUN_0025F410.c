@@ -7,7 +7,7 @@ int FUN_0025F410(){
   // 0x0025f420: lui $at, 0x0187
   // 0x0025f424: sw $zero, -528($at)
   // 0x0025f428: lui $at, 0x0187
-  // 0x0025f42c: unknown op=0x29 raw=0xa420fdf4
+  // 0x0025f42c: sh $zero, -524($at)
   // 0x0025f430: lui $at, 0x0187
   // 0x0025f434: sw $zero, -520($at)
   // 0x0025f438: lui $v1, 0x0187

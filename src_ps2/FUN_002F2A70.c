@@ -11,9 +11,9 @@ int FUN_002F2A70(){
   // 0x002f2a90: jal 0x002e37c0
   // 0x002f2a94: nop
   // 0x002f2a98: lui $at, 0x0187
-  // 0x002f2a9c: unknown op=0x28 raw=0xa0202a39
+  // 0x002f2a9c: sb $zero, 10809($at)
   // 0x002f2aa0: sw $zero, 36($v0)
-  // 0x002f2aa4: unknown op=0x28 raw=0xa0400028
+  // 0x002f2aa4: sb $zero, 40($v0)
   // 0x002f2aa8: ld $ra, 0($sp) // PS2 64-bit Load Doubleword
   // 0x002f2aac: addiu $sp, $sp, 16
 }

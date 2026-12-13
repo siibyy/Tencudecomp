@@ -8,8 +8,8 @@ int FUN_002A4990(){
   // 0x002a49a4: nop
   // 0x002a49a8: jal 0x003633d0
   // 0x002a49ac: nop
-  // 0x002a49b0: unknown op=0x0e raw=0x38420004
-  // 0x002a49b4: unknown op=0x0b raw=0x2c420001
+  // 0x002a49b0: xori $v0, $v0, 4 // flip bit
+  // 0x002a49b4: sltiu $v0, $v0, 1
   // 0x002a49b8: beq $zero, $zero, -> 0x002a49c4
   // 0x002a49bc: nop
   // 0x002a49c0: daddu $v0, $zero, $zero // 64-bit PS2

@@ -11,7 +11,7 @@ int FUN_0015BEB0(){
   // 0x0015bed0: lw $a0, 0($v0)
   // 0x0015bed4: beq $a0, $zero, -> 0x0015bf2c
   // 0x0015bed8: nop
-  // 0x0015bedc: unknown op=0x25 raw=0x94820512
+  // 0x0015bedc: lhu $v0, 1298($a0)
   // 0x0015bee0: beq $v0, $zero, -> 0x0015bf2c
   // 0x0015bee4: nop
   // 0x0015bee8: lw $v0, 788($a0)

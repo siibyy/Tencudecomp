@@ -12,8 +12,8 @@ int FUN_0025BCC0(){
   // 0x0025bce4: addiu $a3, $a3, 80
   // 0x0025bce8: addiu $t0, $t0, 1
   // 0x0025bcec: nop
-  // 0x0025bcf0: unknown op=0x25 raw=0x94830000
-  // 0x0025bcf4: unknown op=0x00 raw=0x0103182a
+  // 0x0025bcf0: lhu $v1, 0($a0)
+  // 0x0025bcf4: slt $v1, $t0, $v1 // 1 kalau rs < rt
   // 0x0025bcf8: bne $v1, $zero, -> 0x0025bcd8
   // 0x0025bcfc: nop
 }

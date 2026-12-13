@@ -15,5 +15,5 @@ int FUN_00284EA0(){
   // 0x00284ed0: VU/COP2 0x7fb20040
   // 0x00284ed4: VU/COP2 0x7fb10030
   // 0x00284ed8: VU/COP2 0x7fb00020
-  // 0x00284edc: unknown op=0x39 raw=0xe7b80010
+  // 0x00284edc: swc1 $f24, 16($sp) // FPU float
 }

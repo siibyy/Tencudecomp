@@ -13,7 +13,7 @@ int FUN_001E0640(){
   // 0x001e0668: nop
   // 0x001e066c: sll $v1, $s0, 1
   // 0x001e0670: addu $a1, $v1, $s2
-  // 0x001e0674: unknown op=0x21 raw=0x84a405be
+  // 0x001e0674: lh $a0, 1470($a1)
   // 0x001e0678: addiu $v1, $zero, 2
   // 0x001e067c: beq $a0, $v1, -> 0x001e08c8
 }

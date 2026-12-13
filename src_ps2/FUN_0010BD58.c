@@ -12,7 +12,7 @@ int FUN_0010BD58(){
   // 0x0010bd7c: andi $v0, $v0, 0x0fff
   // 0x0010bd80: srl $v1, $v1, 20
   // 0x0010bd84: sw $v1, 292($s0)
-  // 0x0010bd88: unknown op=0x0a raw=0x28440af1
+  // 0x0010bd88: slti $a0, $v0, 2801
   // 0x0010bd8c: bne $a0, $zero, -> 0x0010bda4
   // 0x0010bd90: sw $v0, 296($s0)
   // 0x0010bd94: lui $a1, 0x0047

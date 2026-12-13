@@ -13,7 +13,7 @@ int FUN_0010F418(){
   // 0x0010f440: sd $s2, 64($sp) // PS2 64-bit Store Doubleword
   // 0x0010f444: daddu $s0, $a2, $zero // 64-bit PS2
   // 0x0010f448: daddu $a0, $t0, $zero // 64-bit PS2
-  // 0x0010f44c: unknown op=0x0b raw=0x2c420061
+  // 0x0010f44c: sltiu $v0, $v0, 97
   // 0x0010f450: bne $v0, $zero, -> 0x0010f460
   // 0x0010f454: daddu $a1, $t2, $zero // 64-bit PS2
 }

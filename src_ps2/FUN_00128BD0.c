@@ -10,9 +10,9 @@ int FUN_00128BD0(){
   // 0x00128bec: lui $v1, 0x0050
   // 0x00128bf0: addiu $v1, $v1, -528
   // 0x00128bf4: addu $v1, $v1, $a0
-  // 0x00128bf8: unknown op=0x29 raw=0xa4600000
+  // 0x00128bf8: sh $zero, 0($v1)
   // 0x00128bfc: addiu $a1, $a1, 1
-  // 0x00128c00: unknown op=0x0a raw=0x28a30010
+  // 0x00128c00: slti $v1, $a1, 16
   // 0x00128c04: bne $v1, $zero, -> 0x00128be0
   // 0x00128c08: nop
   // 0x00128c0c: jr $ra

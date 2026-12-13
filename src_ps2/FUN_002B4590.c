@@ -5,7 +5,7 @@ int FUN_002B4590(){
   // 0x002b4598: addiu $v0, $v0, 1712
   // 0x002b459c: addu $v0, $v0, $v1
   // 0x002b45a0: addu $v0, $a1, $v0
-  // 0x002b45a4: unknown op=0x20 raw=0x80420000
+  // 0x002b45a4: lb $v0, 0($v0)
   // 0x002b45a8: jr $ra
   // 0x002b45ac: nop
   // 0x002b45b0: daddu $v0, $zero, $zero // 64-bit PS2

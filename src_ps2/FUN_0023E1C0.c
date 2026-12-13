@@ -2,11 +2,11 @@
 int FUN_0023E1C0(){
   // 0x0023e1c0: addiu $sp, $sp, -16
   // 0x0023e1c4: sd $ra, 0($sp) // PS2 64-bit Store Doubleword
-  // 0x0023e1c8: unknown op=0x31 raw=0xc4810040
+  // 0x0023e1c8: lwc2 $vf1, 64($a0) // VU PS2
   // 0x0023e1cc: lui $v0, 0x420c
-  // 0x0023e1d0: unknown op=0x11 raw=0x44820000
+  // 0x0023e1d0: COP1 FPU 0x44820000 // hitung 3D
   // 0x0023e1d4: nop
-  // 0x0023e1d8: unknown op=0x11 raw=0x46010080
+  // 0x0023e1d8: COP1 FPU 0x46010080 // hitung 3D
   // 0x0023e1dc: daddu $a2, $zero, $zero // 64-bit PS2
   // 0x0023e1e0: beq $zero, $zero, -> 0x0023e344
   // 0x0023e1e4: nop

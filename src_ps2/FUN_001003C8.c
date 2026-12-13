@@ -13,7 +13,7 @@ int FUN_001003C8(){
   // 0x001003f0: addiu $v0, $zero, 2
   // 0x001003f4: daddu $a0, $zero, $zero // 64-bit PS2
   // 0x001003f8: sw $v0, 0($v1)
-  // 0x001003fc: unknown op=0x00 raw=0x0000000f
-  // 0x00100400: unknown op=0x12 raw=0x4844e000
+  // 0x001003fc: sync // sinkron PS2
+  // 0x00100400: COP2 VU 0x4844e000 // Vector Unit PS2
   // 0x00100404: ori $a0, $a0, 0x0200
 }

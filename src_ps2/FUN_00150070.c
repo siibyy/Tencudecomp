@@ -14,6 +14,6 @@ int FUN_00150070(){
   // 0x0015009c: sll $v0, $v1, 4
   // 0x001500a0: addu $v0, $a0, $v0
   // 0x001500a4: addu $v0, $v0, $a1
-  // 0x001500a8: unknown op=0x31 raw=0xc4400000
+  // 0x001500a8: lwc2 $vf0, 0($v0) // VU PS2
   // 0x001500ac: sll $v0, $v1, 5
 }

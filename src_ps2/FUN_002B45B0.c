@@ -8,7 +8,7 @@ int FUN_002B45B0(){
   // 0x002b45c4: addiu $v1, $v1, 1712
   // 0x002b45c8: addu $v1, $v1, $a2
   // 0x002b45cc: addu $v1, $v0, $v1
-  // 0x002b45d0: unknown op=0x20 raw=0x80660000
+  // 0x002b45d0: lb $a2, 0($v1)
   // 0x002b45d4: bne $a2, $a1, -> 0x002b45e4
   // 0x002b45d8: nop
   // 0x002b45dc: beq $zero, $zero, -> 0x002b460c

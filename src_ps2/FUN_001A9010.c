@@ -12,7 +12,7 @@ int FUN_001A9010(){
   // 0x001a9034: nop
   // 0x001a9038: sll $v0, $s0, 1
   // 0x001a903c: addu $v0, $v0, $s1
-  // 0x001a9040: unknown op=0x21 raw=0x84430620
+  // 0x001a9040: lh $v1, 1568($v0)
   // 0x001a9044: addiu $v0, $zero, 1
   // 0x001a9048: beq $v1, $v0, -> 0x001a92ac
   // 0x001a904c: nop

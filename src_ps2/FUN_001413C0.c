@@ -7,12 +7,12 @@ int FUN_001413C0(){
   // 0x001413d0: lui $v0, 0x0001
   // 0x001413d4: sw $v0, 1192($a0)
   // 0x001413d8: addiu $v0, $zero, 45
-  // 0x001413dc: unknown op=0x29 raw=0xa48204f8
+  // 0x001413dc: sh $v0, 1272($a0)
   // 0x001413e0: sw $zero, 1276($a0)
   // 0x001413e4: addiu $a0, $zero, 100
   // 0x001413e8: jal 0x00151650
   // 0x001413ec: nop
-  // 0x001413f0: unknown op=0x29 raw=0xa60202f6
+  // 0x001413f0: sh $v0, 758($s0)
   // 0x001413f4: ld $ra, 16($sp) // PS2 64-bit Load Doubleword
   // 0x001413f8: lq $s0, 0($sp) // PS2 128-bit
   // 0x001413fc: addiu $sp, $sp, 32

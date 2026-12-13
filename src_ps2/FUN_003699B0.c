@@ -3,7 +3,7 @@ int FUN_003699B0(){
   // 0x003699b0: addiu $v1, $zero, 1
   // 0x003699b4: sw $v1, 1192($a0)
   // 0x003699b8: addiu $v1, $zero, 35
-  // 0x003699bc: unknown op=0x29 raw=0xa48304f8
+  // 0x003699bc: sh $v1, 1272($a0)
   // 0x003699c0: sw $zero, 1276($a0)
   // 0x003699c4: jr $ra
   // 0x003699c8: nop
@@ -15,5 +15,5 @@ int FUN_003699B0(){
   // 0x003699e0: addiu $v0, $zero, 32
   // 0x003699e4: sw $v0, 0($a1)
   // 0x003699e8: addiu $v0, $zero, 35
-  // 0x003699ec: unknown op=0x29 raw=0xa48204f8
+  // 0x003699ec: sh $v0, 1272($a0)
 }

@@ -8,9 +8,9 @@ int FUN_0029BD20(){
   // 0x0029bd34: nop
   // 0x0029bd38: sw $a1, 168($s0)
   // 0x0029bd3c: lw $v0, 168($s0)
-  // 0x0029bd40: unknown op=0x25 raw=0x94420320
-  // 0x0029bd44: unknown op=0x29 raw=0xa60200b4
-  // 0x0029bd48: unknown op=0x21 raw=0x86020084
+  // 0x0029bd40: lhu $v0, 800($v0)
+  // 0x0029bd44: sh $v0, 180($s0)
+  // 0x0029bd48: lh $v0, 132($s0)
   // 0x0029bd4c: sll $v1, $v0, 3
   // 0x0029bd50: lui $v0, 0x0040
   // 0x0029bd54: addiu $v0, $v0, 15796

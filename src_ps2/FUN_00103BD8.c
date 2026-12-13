@@ -11,9 +11,4 @@ int FUN_00103BD8(){
   // 0x00103bf8: lw $t0, 12($t1)
   // 0x00103bfc: lw $t2, 0($t1)
   // 0x00103c00: ld $a3, 0($t0) // PS2 64-bit Load Doubleword
-  // 0x00103c04: unknown op=0x00 raw=0x01481023
-  // 0x00103c08: unknown op=0x00 raw=0x000210c3
-  // 0x00103c0c: unknown op=0x00 raw=0x00071ebe
-  // 0x00103c10: addiu $a2, $v0, -2
-  // 0x00103c14: andi $v1, $v1, 0x0003
-}
+  // 0x00103c04: subu $v0, $t2, $t0

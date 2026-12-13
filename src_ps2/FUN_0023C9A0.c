@@ -13,7 +13,7 @@ int FUN_0023C9A0(){
   // 0x0023c9c8: VU/COP2 0x7c800110
   // 0x0023c9cc: VU/COP2 0x7c800120
   // 0x0023c9d0: lw $v0, 1168($a0)
-  // 0x0023c9d4: unknown op=0x25 raw=0x94450002
-  // 0x0023c9d8: unknown op=0x25 raw=0x94460000
+  // 0x0023c9d4: lhu $a1, 2($v0)
+  // 0x0023c9d8: lhu $a2, 0($v0)
   // 0x0023c9dc: addiu $a0, $s0, 160
 }

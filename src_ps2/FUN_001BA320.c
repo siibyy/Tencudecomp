@@ -6,8 +6,8 @@ int FUN_001BA320(){
   // 0x001ba32c: daddu $v0, $zero, $zero // 64-bit PS2
   // 0x001ba330: beq $zero, $zero, -> 0x001ba340
   // 0x001ba334: nop
-  // 0x001ba338: unknown op=0x21 raw=0x844202da
-  // 0x001ba33c: unknown op=0x0a raw=0x28420002
+  // 0x001ba338: lh $v0, 730($v0)
+  // 0x001ba33c: slti $v0, $v0, 2
   // 0x001ba340: jr $ra
   // 0x001ba344: nop
   // 0x001ba348: nop

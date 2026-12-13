@@ -9,8 +9,8 @@ int FUN_0011FEE8(){
   // 0x0011ff00: addiu $t0, $t0, 13336
   // 0x0011ff04: addiu $t1, $t1, 13440
   // 0x0011ff08: sw $a3, 84($a0)
-  // 0x0011ff0c: unknown op=0x29 raw=0xa485000c
-  // 0x0011ff10: unknown op=0x29 raw=0xa486000e
+  // 0x0011ff0c: sh $a1, 12($a0)
+  // 0x0011ff10: sh $a2, 14($a0)
   // 0x0011ff14: sw $v0, 32($a0)
   // 0x0011ff18: sw $v1, 36($a0)
   // 0x0011ff1c: sw $t0, 40($a0)

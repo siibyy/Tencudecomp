@@ -11,9 +11,9 @@ int FUN_0020E8D0(){
   // 0x0020e8f0: andi $v0, $v0, 0x0004
   // 0x0020e8f4: beq $v0, $zero, -> 0x0020e90c
   // 0x0020e8f8: nop
-  // 0x0020e8fc: unknown op=0x29 raw=0xa64004ba
+  // 0x0020e8fc: sh $zero, 1210($s2)
   // 0x0020e900: daddu $v0, $zero, $zero // 64-bit PS2
   // 0x0020e904: beq $zero, $zero, -> 0x0020f2f0
   // 0x0020e908: nop
-  // 0x0020e90c: unknown op=0x21 raw=0x864304ba
+  // 0x0020e90c: lh $v1, 1210($s2)
 }

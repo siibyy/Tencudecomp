@@ -8,7 +8,7 @@ int FUN_00122168(){
   // 0x0012217c: andi $v0, $v1, 0x0002
   // 0x00122180: jr $ra
   // 0x00122184: daddu $v0, $zero, $zero // 64-bit PS2
-  // 0x00122188: unknown op=0x14 raw=0x50400005
+  // 0x00122188: beql $v0, $zero, -> 0x001221a0
   // 0x0012218c: srl $v1, $v1, 2
   // 0x00122190: srl $v1, $v1, 1
   // 0x00122194: addiu $v0, $zero, 1

@@ -15,5 +15,5 @@ int FUN_00127D40(){
   // 0x00127d70: sw $v0, 8($sp)
   // 0x00127d74: lui $v0, 0x8000
   // 0x00127d78: bne $a0, $v0, -> 0x00127d90
-  // 0x00127d7c: unknown op=0x00 raw=0x00041023
+  // 0x00127d7c: subu $v0, $zero, $a0
 }

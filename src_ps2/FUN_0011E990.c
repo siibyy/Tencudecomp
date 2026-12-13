@@ -14,6 +14,6 @@ int FUN_0011E990(){
   // 0x0011e9bc: bne $v1, $v0, -> 0x0011e9d4
   // 0x0011e9c0: ld $ra, 32($sp) // PS2 64-bit Load Doubleword
   // 0x0011e9c4: lw $v0, 23812($s0)
-  // 0x0011e9c8: unknown op=0x15 raw=0x54400002
+  // 0x0011e9c8: bnel $v0, $zero, -> 0x0011e9d4
   // 0x0011e9cc: sw $v0, 0($s1)
 }

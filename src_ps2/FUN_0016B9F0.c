@@ -13,7 +13,7 @@ int FUN_0016B9F0(){
   // 0x0016ba18: ld $v0, 16($v0) // PS2 64-bit Load Doubleword
   // 0x0016ba1c: VU/COP2 0x7ca30000
   // 0x0016ba20: sd $v0, 16($a1) // PS2 64-bit Store Doubleword
-  // 0x0016ba24: unknown op=0x21 raw=0x848402f4
+  // 0x0016ba24: lh $a0, 756($a0)
   // 0x0016ba28: addiu $v1, $zero, 3
   // 0x0016ba2c: beq $a0, $v1, -> 0x0016bb08
 }

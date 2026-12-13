@@ -9,7 +9,7 @@ int FUN_00120D90(){
   // 0x00120da8: sd $s4, 64($sp) // PS2 64-bit Store Doubleword
   // 0x00120dac: daddu $a1, $a2, $zero // 64-bit PS2
   // 0x00120db0: sd $s3, 48($sp) // PS2 64-bit Store Doubleword
-  // 0x00120db4: unknown op=0x0b raw=0x2e220011
+  // 0x00120db4: sltiu $v0, $s1, 17
   // 0x00120db8: sd $s2, 32($sp) // PS2 64-bit Store Doubleword
   // 0x00120dbc: beq $v0, $zero, -> 0x00120dd4
   // 0x00120dc0: sd $s0, 0($sp) // PS2 64-bit Store Doubleword

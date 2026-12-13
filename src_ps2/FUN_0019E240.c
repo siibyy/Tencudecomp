@@ -15,5 +15,5 @@ int FUN_0019E240(){
   // 0x0019e270: addiu $a1, $zero, 1
   // 0x0019e274: jal 0x00240520
   // 0x0019e278: nop
-  // 0x0019e27c: unknown op=0x21 raw=0x86030020
+  // 0x0019e27c: lh $v1, 32($s0)
 }

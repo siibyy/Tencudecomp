@@ -7,8 +7,8 @@ int FUN_00229CD0(){
   // 0x00229ce0: lw $a1, -28904($gp)
   // 0x00229ce4: jal 0x00229c60
   // 0x00229ce8: nop
-  // 0x00229cec: unknown op=0x29 raw=0xa6020000
-  // 0x00229cf0: unknown op=0x21 raw=0x86020000
+  // 0x00229cec: sh $v0, 0($s0)
+  // 0x00229cf0: lh $v0, 0($s0)
   // 0x00229cf4: beq $v0, $zero, -> 0x00229d08
   // 0x00229cf8: nop
   // 0x00229cfc: lw $v0, -28904($gp)

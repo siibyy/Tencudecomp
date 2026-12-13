@@ -8,7 +8,7 @@ int FUN_001163C8(){
   // 0x001163dc: daddu $s0, $a1, $zero // 64-bit PS2
   // 0x001163e0: addiu $a0, $zero, 112
   // 0x001163e4: MMI PS2 0x72442018
-  // 0x001163e8: unknown op=0x00 raw=0x02031818
+  // 0x001163e8: mult $s0, $v1
   // 0x001163ec: sd $s3, 304($sp) // PS2 64-bit Store Doubleword
   // 0x001163f0: lui $s3, 0x0050
   // 0x001163f4: sd $ra, 320($sp) // PS2 64-bit Store Doubleword

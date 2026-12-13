@@ -11,7 +11,7 @@ int FUN_00223260(){
   // 0x00223280: andi $a1, $v1, 0x0001
   // 0x00223284: addiu $v1, $zero, 5
   // 0x00223288: addiu $v0, $zero, 4
-  // 0x0022328c: unknown op=0x00 raw=0x0045180a
+  // 0x0022328c: movz $v1, $v0, $a1 // pindah kalau nol
   // 0x00223290: andi $a1, $v1, 0x00ff
   // 0x00223294: jal 0x0023c280
   // 0x00223298: nop

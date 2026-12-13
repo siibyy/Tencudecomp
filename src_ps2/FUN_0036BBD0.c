@@ -15,5 +15,5 @@ int FUN_0036BBD0(){
   // 0x0036bc00: andi $v0, $v1, 0x8000
   // 0x0036bc04: beq $v0, $zero, -> 0x0036bc28
   // 0x0036bc08: nop
-  // 0x0036bc0c: unknown op=0x29 raw=0xa48004b8
+  // 0x0036bc0c: sh $zero, 1208($a0)
 }

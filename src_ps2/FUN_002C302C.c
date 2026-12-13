@@ -14,6 +14,6 @@ int FUN_002C302C(){
   // 0x002c3058: lw $v0, 44($s2)
   // 0x002c305c: addiu $v0, $v0, 1
   // 0x002c3060: sw $v0, 44($s2)
-  // 0x002c3064: unknown op=0x31 raw=0xc6410024
-  // 0x002c3068: unknown op=0x31 raw=0xc6400020
+  // 0x002c3064: lwc2 $vf1, 36($s2) // VU PS2
+  // 0x002c3068: lwc2 $vf0, 32($s2) // VU PS2
 }

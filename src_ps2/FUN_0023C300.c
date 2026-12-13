@@ -2,7 +2,7 @@
 int FUN_0023C300(){
   // 0x0023c300: addiu $sp, $sp, -16
   // 0x0023c304: sd $ra, 0($sp) // PS2 64-bit Store Doubleword
-  // 0x0023c308: unknown op=0x11 raw=0x460d6300
+  // 0x0023c308: COP1 FPU 0x460d6300 // hitung 3D
   // 0x0023c30c: jal 0x00151c50
   // 0x0023c310: nop
   // 0x0023c314: ld $ra, 0($sp) // PS2 64-bit Load Doubleword

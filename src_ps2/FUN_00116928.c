@@ -4,7 +4,7 @@ int FUN_00116928(){
   // 0x0011692c: addiu $v1, $zero, 112
   // 0x00116930: addiu $a0, $zero, 28
   // 0x00116934: MMI PS2 0x70e31818
-  // 0x00116938: unknown op=0x00 raw=0x00a42018
+  // 0x00116938: mult $a1, $a0
   // 0x0011693c: lui $v0, 0x0050
   // 0x00116940: addiu $sp, $sp, -64
   // 0x00116944: addiu $v0, $v0, -7984

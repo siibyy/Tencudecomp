@@ -13,7 +13,7 @@ int FUN_002EDB00(){
   // 0x002edb28: addiu $a1, $sp, 400
   // 0x002edb2c: addiu $v1, $s4, 608
   // 0x002edb30: lui $v0, 0x4020
-  // 0x002edb34: unknown op=0x36 raw=0xd8680000
-  // 0x002edb38: unknown op=0x12 raw=0x48a24800
-  // 0x002edb3c: unknown op=0x12 raw=0x4bc94218
+  // 0x002edb34: ldc1 $f8, 0($v1) // FPU double
+  // 0x002edb38: COP2 VU 0x48a24800 // Vector Unit PS2
+  // 0x002edb3c: COP2 VU 0x4bc94218 // Vector Unit PS2
 }

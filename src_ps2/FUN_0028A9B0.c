@@ -13,7 +13,7 @@ int FUN_0028A9B0(){
   // 0x0028a9d8: nop
   // 0x0028a9dc: beq $v0, $zero, -> 0x0028aa20
   // 0x0028a9e0: nop
-  // 0x0028a9e4: unknown op=0x31 raw=0xc60106d4
-  // 0x0028a9e8: unknown op=0x11 raw=0x44800000
+  // 0x0028a9e4: lwc2 $vf1, 1748($s0) // VU PS2
+  // 0x0028a9e8: COP1 FPU 0x44800000 // hitung 3D
   // 0x0028a9ec: nop
 }

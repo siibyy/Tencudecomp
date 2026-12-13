@@ -11,7 +11,7 @@ int FUN_0018FE00(){
   // 0x0018fe20: nop
   // 0x0018fe24: beq $v0, $zero, -> 0x0018fe9c
   // 0x0018fe28: nop
-  // 0x0018fe2c: unknown op=0x21 raw=0x86030006
+  // 0x0018fe2c: lh $v1, 6($s0)
   // 0x0018fe30: addiu $v0, $zero, 1
   // 0x0018fe34: beq $v1, $v0, -> 0x0018fe6c
   // 0x0018fe38: nop

@@ -6,7 +6,7 @@ int FUN_0035B130(){
   // 0x0035b13c: daddu $s0, $a0, $zero // 64-bit PS2
   // 0x0035b140: jal 0x00173f00
   // 0x0035b144: nop
-  // 0x0035b148: unknown op=0x0a raw=0x28430002
+  // 0x0035b148: slti $v1, $v0, 2
   // 0x0035b14c: bne $v1, $zero, -> 0x0035b210
   // 0x0035b150: nop
   // 0x0035b154: lw $a0, -28464($gp)

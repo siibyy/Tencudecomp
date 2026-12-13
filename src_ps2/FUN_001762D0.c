@@ -13,7 +13,7 @@ int FUN_001762D0(){
   // 0x001762f8: lw $a1, -29120($gp)
   // 0x001762fc: lui $v1, 0xcfff
   // 0x00176300: ori $v1, $v1, 0xffff
-  // 0x00176304: unknown op=0x00 raw=0x00a38824
+  // 0x00176304: and $s1, $a1, $v1
   // 0x00176308: lw $a1, -29132($gp)
   // 0x0017630c: nop
 }

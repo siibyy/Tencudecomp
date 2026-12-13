@@ -7,7 +7,7 @@ int FUN_001619C0(){
   // 0x001619d0: beq $v0, $zero, -> 0x001619fc
   // 0x001619d4: nop
   // 0x001619d8: addiu $v0, $zero, 2
-  // 0x001619dc: unknown op=0x28 raw=0xa082070d
+  // 0x001619dc: sb $v0, 1805($a0)
   // 0x001619e0: lui $v0, 0x0022
   // 0x001619e4: addiu $v0, $v0, 11952
   // 0x001619e8: sw $v0, 1764($a0)

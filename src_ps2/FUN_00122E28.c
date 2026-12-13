@@ -15,5 +15,5 @@ int FUN_00122E28(){
   // 0x00122e58: bne $v1, $v0, -> 0x00122e70
   // 0x00122e5c: ld $ra, 32($sp) // PS2 64-bit Load Doubleword
   // 0x00122e60: lw $v0, 23812($s1)
-  // 0x00122e64: unknown op=0x15 raw=0x54400002
+  // 0x00122e64: bnel $v0, $zero, -> 0x00122e70
 }

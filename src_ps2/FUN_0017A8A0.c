@@ -12,7 +12,7 @@ int FUN_0017A8A0(){
   // 0x0017a8c4: lui $v0, 0x0039
   // 0x0017a8c8: addiu $v0, $v0, 9508
   // 0x0017a8cc: addu $v0, $v0, $v1
-  // 0x0017a8d0: unknown op=0x24 raw=0x90420000
+  // 0x0017a8d0: lbu $v0, 0($v0)
   // 0x0017a8d4: andi $v1, $v0, 0x00c0
   // 0x0017a8d8: beq $v1, $zero, -> 0x0017a920
   // 0x0017a8dc: nop

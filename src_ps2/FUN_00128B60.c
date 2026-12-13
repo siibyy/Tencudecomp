@@ -15,5 +15,5 @@ int FUN_00128B60(){
   // 0x00128b90: addiu $sp, $sp, -48
   // 0x00128b94: sd $ra, 32($sp) // PS2 64-bit Store Doubleword
   // 0x00128b98: addiu $a0, $sp, 16
-  // 0x00128b9c: unknown op=0x39 raw=0xe7ac0010
+  // 0x00128b9c: swc1 $f12, 16($sp) // FPU float
 }

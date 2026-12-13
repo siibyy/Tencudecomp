@@ -15,5 +15,5 @@ int FUN_00107AE8(){
   // 0x00107b18: daddu $a3, $zero, $zero // 64-bit PS2
   // 0x00107b1c: lw $a2, 0($v0)
   // 0x00107b20: lui $v0, 0x8000
-  // 0x00107b24: unknown op=0x00 raw=0x00c33024
+  // 0x00107b24: and $a2, $a2, $v1
 }

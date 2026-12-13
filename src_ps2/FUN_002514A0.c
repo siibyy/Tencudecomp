@@ -13,7 +13,7 @@ int FUN_002514A0(){
   // 0x002514c8: lui $at, 0x0176
   // 0x002514cc: sw $v0, -9808($at)
   // 0x002514d0: addiu $v0, $zero, 1
-  // 0x002514d4: unknown op=0x29 raw=0xa7828fec
+  // 0x002514d4: sh $v0, -28692($gp)
   // 0x002514d8: jal 0x0025e150
   // 0x002514dc: nop
 }

@@ -7,7 +7,7 @@ int FUN_001104A8(){
   // 0x001104b8: jal 0x00115ba0
   // 0x001104bc: daddu $s0, $a0, $zero // 64-bit PS2
   // 0x001104c0: lw $s1, 12($s0)
-  // 0x001104c4: unknown op=0x15 raw=0x56200003
+  // 0x001104c4: bnel $s1, $zero, -> 0x001104d4
   // 0x001104c8: lw $v1, 60($s1)
   // 0x001104cc: beq $zero, $zero, -> 0x001104e0
   // 0x001104d0: sw $zero, 4($s0)

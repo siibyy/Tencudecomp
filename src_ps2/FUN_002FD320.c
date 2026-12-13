@@ -12,8 +12,3 @@ int FUN_002FD320(){
   // 0x002fd344: lw $v0, 20($s1)
   // 0x002fd348: addu $v0, $v0, $s0
   // 0x002fd34c: sw $v0, 20($s1)
-  // 0x002fd350: unknown op=0x00 raw=0x0010183c
-  // 0x002fd354: unknown op=0x00 raw=0x0003183f
-  // 0x002fd358: ld $v0, 72($s1) // PS2 64-bit Load Doubleword
-  // 0x002fd35c: daddu $v0, $v0, $v1 // 64-bit PS2
-}

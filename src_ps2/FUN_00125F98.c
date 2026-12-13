@@ -11,9 +11,3 @@ int FUN_00125F98(){
   // 0x00125fb8: bltz $v0, -> 0x0012606c
   // 0x00125fbc: daddu $v0, $zero, $zero // 64-bit PS2
   // 0x00125fc0: ori $a1, $zero, 0xf7c0
-  // 0x00125fc4: unknown op=0x00 raw=0x00052bbc
-  // 0x00125fc8: jal 0x001277c8
-  // 0x00125fcc: daddu $a0, $s1, $zero // 64-bit PS2
-  // 0x00125fd0: jal 0x00127e90
-  // 0x00125fd4: daddu $a0, $v0, $zero // 64-bit PS2
-}

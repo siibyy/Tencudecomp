@@ -15,5 +15,5 @@ int FUN_00237F90(){
   // 0x00237fc0: andi $v0, $v0, 0x0400
   // 0x00237fc4: bne $v0, $zero, -> 0x0023817c
   // 0x00237fc8: nop
-  // 0x00237fcc: unknown op=0x21 raw=0x86240084
+  // 0x00237fcc: lh $a0, 132($s1)
 }

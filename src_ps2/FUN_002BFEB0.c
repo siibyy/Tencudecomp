@@ -2,7 +2,7 @@
 int FUN_002BFEB0(){
   // 0x002bfeb0: lw $a1, -28756($gp)
   // 0x002bfeb4: lui $v1, 0x0400
-  // 0x002bfeb8: unknown op=0x00 raw=0x00a31824
+  // 0x002bfeb8: and $v1, $a1, $v1
   // 0x002bfebc: beq $v1, $zero, -> 0x002bfef8
   // 0x002bfec0: nop
   // 0x002bfec4: andi $v1, $a0, 0x0001

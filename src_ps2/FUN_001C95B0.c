@@ -4,7 +4,7 @@ int FUN_001C95B0(){
   // 0x001c95b4: sd $ra, 16($sp) // PS2 64-bit Store Doubleword
   // 0x001c95b8: VU/COP2 0x7fb00000
   // 0x001c95bc: daddu $s0, $a0, $zero // 64-bit PS2
-  // 0x001c95c0: unknown op=0x21 raw=0x848301b8
+  // 0x001c95c0: lh $v1, 440($a0)
   // 0x001c95c4: beq $v1, $zero, -> 0x001c9654
   // 0x001c95c8: nop
   // 0x001c95cc: lw $a0, -28464($gp)

@@ -9,7 +9,7 @@ int FUN_0028C200(){
   // 0x0028c218: nop
   // 0x0028c21c: beq $v0, $zero, -> 0x0028c228
   // 0x0028c220: nop
-  // 0x0028c224: unknown op=0x29 raw=0xa45002c4
+  // 0x0028c224: sh $s0, 708($v0)
   // 0x0028c228: ld $ra, 16($sp) // PS2 64-bit Load Doubleword
   // 0x0028c22c: lq $s0, 0($sp) // PS2 128-bit
   // 0x0028c230: addiu $sp, $sp, 32

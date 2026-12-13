@@ -5,7 +5,7 @@ int FUN_002A5210(){
   // 0x002a5218: daddu $v0, $zero, $zero // 64-bit PS2
   // 0x002a521c: beq $a0, $zero, -> 0x002a5234
   // 0x002a5220: nop
-  // 0x002a5224: unknown op=0x24 raw=0x90840388
+  // 0x002a5224: lbu $a0, 904($a0)
   // 0x002a5228: jal 0x002a51e0
   // 0x002a522c: nop
   // 0x002a5230: andi $v0, $v0, 0x00ff

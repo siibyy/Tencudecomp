@@ -3,9 +3,9 @@ int FUN_002E6F20(){
   // 0x002e6f20: addiu $sp, $sp, -16
   // 0x002e6f24: sd $ra, 0($sp) // PS2 64-bit Store Doubleword
   // 0x002e6f28: daddu $t4, $a1, $zero // 64-bit PS2
-  // 0x002e6f2c: unknown op=0x21 raw=0x84a70006
+  // 0x002e6f2c: lh $a3, 6($a1)
   // 0x002e6f30: addiu $v1, $a3, -1
-  // 0x002e6f34: unknown op=0x29 raw=0xa4a30006
+  // 0x002e6f34: sh $v1, 6($a1)
   // 0x002e6f38: bgtz $a3, -> 0x002e7208 // if >0
   // 0x002e6f3c: nop
   // 0x002e6f40: daddu $t2, $zero, $zero // 64-bit PS2

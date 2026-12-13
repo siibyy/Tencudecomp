@@ -2,9 +2,9 @@
 int FUN_00241AB0(){
   // 0x00241ab0: addiu $sp, $sp, -16
   // 0x00241ab4: sd $ra, 0($sp) // PS2 64-bit Store Doubleword
-  // 0x00241ab8: unknown op=0x25 raw=0x94850014
-  // 0x00241abc: unknown op=0x25 raw=0x94860016
-  // 0x00241ac0: unknown op=0x25 raw=0x94870018
+  // 0x00241ab8: lhu $a1, 20($a0)
+  // 0x00241abc: lhu $a2, 22($a0)
+  // 0x00241ac0: lhu $a3, 24($a0)
   // 0x00241ac4: jal 0x00241ae0
   // 0x00241ac8: nop
   // 0x00241acc: ld $ra, 0($sp) // PS2 64-bit Load Doubleword

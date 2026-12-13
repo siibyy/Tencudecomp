@@ -7,13 +7,4 @@ int FUN_00151650(){
   // 0x00151660: jal 0x00151610
   // 0x00151664: nop
   // 0x00151668: andi $v0, $v0, 0xffff
-  // 0x0015166c: unknown op=0x00 raw=0x02021018
-  // 0x00151670: unknown op=0x00 raw=0x00021403
-  // 0x00151674: ld $ra, 16($sp) // PS2 64-bit Load Doubleword
-  // 0x00151678: lq $s0, 0($sp) // PS2 128-bit
-  // 0x0015167c: addiu $sp, $sp, 32
-  // 0x00151680: jr $ra
-  // 0x00151684: nop
-  // 0x00151688: nop
-  // 0x0015168c: nop
-}
+  // 0x0015166c: mult $s0, $v0

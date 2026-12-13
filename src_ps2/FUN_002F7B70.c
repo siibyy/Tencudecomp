@@ -8,9 +8,9 @@ int FUN_002F7B70(){
   // 0x002f7b84: sw $v0, 0($a1)
   // 0x002f7b88: sw $v0, 1288($a0)
   // 0x002f7b8c: addiu $v0, $zero, 35
-  // 0x002f7b90: unknown op=0x29 raw=0xa48204f8
+  // 0x002f7b90: sh $v0, 1272($a0)
   // 0x002f7b94: addiu $v0, $zero, 1
-  // 0x002f7b98: unknown op=0x29 raw=0xa48202f6
+  // 0x002f7b98: sh $v0, 758($a0)
   // 0x002f7b9c: lw $v0, 1264($a0)
   // 0x002f7ba0: addiu $a0, $v0, 32
   // 0x002f7ba4: addiu $a1, $s0, 32

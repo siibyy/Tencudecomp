@@ -7,10 +7,10 @@ int FUN_00212B10(){
   // 0x00212b20: VU/COP2 0x7fb20030
   // 0x00212b24: VU/COP2 0x7fb10020
   // 0x00212b28: VU/COP2 0x7fb00010
-  // 0x00212b2c: unknown op=0x39 raw=0xe7b40000
+  // 0x00212b2c: swc1 $f20, 0($sp) // FPU float
   // 0x00212b30: daddu $s4, $a0, $zero // 64-bit PS2
   // 0x00212b34: addiu $s0, $s4, 1744
-  // 0x00212b38: unknown op=0x21 raw=0x848502f2
+  // 0x00212b38: lh $a1, 754($a0)
   // 0x00212b3c: addiu $v1, $zero, 1
   // 0x00212b40: beq $a1, $v1, -> 0x00212f10
   // 0x00212b44: nop

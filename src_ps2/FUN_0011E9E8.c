@@ -13,7 +13,7 @@ int FUN_0011E9E8(){
   // 0x0011ea10: sd $s0, 0($sp) // PS2 64-bit Store Doubleword
   // 0x0011ea14: lw $s0, 16($t6)
   // 0x0011ea18: lw $v0, 16($s4)
-  // 0x0011ea1c: unknown op=0x00 raw=0x0050102a
+  // 0x0011ea1c: slt $v0, $v0, $s0 // 1 kalau rs < rt
   // 0x0011ea20: bne $v0, $zero, -> 0x0011ebd4
   // 0x0011ea24: daddu $v0, $zero, $zero // 64-bit PS2
 }

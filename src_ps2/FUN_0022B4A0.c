@@ -11,7 +11,7 @@ int FUN_0022B4A0(){
   // 0x0022b4c0: lw $v1, -28868($gp)
   // 0x0022b4c4: addu $v1, $v1, $a0
   // 0x0022b4c8: lw $s1, 0($v1)
-  // 0x0022b4cc: unknown op=0x24 raw=0x92230002
+  // 0x0022b4cc: lbu $v1, 2($s1)
   // 0x0022b4d0: andi $v1, $v1, 0x0080
   // 0x0022b4d4: beq $v1, $zero, -> 0x0022b4e8
   // 0x0022b4d8: nop

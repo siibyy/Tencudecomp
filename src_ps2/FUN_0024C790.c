@@ -6,7 +6,7 @@ int FUN_0024C790(){
   // 0x0024c79c: jal 0x0024d200
   // 0x0024c7a0: nop
   // 0x0024c7a4: lui $at, 0x0187
-  // 0x0024c7a8: unknown op=0x20 raw=0x80238780
+  // 0x0024c7a8: lb $v1, -30848($at)
   // 0x0024c7ac: addiu $v0, $zero, 1
   // 0x0024c7b0: bne $v1, $v0, -> 0x0024c7c4
   // 0x0024c7b4: nop
@@ -15,5 +15,5 @@ int FUN_0024C790(){
   // 0x0024c7c0: nop
   // 0x0024c7c4: jal 0x0024df10
   // 0x0024c7c8: nop
-  // 0x0024c7cc: unknown op=0x00 raw=0x0002102b
+  // 0x0024c7cc: sltu $v0, $zero, $v0
 }

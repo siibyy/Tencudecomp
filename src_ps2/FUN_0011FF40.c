@@ -5,7 +5,7 @@ int FUN_0011FF40(){
   // 0x0011ff48: sd $s1, 16($sp) // PS2 64-bit Store Doubleword
   // 0x0011ff4c: sd $s2, 32($sp) // PS2 64-bit Store Doubleword
   // 0x0011ff50: daddu $s1, $a1, $zero // 64-bit PS2
-  // 0x0011ff54: unknown op=0x00 raw=0x02229018
+  // 0x0011ff54: mult $s1, $v0
   // 0x0011ff58: sd $s0, 0($sp) // PS2 64-bit Store Doubleword
   // 0x0011ff5c: sd $ra, 48($sp) // PS2 64-bit Store Doubleword
   // 0x0011ff60: jal 0x001211f0

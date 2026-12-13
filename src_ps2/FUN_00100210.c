@@ -5,8 +5,8 @@ int FUN_00100210(){
   // 0x00100218: jal 0x00127cf0
   // 0x0010021c: nop
   // 0x00100220: ld $ra, 0($sp) // PS2 64-bit Load Doubleword
-  // 0x00100224: unknown op=0x00 raw=0x0040102a
-  // 0x00100228: unknown op=0x0e raw=0x38420001
+  // 0x00100224: slt $v0, $v0, $zero // 1 kalau rs < rt
+  // 0x00100228: xori $v0, $v0, 1 // flip bit
   // 0x0010022c: jr $ra
   // 0x00100230: addiu $sp, $sp, 16
   // 0x00100234: nop

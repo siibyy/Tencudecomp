@@ -10,10 +10,10 @@ int FUN_00195B60(){
   // 0x00195b7c: addiu $a1, $zero, 1
   // 0x00195b80: jal 0x00240520
   // 0x00195b84: nop
-  // 0x00195b88: unknown op=0x21 raw=0x8603002e
+  // 0x00195b88: lh $v1, 46($s0)
   // 0x00195b8c: beq $v1, $zero, -> 0x00195d30
   // 0x00195b90: nop
   // 0x00195b94: lw $a0, -28756($gp)
   // 0x00195b98: lui $v1, 0x0800
-  // 0x00195b9c: unknown op=0x00 raw=0x00832024
+  // 0x00195b9c: and $a0, $a0, $v1
 }

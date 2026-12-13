@@ -14,6 +14,6 @@ int FUN_00348BF0(){
   // 0x00348c1c: addu $v1, $a0, $v1
   // 0x00348c20: addiu $a0, $v1, 48
   // 0x00348c24: addiu $v1, $v1, 272
-  // 0x00348c28: unknown op=0x36 raw=0xd8880000
-  // 0x00348c2c: unknown op=0x36 raw=0xd8690000
+  // 0x00348c28: ldc1 $f8, 0($a0) // FPU double
+  // 0x00348c2c: ldc1 $f9, 0($v1) // FPU double
 }

@@ -9,11 +9,11 @@ int FUN_0014ECF0(){
   // 0x0014ed08: andi $v1, $v0, 0x0001
   // 0x0014ed0c: ori $a0, $zero, 0x8001
   // 0x0014ed10: addiu $v0, $zero, 8193
-  // 0x0014ed14: unknown op=0x00 raw=0x0043200a
+  // 0x0014ed14: movz $a0, $v0, $v1 // pindah kalau nol
   // 0x0014ed18: sw $a0, 1288($s0)
   // 0x0014ed1c: addiu $v0, $zero, 1
-  // 0x0014ed20: unknown op=0x29 raw=0xa60202f6
+  // 0x0014ed20: sh $v0, 758($s0)
   // 0x0014ed24: addiu $v0, $zero, 41
-  // 0x0014ed28: unknown op=0x29 raw=0xa60204f8
+  // 0x0014ed28: sh $v0, 1272($s0)
   // 0x0014ed2c: addiu $v0, $zero, 30
 }

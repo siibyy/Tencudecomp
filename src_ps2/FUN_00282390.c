@@ -9,8 +9,8 @@ int FUN_00282390(){
   // 0x002823a8: lq $t0, 592($a0) // PS2 128-bit
   // 0x002823ac: VU/COP2 0x7c880020
   // 0x002823b0: sw $zero, 288($sp)
-  // 0x002823b4: unknown op=0x31 raw=0xc4a00000
-  // 0x002823b8: unknown op=0x39 raw=0xe7a00124
+  // 0x002823b4: lwc2 $vf0, 0($a1) // VU PS2
+  // 0x002823b8: swc1 $f0, 292($sp) // FPU float
   // 0x002823bc: sw $zero, 296($sp)
   // 0x002823c0: sw $zero, 300($sp)
   // 0x002823c4: addiu $a1, $sp, 288

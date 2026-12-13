@@ -6,7 +6,7 @@ int FUN_0028D460(){
   // 0x0028d46c: daddu $s0, $a0, $zero // 64-bit PS2
   // 0x0028d470: beq $s0, $zero, -> 0x0028d4dc
   // 0x0028d474: nop
-  // 0x0028d478: unknown op=0x21 raw=0x860500b6
+  // 0x0028d478: lh $a1, 182($s0)
   // 0x0028d47c: jal 0x0028d390
   // 0x0028d480: nop
   // 0x0028d484: daddu $a0, $s0, $zero // 64-bit PS2

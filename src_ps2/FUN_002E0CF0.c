@@ -10,7 +10,7 @@ int FUN_002E0CF0(){
   // 0x002e0d0c: jal 0x001bf140
   // 0x002e0d10: nop
   // 0x002e0d14: lui $at, 0x0164
-  // 0x002e0d18: unknown op=0x25 raw=0x9423a440
+  // 0x002e0d18: lhu $v1, -23488($at)
   // 0x002e0d1c: addiu $v0, $zero, 1
   // 0x002e0d20: bne $v1, $v0, -> 0x002e0d48
   // 0x002e0d24: nop

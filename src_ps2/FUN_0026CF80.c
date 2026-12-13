@@ -15,5 +15,5 @@ int FUN_0026CF80(){
   // 0x0026cfb0: nop
   // 0x0026cfb4: addiu $v1, $v0, 19
   // 0x0026cfb8: addiu $v0, $zero, 1
-  // 0x0026cfbc: unknown op=0x00 raw=0x00621804
+  // 0x0026cfbc: sllv $v1, $v0, $v1
 }

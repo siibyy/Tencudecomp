@@ -10,10 +10,10 @@ int FUN_0012CDE0(){
   // 0x0012cdfc: nop
   // 0x0012ce00: sll $v1, $s1, 1
   // 0x0012ce04: addu $v1, $v1, $s0
-  // 0x0012ce08: unknown op=0x21 raw=0x84634620
+  // 0x0012ce08: lh $v1, 17952($v1)
   // 0x0012ce0c: beq $v1, $zero, -> 0x0012ce3c
   // 0x0012ce10: nop
   // 0x0012ce14: sll $v0, $s1, 3
-  // 0x0012ce18: unknown op=0x00 raw=0x00511823
+  // 0x0012ce18: subu $v1, $v0, $s1
   // 0x0012ce1c: sll $v0, $v1, 2
 }

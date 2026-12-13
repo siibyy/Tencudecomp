@@ -12,7 +12,7 @@ int FUN_0020DA70(){
   // 0x0020da94: lw $s0, 12($v1)
   // 0x0020da98: beq $s0, $zero, -> 0x0020dcbc
   // 0x0020da9c: nop
-  // 0x0020daa0: unknown op=0x0b raw=0x2e210008
+  // 0x0020daa0: sltiu $at, $s1, 8
   // 0x0020daa4: beq $at, $zero, -> 0x0020dadc
   // 0x0020daa8: nop
   // 0x0020daac: sll $a0, $s1, 1

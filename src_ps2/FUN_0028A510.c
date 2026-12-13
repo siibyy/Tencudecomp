@@ -8,12 +8,12 @@ int FUN_0028A510(){
   // 0x0028a524: VU/COP2 0x7fb20030
   // 0x0028a528: VU/COP2 0x7fb10020
   // 0x0028a52c: VU/COP2 0x7fb00010
-  // 0x0028a530: unknown op=0x39 raw=0xe7b60008
-  // 0x0028a534: unknown op=0x39 raw=0xe7b50004
-  // 0x0028a538: unknown op=0x39 raw=0xe7b40000
+  // 0x0028a530: swc1 $f22, 8($sp) // FPU float
+  // 0x0028a534: swc1 $f21, 4($sp) // FPU float
+  // 0x0028a538: swc1 $f20, 0($sp) // FPU float
   // 0x0028a53c: daddu $s5, $a0, $zero // 64-bit PS2
   // 0x0028a540: daddu $s4, $a1, $zero // 64-bit PS2
   // 0x0028a544: daddu $s3, $a2, $zero // 64-bit PS2
   // 0x0028a548: addiu $s1, $s5, 1744
-  // 0x0028a54c: unknown op=0x11 raw=0x4480a000
+  // 0x0028a54c: COP1 FPU 0x4480a000 // hitung 3D
 }

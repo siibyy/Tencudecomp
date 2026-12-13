@@ -14,6 +14,6 @@ int FUN_00266AA0(){
   // 0x00266acc: sw $v0, -28464($gp)
   // 0x00266ad0: lw $v1, -28788($gp)
   // 0x00266ad4: sll $v0, $v1, 3
-  // 0x00266ad8: unknown op=0x00 raw=0x00431023
+  // 0x00266ad8: subu $v0, $v0, $v1
   // 0x00266adc: sll $v0, $v0, 2
 }

@@ -13,7 +13,7 @@ int FUN_0026C310(){
   // 0x0026c338: sw $zero, -28256($gp)
   // 0x0026c33c: beq $zero, $zero, -> 0x0026c3a0
   // 0x0026c340: nop
-  // 0x0026c344: unknown op=0x31 raw=0xc78c91a0
+  // 0x0026c344: lwc2 $vf12, -28256($gp) // VU PS2
   // 0x0026c348: jal 0x001511c0
   // 0x0026c34c: nop
 }

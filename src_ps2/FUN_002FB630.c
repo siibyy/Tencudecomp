@@ -2,8 +2,8 @@
 int FUN_002FB630(){
   // 0x002fb630: lw $v1, 84($a0)
   // 0x002fb634: lw $v0, 72($a0)
-  // 0x002fb638: unknown op=0x00 raw=0x0062102a
-  // 0x002fb63c: unknown op=0x0e raw=0x38420001
+  // 0x002fb638: slt $v0, $v1, $v0 // 1 kalau rs < rt
+  // 0x002fb63c: xori $v0, $v0, 1 // flip bit
   // 0x002fb640: jr $ra
   // 0x002fb644: nop
   // 0x002fb648: nop

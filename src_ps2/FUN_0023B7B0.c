@@ -7,9 +7,9 @@ int FUN_0023B7B0(){
   // 0x0023b7c0: daddu $v0, $zero, $zero // 64-bit PS2
   // 0x0023b7c4: beq $zero, $zero, -> 0x0023b7d8
   // 0x0023b7c8: nop
-  // 0x0023b7cc: unknown op=0x20 raw=0x8082053e
-  // 0x0023b7d0: unknown op=0x00 raw=0x0002102b
-  // 0x0023b7d4: unknown op=0x0e raw=0x38420001
+  // 0x0023b7cc: lb $v0, 1342($a0)
+  // 0x0023b7d0: sltu $v0, $zero, $v0
+  // 0x0023b7d4: xori $v0, $v0, 1 // flip bit
   // 0x0023b7d8: jr $ra
   // 0x0023b7dc: nop
   // 0x0023b7e0: addiu $sp, $sp, -96

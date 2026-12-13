@@ -10,7 +10,7 @@ int FUN_001030E8(){
   // 0x00103104: addiu $v0, $zero, 1
   // 0x00103108: addiu $v0, $zero, 2
   // 0x0010310c: jr $ra
-  // 0x00103110: unknown op=0x00 raw=0x0003100a
+  // 0x00103110: movz $v0, $zero, $v1 // pindah kalau nol
   // 0x00103114: nop
   // 0x00103118: addiu $sp, $sp, -32
   // 0x0010311c: sd $s0, 0($sp) // PS2 64-bit Store Doubleword

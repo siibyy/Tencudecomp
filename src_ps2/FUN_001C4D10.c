@@ -15,5 +15,5 @@ int FUN_001C4D10(){
   // 0x001c4d40: addu $a1, $v1, $s2
   // 0x001c4d44: lui $at, 0x0006
   // 0x001c4d48: addu $at, $a1, $at
-  // 0x001c4d4c: unknown op=0x21 raw=0x84245e98
+  // 0x001c4d4c: lh $a0, 24216($at)
 }

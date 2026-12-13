@@ -14,6 +14,6 @@ int FUN_001DE740(){
   // 0x001de76c: jal 0x001515a0
   // 0x001de770: nop
   // 0x001de774: lui $v0, 0xbf00
-  // 0x001de778: unknown op=0x11 raw=0x44820800
+  // 0x001de778: COP1 FPU 0x44820800 // hitung 3D
   // 0x001de77c: nop
 }

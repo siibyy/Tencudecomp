@@ -10,7 +10,7 @@ int FUN_00318EC0(){
   // 0x00318edc: nop
   // 0x00318ee0: beq $v0, $zero, -> 0x00318ef0
   // 0x00318ee4: nop
-  // 0x00318ee8: unknown op=0x29 raw=0xa44000a4
+  // 0x00318ee8: sh $zero, 164($v0)
   // 0x00318eec: sw $zero, 196($v0)
   // 0x00318ef0: ld $ra, 0($sp) // PS2 64-bit Load Doubleword
   // 0x00318ef4: addiu $sp, $sp, 16

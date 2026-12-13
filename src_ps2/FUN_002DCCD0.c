@@ -15,5 +15,5 @@ int FUN_002DCCD0(){
   // 0x002dcd00: jal 0x00244610
   // 0x002dcd04: nop
   // 0x002dcd08: lw $v0, 16($s1)
-  // 0x002dcd0c: unknown op=0x25 raw=0x94420160
+  // 0x002dcd0c: lhu $v0, 352($v0)
 }

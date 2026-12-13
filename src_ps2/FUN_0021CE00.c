@@ -8,11 +8,11 @@ int FUN_0021CE00(){
   // 0x0021ce14: nop
   // 0x0021ce18: lw $a0, 372($v1)
   // 0x0021ce1c: lui $v1, 0x0040
-  // 0x0021ce20: unknown op=0x00 raw=0x00831824
+  // 0x0021ce20: and $v1, $a0, $v1
   // 0x0021ce24: beq $v1, $zero, -> 0x0021ce34
   // 0x0021ce28: nop
   // 0x0021ce2c: lui $v0, 0x000f
-  // 0x0021ce30: unknown op=0x00 raw=0x00821024
+  // 0x0021ce30: and $v0, $a0, $v0
   // 0x0021ce34: jr $ra
   // 0x0021ce38: nop
   // 0x0021ce3c: nop

@@ -11,7 +11,7 @@ int FUN_0027F180(){
   // 0x0027f1a0: daddu $v0, $zero, $zero // 64-bit PS2
   // 0x0027f1a4: beq $zero, $zero, -> 0x0027f2e0
   // 0x0027f1a8: nop
-  // 0x0027f1ac: unknown op=0x24 raw=0x9202038b
+  // 0x0027f1ac: lbu $v0, 907($s0)
   // 0x0027f1b0: sll $v1, $v0, 1
   // 0x0027f1b4: lui $v0, 0x0164
   // 0x0027f1b8: addiu $v0, $v0, -23552

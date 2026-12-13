@@ -13,7 +13,7 @@ int FUN_0025C610(){
   // 0x0025c638: lw $v0, 0($a1)
   // 0x0025c63c: bne $v0, $zero, -> 0x0025c6c0
   // 0x0025c640: nop
-  // 0x0025c644: unknown op=0x31 raw=0xc4a0000c
-  // 0x0025c648: unknown op=0x31 raw=0xc4810000
-  // 0x0025c64c: unknown op=0x11 raw=0x46010036
+  // 0x0025c644: lwc2 $vf0, 12($a1) // VU PS2
+  // 0x0025c648: lwc2 $vf1, 0($a0) // VU PS2
+  // 0x0025c64c: COP1 FPU 0x46010036 // hitung 3D
 }

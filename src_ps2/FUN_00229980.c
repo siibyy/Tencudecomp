@@ -10,9 +10,9 @@ int FUN_00229980(){
   // 0x0022999c: bne $v1, $a0, -> 0x00229a1c
   // 0x002299a0: nop
   // 0x002299a4: sw $zero, 0($a1)
-  // 0x002299a8: unknown op=0x21 raw=0x87838eec
+  // 0x002299a8: lh $v1, -28948($gp)
   // 0x002299ac: addiu $v1, $v1, -1
-  // 0x002299b0: unknown op=0x00 raw=0x00c3082a
+  // 0x002299b0: slt $at, $a2, $v1 // 1 kalau rs < rt
   // 0x002299b4: beq $at, $zero, -> 0x00229a08
   // 0x002299b8: nop
   // 0x002299bc: addiu $a0, $a2, 1

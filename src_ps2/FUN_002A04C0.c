@@ -13,7 +13,7 @@ int FUN_002A04C0(){
   // 0x002a04e8: lw $s1, 700($a0)
   // 0x002a04ec: lq $t0, 0($a1) // PS2 128-bit
   // 0x002a04f0: VU/COP2 0x7c8801e0
-  // 0x002a04f4: unknown op=0x21 raw=0x84850256
+  // 0x002a04f4: lh $a1, 598($a0)
   // 0x002a04f8: addiu $v1, $zero, 2
   // 0x002a04fc: beq $a1, $v1, -> 0x002a06e4
 }

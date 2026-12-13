@@ -2,11 +2,11 @@
 int FUN_00229560(){
   // 0x00229560: addiu $sp, $sp, -16
   // 0x00229564: sd $ra, 0($sp) // PS2 64-bit Store Doubleword
-  // 0x00229568: unknown op=0x21 raw=0x87838ef4
+  // 0x00229568: lh $v1, -28940($gp)
   // 0x0022956c: beq $v1, $zero, -> 0x002295ac
   // 0x00229570: nop
-  // 0x00229574: unknown op=0x21 raw=0x87838ef0
-  // 0x00229578: unknown op=0x0a raw=0x28610004
+  // 0x00229574: lh $v1, -28944($gp)
+  // 0x00229578: slti $at, $v1, 4
   // 0x0022957c: bne $at, $zero, -> 0x0022958c
   // 0x00229580: nop
   // 0x00229584: bne $v1, $zero, -> 0x0022959c

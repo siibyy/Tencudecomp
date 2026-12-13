@@ -6,7 +6,7 @@ int FUN_0029D3D0(){
   // 0x0029d3dc: addu $v1, $v1, $a1
   // 0x0029d3e0: sll $v1, $v1, 2
   // 0x0029d3e4: addu $v1, $v1, $a2
-  // 0x0029d3e8: unknown op=0x24 raw=0x90630001
+  // 0x0029d3e8: lbu $v1, 1($v1)
   // 0x0029d3ec: sll $a1, $v1, 4
   // 0x0029d3f0: lw $v1, 4($a3)
   // 0x0029d3f4: addu $v1, $v1, $a1

@@ -9,11 +9,3 @@ int FUN_002B5EB0(){
   // 0x002b5ec8: nop
   // 0x002b5ecc: nop
   // 0x002b5ed0: lui $v0, 0x3400
-  // 0x002b5ed4: unknown op=0x00 raw=0x0002183c
-  // 0x002b5ed8: ori $v0, $zero, 0x8001
-  // 0x002b5edc: or $v0, $v0, $v1
-  // 0x002b5ee0: sd $v0, 0($a0) // PS2 64-bit Store Doubleword
-  // 0x002b5ee4: addiu $v0, $zero, 1040
-  // 0x002b5ee8: sd $v0, 8($a0) // PS2 64-bit Store Doubleword
-  // 0x002b5eec: lw $v1, -27984($gp)
-}

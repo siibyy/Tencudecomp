@@ -15,5 +15,5 @@ int FUN_00237BA0(){
   // 0x00237bd0: andi $v0, $v0, 0x0008
   // 0x00237bd4: beq $v0, $zero, -> 0x00237bf8
   // 0x00237bd8: nop
-  // 0x00237bdc: unknown op=0x31 raw=0xc60c004c
+  // 0x00237bdc: lwc2 $vf12, 76($s0) // VU PS2
 }

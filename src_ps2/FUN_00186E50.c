@@ -5,7 +5,7 @@ int FUN_00186E50(){
   // 0x00186e58: jal 0x00186dd0
   // 0x00186e5c: nop
   // 0x00186e60: addiu $v1, $zero, 1
-  // 0x00186e64: unknown op=0x29 raw=0xa443009e
+  // 0x00186e64: sh $v1, 158($v0)
   // 0x00186e68: ld $ra, 0($sp) // PS2 64-bit Load Doubleword
   // 0x00186e6c: addiu $sp, $sp, 16
   // 0x00186e70: jr $ra

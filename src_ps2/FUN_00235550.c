@@ -4,9 +4,9 @@ int FUN_00235550(){
   // 0x00235554: sd $ra, 48($sp) // PS2 64-bit Store Doubleword
   // 0x00235558: VU/COP2 0x7fb10020
   // 0x0023555c: VU/COP2 0x7fb00010
-  // 0x00235560: unknown op=0x39 raw=0xe7b60008
-  // 0x00235564: unknown op=0x39 raw=0xe7b50004
-  // 0x00235568: unknown op=0x39 raw=0xe7b40000
+  // 0x00235560: swc1 $f22, 8($sp) // FPU float
+  // 0x00235564: swc1 $f21, 4($sp) // FPU float
+  // 0x00235568: swc1 $f20, 0($sp) // FPU float
   // 0x0023556c: daddu $s1, $a0, $zero // 64-bit PS2
   // 0x00235570: daddu $s0, $a1, $zero // 64-bit PS2
   // 0x00235574: lw $v1, 792($a0)

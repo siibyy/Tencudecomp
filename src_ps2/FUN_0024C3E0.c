@@ -12,8 +12,8 @@ int FUN_0024C3E0(){
   // 0x0024c404: ori $v0, $v1, 0x2000
   // 0x0024c408: lui $at, 0x0050
   // 0x0024c40c: sw $v0, 3692($at)
-  // 0x0024c410: unknown op=0x29 raw=0xa7809130
-  // 0x0024c414: unknown op=0x25 raw=0x97839130
+  // 0x0024c410: sh $zero, -28368($gp)
+  // 0x0024c414: lhu $v1, -28368($gp)
   // 0x0024c418: addiu $v0, $zero, 2
   // 0x0024c41c: beq $v1, $v0, -> 0x0024c4d4
 }

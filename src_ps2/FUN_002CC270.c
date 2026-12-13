@@ -10,7 +10,7 @@ int FUN_002CC270(){
   // 0x002cc28c: daddu $s2, $a3, $zero // 64-bit PS2
   // 0x002cc290: daddu $s1, $t0, $zero // 64-bit PS2
   // 0x002cc294: daddu $s0, $t1, $zero // 64-bit PS2
-  // 0x002cc298: unknown op=0x25 raw=0x94830032
+  // 0x002cc298: lhu $v1, 50($a0)
   // 0x002cc29c: addiu $v0, $zero, 2
   // 0x002cc2a0: beq $v1, $v0, -> 0x002cc34c
   // 0x002cc2a4: nop

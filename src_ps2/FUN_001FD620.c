@@ -13,7 +13,7 @@ int FUN_001FD620(){
   // 0x001fd648: daddu $a1, $s1, $zero // 64-bit PS2
   // 0x001fd64c: jal 0x002367a0
   // 0x001fd650: nop
-  // 0x001fd654: unknown op=0x28 raw=0xa20006f4
+  // 0x001fd654: sb $zero, 1780($s0)
   // 0x001fd658: daddu $a0, $s0, $zero // 64-bit PS2
-  // 0x001fd65c: unknown op=0x11 raw=0x46000306
+  // 0x001fd65c: COP1 FPU 0x46000306 // hitung 3D
 }

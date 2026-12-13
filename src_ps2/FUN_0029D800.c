@@ -4,7 +4,7 @@ int FUN_0029D800(){
   // 0x0029d804: addiu $v1, $gp, -28048
   // 0x0029d808: addu $v1, $v1, $a0
   // 0x0029d80c: lw $v1, 0($v1)
-  // 0x0029d810: unknown op=0x28 raw=0xa065023b
+  // 0x0029d810: sb $a1, 571($v1)
   // 0x0029d814: jr $ra
   // 0x0029d818: nop
   // 0x0029d81c: nop

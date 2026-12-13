@@ -11,9 +11,9 @@ int FUN_00362730(){
   // 0x00362750: VU/COP2 0x7fb10010
   // 0x00362754: VU/COP2 0x7fb00000
   // 0x00362758: daddu $s3, $a0, $zero // 64-bit PS2
-  // 0x0036275c: unknown op=0x29 raw=0xa7808ff0
+  // 0x0036275c: sh $zero, -28688($gp)
   // 0x00362760: addiu $v0, $zero, 1
-  // 0x00362764: unknown op=0x29 raw=0xa7828fec
+  // 0x00362764: sh $v0, -28692($gp)
   // 0x00362768: lui $v0, 0x459c
   // 0x0036276c: ori $v0, $v0, 0x4000
 }

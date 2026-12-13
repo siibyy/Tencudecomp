@@ -5,7 +5,7 @@ int FUN_0024C700(){
   // 0x0024c708: lw $v1, -28756($gp)
   // 0x0024c70c: lui $v0, 0xfe7f
   // 0x0024c710: ori $v0, $v0, 0xffff
-  // 0x0024c714: unknown op=0x00 raw=0x00621024
+  // 0x0024c714: and $v0, $v1, $v0
   // 0x0024c718: sw $v0, -28756($gp)
   // 0x0024c71c: jal 0x002bfea0
   // 0x0024c720: nop

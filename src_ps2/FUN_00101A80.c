@@ -9,11 +9,3 @@ int FUN_00101A80(){
   // 0x00101a98: sd $s7, 160($sp) // PS2 64-bit Store Doubleword
   // 0x00101a9c: sll $t2, $t2, 16
   // 0x00101aa0: sd $s6, 144($sp) // PS2 64-bit Store Doubleword
-  // 0x00101aa4: unknown op=0x00 raw=0x00108403
-  // 0x00101aa8: sd $s5, 128($sp) // PS2 64-bit Store Doubleword
-  // 0x00101aac: unknown op=0x00 raw=0x0008b403
-  // 0x00101ab0: sd $s2, 80($sp) // PS2 64-bit Store Doubleword
-  // 0x00101ab4: unknown op=0x00 raw=0x0005ac03
-  // 0x00101ab8: sd $s1, 64($sp) // PS2 64-bit Store Doubleword
-  // 0x00101abc: daddu $s2, $a0, $zero // 64-bit PS2
-}

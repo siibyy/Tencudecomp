@@ -13,7 +13,7 @@ int FUN_0032F9C0(){
   // 0x0032f9e8: jal 0x002e37c0
   // 0x0032f9ec: nop
   // 0x0032f9f0: sw $s0, 32($v0)
-  // 0x0032f9f4: unknown op=0x29 raw=0xa4400024
+  // 0x0032f9f4: sh $zero, 36($v0)
   // 0x0032f9f8: ld $ra, 16($sp) // PS2 64-bit Load Doubleword
   // 0x0032f9fc: lq $s0, 0($sp) // PS2 128-bit
 }

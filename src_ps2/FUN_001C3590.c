@@ -10,10 +10,10 @@ int FUN_001C3590(){
   // 0x001c35ac: nop
   // 0x001c35b0: lui $v1, 0x453b
   // 0x001c35b4: ori $v1, $v1, 0x8000
-  // 0x001c35b8: unknown op=0x11 raw=0x44830800
+  // 0x001c35b8: COP1 FPU 0x44830800 // hitung 3D
   // 0x001c35bc: nop
-  // 0x001c35c0: unknown op=0x11 raw=0x46010034
+  // 0x001c35c0: COP1 FPU 0x46010034 // hitung 3D
   // 0x001c35c4: nop
-  // 0x001c35c8: unknown op=0x11 raw=0x45000023
+  // 0x001c35c8: COP1 FPU 0x45000023 // hitung 3D
   // 0x001c35cc: nop
 }

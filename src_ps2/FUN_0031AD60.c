@@ -6,8 +6,8 @@ int FUN_0031AD60(){
   // 0x0031ad6c: VU/COP2 0x7fb00000
   // 0x0031ad70: daddu $s0, $a0, $zero // 64-bit PS2
   // 0x0031ad74: lw $s1, 672($a0)
-  // 0x0031ad78: unknown op=0x25 raw=0x9486019c
-  // 0x0031ad7c: unknown op=0x25 raw=0x9487019a
+  // 0x0031ad78: lhu $a2, 412($a0)
+  // 0x0031ad7c: lhu $a3, 410($a0)
   // 0x0031ad80: addiu $a0, $sp, 48
   // 0x0031ad84: lw $a1, 260($s0)
   // 0x0031ad88: jal 0x00269940

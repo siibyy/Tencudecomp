@@ -12,7 +12,7 @@ int FUN_00173B30(){
   // 0x00173b54: sw $zero, 0($v1)
   // 0x00173b58: addiu $a1, $a1, 1
   // 0x00173b5c: nop
-  // 0x00173b60: unknown op=0x0a raw=0x28a30018
+  // 0x00173b60: slti $v1, $a1, 24
   // 0x00173b64: bne $v1, $zero, -> 0x00173b3c
   // 0x00173b68: nop
   // 0x00173b6c: jr $ra

@@ -5,8 +5,8 @@ int FUN_00177FE0(){
   // 0x00177fe8: VU/COP2 0x7fb20030
   // 0x00177fec: VU/COP2 0x7fb10020
   // 0x00177ff0: VU/COP2 0x7fb00010
-  // 0x00177ff4: unknown op=0x39 raw=0xe7b50004
-  // 0x00177ff8: unknown op=0x39 raw=0xe7b40000
+  // 0x00177ff4: swc1 $f21, 4($sp) // FPU float
+  // 0x00177ff8: swc1 $f20, 0($sp) // FPU float
   // 0x00177ffc: lui $v1, 0x0039
   // 0x00178000: addiu $v1, $v1, 11296
   // 0x00178004: addiu $a0, $sp, 80

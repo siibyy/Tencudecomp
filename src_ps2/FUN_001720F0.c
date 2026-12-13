@@ -9,11 +9,11 @@ int FUN_001720F0(){
   // 0x00172108: beq $v1, $zero, -> 0x00172368
   // 0x0017210c: nop
   // 0x00172110: lui $at, 0x0187
-  // 0x00172114: unknown op=0x29 raw=0xa4208840
+  // 0x00172114: sh $zero, -30656($at)
   // 0x00172118: lui $at, 0x0187
-  // 0x0017211c: unknown op=0x29 raw=0xa4208a50
+  // 0x0017211c: sh $zero, -30128($at)
   // 0x00172120: lui $at, 0x0187
-  // 0x00172124: unknown op=0x29 raw=0xa4208e70
+  // 0x00172124: sh $zero, -29072($at)
   // 0x00172128: lw $s0, 116($a0)
   // 0x0017212c: lw $s1, 0($s0)
 }

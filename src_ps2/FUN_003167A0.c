@@ -6,7 +6,7 @@ int FUN_003167A0(){
   // 0x003167ac: VU/COP2 0x7fb10010
   // 0x003167b0: VU/COP2 0x7fb00000
   // 0x003167b4: lw $s0, -31048($gp)
-  // 0x003167b8: unknown op=0x25 raw=0x94820712
+  // 0x003167b8: lhu $v0, 1810($a0)
   // 0x003167bc: andi $v0, $v0, 0x0002
   // 0x003167c0: beq $v0, $zero, -> 0x003167d4
   // 0x003167c4: nop

@@ -3,7 +3,7 @@ int FUN_00304500(){
   // 0x00304500: addiu $sp, $sp, -16
   // 0x00304504: sd $ra, 0($sp) // PS2 64-bit Store Doubleword
   // 0x00304508: lui $at, 0x0176
-  // 0x0030450c: unknown op=0x20 raw=0x8023d8f8
+  // 0x0030450c: lb $v1, -9992($at)
   // 0x00304510: addiu $v0, $zero, 41
   // 0x00304514: beq $v1, $v0, -> 0x00304524
   // 0x00304518: nop

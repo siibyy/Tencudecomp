@@ -11,7 +11,7 @@ int FUN_00373320(){
   // 0x00373340: nop
   // 0x00373344: addiu $a3, $zero, 16
   // 0x00373348: lui $at, 0x016f
-  // 0x0037334c: unknown op=0x29 raw=0xa42740c0
+  // 0x0037334c: sh $a3, 16576($at)
   // 0x00373350: lui $a0, 0x0046
   // 0x00373354: addiu $a0, $a0, 7040
   // 0x00373358: daddu $a1, $zero, $zero // 64-bit PS2

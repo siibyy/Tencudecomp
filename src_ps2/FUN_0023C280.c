@@ -9,8 +9,8 @@ int FUN_0023C280(){
   // 0x0023c298: lw $v1, 800($a0)
   // 0x0023c29c: sw $v1, 804($a0)
   // 0x0023c2a0: sw $a1, 800($a0)
-  // 0x0023c2a4: unknown op=0x29 raw=0xa48002f2
-  // 0x0023c2a8: unknown op=0x29 raw=0xa48002f4
+  // 0x0023c2a4: sh $zero, 754($a0)
+  // 0x0023c2a8: sh $zero, 756($a0)
   // 0x0023c2ac: jr $ra
   // 0x0023c2b0: nop
   // 0x0023c2b4: nop

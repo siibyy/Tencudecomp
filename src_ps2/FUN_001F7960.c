@@ -4,7 +4,7 @@ int FUN_001F7960(){
   // 0x001f7964: sd $ra, 0($sp) // PS2 64-bit Store Doubleword
   // 0x001f7968: jal 0x001f77e0
   // 0x001f796c: nop
-  // 0x001f7970: unknown op=0x00 raw=0x0002102b
+  // 0x001f7970: sltu $v0, $zero, $v0
   // 0x001f7974: ld $ra, 0($sp) // PS2 64-bit Load Doubleword
   // 0x001f7978: addiu $sp, $sp, 16
   // 0x001f797c: jr $ra

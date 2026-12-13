@@ -9,7 +9,7 @@ int FUN_001739A0(){
   // 0x001739b8: nop
   // 0x001739bc: lw $v1, -28756($gp)
   // 0x001739c0: lui $v0, 0x0800
-  // 0x001739c4: unknown op=0x00 raw=0x00621024
+  // 0x001739c4: and $v0, $v1, $v0
   // 0x001739c8: beq $v0, $zero, -> 0x001739d0
   // 0x001739cc: nop
   // 0x001739d0: addiu $v0, $zero, 27648

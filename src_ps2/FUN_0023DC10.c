@@ -6,7 +6,7 @@ int FUN_0023DC10(){
   // 0x0023dc1c: VU/COP2 0x7fb10010
   // 0x0023dc20: VU/COP2 0x7fb00000
   // 0x0023dc24: daddu $s2, $a0, $zero // 64-bit PS2
-  // 0x0023dc28: unknown op=0x24 raw=0x9085039c
+  // 0x0023dc28: lbu $a1, 924($a0)
   // 0x0023dc2c: addiu $v1, $zero, 1
   // 0x0023dc30: beq $a1, $v1, -> 0x0023dec8
   // 0x0023dc34: nop

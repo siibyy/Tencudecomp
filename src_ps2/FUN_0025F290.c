@@ -13,7 +13,7 @@ int FUN_0025F290(){
   // 0x0025f2b8: nop
   // 0x0025f2bc: nop
   // 0x0025f2c0: addiu $v0, $zero, 1
-  // 0x0025f2c4: unknown op=0x31 raw=0xc4810064
-  // 0x0025f2c8: unknown op=0x31 raw=0xc480003c
-  // 0x0025f2cc: unknown op=0x11 raw=0x46000801
+  // 0x0025f2c4: lwc2 $vf1, 100($a0) // VU PS2
+  // 0x0025f2c8: lwc2 $vf0, 60($a0) // VU PS2
+  // 0x0025f2cc: COP1 FPU 0x46000801 // hitung 3D
 }

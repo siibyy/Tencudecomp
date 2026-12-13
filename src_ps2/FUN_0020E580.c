@@ -12,8 +12,8 @@ int FUN_0020E580(){
   // 0x0020e5a4: addiu $s0, $zero, -1
   // 0x0020e5a8: lw $a1, 148($a1)
   // 0x0020e5ac: lui $v1, 0x0080
-  // 0x0020e5b0: unknown op=0x00 raw=0x00a31824
+  // 0x0020e5b0: and $v1, $a1, $v1
   // 0x0020e5b4: bne $v1, $zero, -> 0x0020e6a4
   // 0x0020e5b8: nop
-  // 0x0020e5bc: unknown op=0x25 raw=0x9662057c
+  // 0x0020e5bc: lhu $v0, 1404($s3)
 }

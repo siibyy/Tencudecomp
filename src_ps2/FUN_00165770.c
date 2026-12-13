@@ -5,11 +5,11 @@ int FUN_00165770(){
   // 0x00165778: VU/COP2 0x7fb20030
   // 0x0016577c: VU/COP2 0x7fb10020
   // 0x00165780: VU/COP2 0x7fb00010
-  // 0x00165784: unknown op=0x39 raw=0xe7b40000
+  // 0x00165784: swc1 $f20, 0($sp) // FPU float
   // 0x00165788: daddu $s2, $a0, $zero // 64-bit PS2
   // 0x0016578c: addiu $s0, $s2, 1744
-  // 0x00165790: unknown op=0x21 raw=0x848302f2
-  // 0x00165794: unknown op=0x0b raw=0x2c610007
+  // 0x00165790: lh $v1, 754($a0)
+  // 0x00165794: sltiu $at, $v1, 7
   // 0x00165798: beq $at, $zero, -> 0x00165b68
   // 0x0016579c: nop
   // 0x001657a0: lui $a1, 0x0047

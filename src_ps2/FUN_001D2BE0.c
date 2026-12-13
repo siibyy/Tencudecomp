@@ -15,5 +15,5 @@ int FUN_001D2BE0(){
   // 0x001d2c10: nop
   // 0x001d2c14: lui $v0, 0x4b09
   // 0x001d2c18: ori $v0, $v0, 0x5440
-  // 0x001d2c1c: unknown op=0x11 raw=0x44820800
+  // 0x001d2c1c: COP1 FPU 0x44820800 // hitung 3D
 }

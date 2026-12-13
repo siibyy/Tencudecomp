@@ -6,9 +6,9 @@ int FUN_001F9670(){
   // 0x001f967c: VU/COP2 0x7fb20030
   // 0x001f9680: VU/COP2 0x7fb10020
   // 0x001f9684: VU/COP2 0x7fb00010
-  // 0x001f9688: unknown op=0x39 raw=0xe7b40000
+  // 0x001f9688: swc1 $f20, 0($sp) // FPU float
   // 0x001f968c: daddu $s3, $a0, $zero // 64-bit PS2
-  // 0x001f9690: unknown op=0x11 raw=0x46006506
+  // 0x001f9690: COP1 FPU 0x46006506 // hitung 3D
   // 0x001f9694: daddu $s2, $a1, $zero // 64-bit PS2
   // 0x001f9698: daddu $s0, $zero, $zero // 64-bit PS2
   // 0x001f969c: addiu $a0, $s3, 160

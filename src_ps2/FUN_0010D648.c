@@ -11,9 +11,9 @@ int FUN_0010D648(){
   // 0x0010d668: sd $s2, 32($sp) // PS2 64-bit Store Doubleword
   // 0x0010d66c: sd $s1, 16($sp) // PS2 64-bit Store Doubleword
   // 0x0010d670: sd $s0, 0($sp) // PS2 64-bit Store Doubleword
-  // 0x0010d674: unknown op=0x10 raw=0x40116000
+  // 0x0010d674: COP0 0x40116000 // TLB/MMU PS2
   // 0x0010d678: lui $v0, 0x0001
-  // 0x0010d67c: unknown op=0x00 raw=0x02228824
+  // 0x0010d67c: and $s1, $s1, $v0
   // 0x0010d680: beq $s1, $zero, -> 0x0010d6ac
   // 0x0010d684: lui $s2, 0x0038
 }

@@ -8,12 +8,12 @@ int FUN_001764A0(){
   // 0x001764b4: jal 0x001024f0
   // 0x001764b8: nop
   // 0x001764bc: lw $a1, -29196($gp)
-  // 0x001764c0: unknown op=0x24 raw=0x90a40000
+  // 0x001764c0: lbu $a0, 0($a1)
   // 0x001764c4: andi $v0, $zero, 0x0001
   // 0x001764c8: sll $v1, $v0, 6
   // 0x001764cc: addiu $v0, $zero, -65
-  // 0x001764d0: unknown op=0x00 raw=0x00821024
+  // 0x001764d0: and $v0, $a0, $v0
   // 0x001764d4: or $v0, $v0, $v1
-  // 0x001764d8: unknown op=0x28 raw=0xa0a20000
+  // 0x001764d8: sb $v0, 0($a1)
   // 0x001764dc: lw $a1, -29196($gp)
 }

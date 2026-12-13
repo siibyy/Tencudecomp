@@ -6,14 +6,14 @@ int FUN_002D4DA0(){
   // 0x002d4dac: addiu $v1, $a0, -10000
   // 0x002d4db0: sll $v0, $a2, 2
   // 0x002d4db4: addu $v0, $v0, $a1
-  // 0x002d4db8: unknown op=0x21 raw=0x84420018
+  // 0x002d4db8: lh $v0, 24($v0)
   // 0x002d4dbc: beq $v1, $v0, -> 0x002d4dd8
   // 0x002d4dc0: nop
   // 0x002d4dc4: addiu $a2, $a2, 1
-  // 0x002d4dc8: unknown op=0x24 raw=0x90a70000
-  // 0x002d4dcc: unknown op=0x00 raw=0x00c7102a
+  // 0x002d4dc8: lbu $a3, 0($a1)
+  // 0x002d4dcc: slt $v0, $a2, $a3 // 1 kalau rs < rt
   // 0x002d4dd0: bne $v0, $zero, -> 0x002d4dac
   // 0x002d4dd4: nop
-  // 0x002d4dd8: unknown op=0x00 raw=0x00c7102a
+  // 0x002d4dd8: slt $v0, $a2, $a3 // 1 kalau rs < rt
   // 0x002d4ddc: bne $v0, $zero, -> 0x002d4df0
 }

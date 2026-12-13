@@ -13,7 +13,7 @@ int FUN_00358D00(){
   // 0x00358d28: andi $v1, $v1, 0x0001
   // 0x00358d2c: bne $v1, $zero, -> 0x00358d5c
   // 0x00358d30: nop
-  // 0x00358d34: unknown op=0x21 raw=0x84860020
+  // 0x00358d34: lh $a2, 32($a0)
   // 0x00358d38: lui $at, 0x0050
-  // 0x00358d3c: unknown op=0x20 raw=0x80230e61
+  // 0x00358d3c: lb $v1, 3681($at)
 }

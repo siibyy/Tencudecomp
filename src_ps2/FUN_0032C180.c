@@ -14,6 +14,6 @@ int FUN_0032C180(){
   // 0x0032c1ac: nop
   // 0x0032c1b0: sll $v1, $s0, 1
   // 0x0032c1b4: addu $v1, $v1, $s2
-  // 0x0032c1b8: unknown op=0x21 raw=0x84640148
+  // 0x0032c1b8: lh $a0, 328($v1)
   // 0x0032c1bc: addiu $v1, $zero, 1
 }

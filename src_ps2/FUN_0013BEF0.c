@@ -15,5 +15,5 @@ int FUN_0013BEF0(){
   // 0x0013bf20: VU/COP2 0x7c620000
   // 0x0013bf24: lw $s3, 1160($a0)
   // 0x0013bf28: lw $s0, 1156($a0)
-  // 0x0013bf2c: unknown op=0x11 raw=0x44850000
+  // 0x0013bf2c: COP1 FPU 0x44850000 // hitung 3D
 }

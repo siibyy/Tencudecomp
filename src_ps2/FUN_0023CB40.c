@@ -9,8 +9,8 @@ int FUN_0023CB40(){
   // 0x0023cb58: sll $v1, $v0, 1
   // 0x0023cb5c: lw $v0, 1168($a0)
   // 0x0023cb60: addu $v0, $v0, $v1
-  // 0x0023cb64: unknown op=0x25 raw=0x94450002
-  // 0x0023cb68: unknown op=0x25 raw=0x94470000
+  // 0x0023cb64: lhu $a1, 2($v0)
+  // 0x0023cb68: lhu $a3, 0($v0)
   // 0x0023cb6c: addiu $a0, $sp, 96
   // 0x0023cb70: addiu $a2, $s0, 160
   // 0x0023cb74: daddu $t0, $zero, $zero // 64-bit PS2

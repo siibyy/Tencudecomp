@@ -2,9 +2,9 @@
 int FUN_001D6880(){
   // 0x001d6880: addiu $sp, $sp, -32
   // 0x001d6884: sd $ra, 16($sp) // PS2 64-bit Store Doubleword
-  // 0x001d6888: unknown op=0x39 raw=0xe7b40000
+  // 0x001d6888: swc1 $f20, 0($sp) // FPU float
   // 0x001d688c: lui $v0, 0x42b4
-  // 0x001d6890: unknown op=0x11 raw=0x4482a000
+  // 0x001d6890: COP1 FPU 0x4482a000 // hitung 3D
   // 0x001d6894: lui $a0, 0x001d
   // 0x001d6898: addiu $a0, $a0, 27184
   // 0x001d689c: addiu $a1, $zero, 20000

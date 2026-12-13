@@ -12,8 +12,8 @@ int FUN_0025C010(){
   // 0x0025c034: nop
   // 0x0025c038: beq $v0, $zero, -> 0x0025c14c
   // 0x0025c03c: nop
-  // 0x0025c040: unknown op=0x29 raw=0xa4400020
-  // 0x0025c044: unknown op=0x28 raw=0xa0400022
+  // 0x0025c040: sh $zero, 32($v0)
+  // 0x0025c044: sb $zero, 34($v0)
   // 0x0025c048: lui $at, 0x0176
   // 0x0025c04c: sw $v0, -9920($at)
 }

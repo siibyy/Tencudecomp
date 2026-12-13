@@ -8,7 +8,7 @@ int FUN_002CED60(){
   // 0x002ced74: jal 0x00121cd8
   // 0x002ced78: nop
   // 0x002ced7c: addiu $v0, $zero, 832
-  // 0x002ced80: unknown op=0x29 raw=0xa7a20010
+  // 0x002ced80: sh $v0, 16($sp)
   // 0x002ced84: sw $zero, 20($sp)
   // 0x002ced88: addiu $a0, $sp, 16
   // 0x002ced8c: jal 0x002ce6a0

@@ -10,8 +10,8 @@ int FUN_0023D190(){
   // 0x0023d1ac: sw $v0, 772($a0)
   // 0x0023d1b0: addiu $v0, $zero, 77
   // 0x0023d1b4: sw $v0, 800($a0)
-  // 0x0023d1b8: unknown op=0x29 raw=0xa48002f2
-  // 0x0023d1bc: unknown op=0x29 raw=0xa48002f4
+  // 0x0023d1b8: sh $zero, 754($a0)
+  // 0x0023d1bc: sh $zero, 756($a0)
   // 0x0023d1c0: lw $v0, 1168($a1)
   // 0x0023d1c4: sw $v0, 812($a0)
   // 0x0023d1c8: sw $a1, 1760($a0)

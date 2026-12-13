@@ -12,7 +12,7 @@ int FUN_002F78D0(){
   // 0x002f78f4: sw $v0, 0($a1)
   // 0x002f78f8: sw $v0, 1288($a0)
   // 0x002f78fc: addiu $v0, $zero, 35
-  // 0x002f7900: unknown op=0x29 raw=0xa48204f8
+  // 0x002f7900: sh $v0, 1272($a0)
   // 0x002f7904: sw $zero, 1276($a0)
   // 0x002f7908: lw $v0, 1264($a0)
   // 0x002f790c: addiu $a0, $v0, 32

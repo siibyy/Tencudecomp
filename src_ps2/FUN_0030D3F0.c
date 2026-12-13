@@ -14,6 +14,6 @@ int FUN_0030D3F0(){
   // 0x0030d41c: beq $zero, $zero, -> 0x0030d6c0
   // 0x0030d420: nop
   // 0x0030d424: lui $at, 0x0164
-  // 0x0030d428: unknown op=0x24 raw=0x9026a41d
+  // 0x0030d428: lbu $a2, -23523($at)
   // 0x0030d42c: lui $a0, 0x0164
 }

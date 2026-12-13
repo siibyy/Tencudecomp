@@ -10,7 +10,7 @@ int FUN_0027D850(){
   // 0x0027d86c: nop
   // 0x0027d870: beq $v0, $zero, -> 0x0027d894
   // 0x0027d874: nop
-  // 0x0027d878: unknown op=0x21 raw=0x8622002c
+  // 0x0027d878: lh $v0, 44($s1)
   // 0x0027d87c: beq $v0, $zero, -> 0x0027d888
   // 0x0027d880: nop
   // 0x0027d884: ori $s0, $s0, 0x0001

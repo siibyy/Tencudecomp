@@ -14,6 +14,6 @@ int FUN_001DEBA0(){
   // 0x001debcc: jal 0x002b7550
   // 0x001debd0: nop
   // 0x001debd4: sw $v0, -28464($gp)
-  // 0x001debd8: unknown op=0x21 raw=0x87829004
+  // 0x001debd8: lh $v0, -28668($gp)
   // 0x001debdc: addiu $a1, $zero, 4
 }

@@ -5,7 +5,7 @@ int FUN_001151E0(){
   // 0x001151e8: jal 0x0010d370
   // 0x001151ec: addiu $a0, $zero, 4
   // 0x001151f0: lui $v1, 0x0004
-  // 0x001151f4: unknown op=0x00 raw=0x00431024
+  // 0x001151f4: and $v0, $v0, $v1
   // 0x001151f8: beq $v0, $zero, -> 0x0011520c
   // 0x001151fc: daddu $v0, $zero, $zero // 64-bit PS2
   // 0x00115200: jal 0x0010d3e0

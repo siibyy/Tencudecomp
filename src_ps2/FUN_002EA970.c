@@ -11,9 +11,9 @@ int FUN_002EA970(){
   // 0x002ea990: lw $v1, 580($a0)
   // 0x002ea994: lw $a1, 212($v1)
   // 0x002ea998: lui $v1, 0x0020
-  // 0x002ea99c: unknown op=0x00 raw=0x00a31824
+  // 0x002ea99c: and $v1, $a1, $v1
   // 0x002ea9a0: bne $v1, $zero, -> 0x002ea9b4
   // 0x002ea9a4: nop
-  // 0x002ea9a8: unknown op=0x29 raw=0xa6000102
+  // 0x002ea9a8: sh $zero, 258($s0)
   // 0x002ea9ac: beq $zero, $zero, -> 0x002eac14
 }

@@ -9,7 +9,7 @@ int FUN_0021B950(){
   // 0x0021b968: daddu $s2, $a1, $zero // 64-bit PS2
   // 0x0021b96c: daddu $s1, $zero, $zero // 64-bit PS2
   // 0x0021b970: addiu $a0, $s0, 32
-  // 0x0021b974: unknown op=0x36 raw=0xd89e0000
+  // 0x0021b974: ldc1 $f30, 0($a0) // FPU double
   // 0x0021b978: addiu $a1, $s0, 160
   // 0x0021b97c: addiu $a2, $zero, 9
   // 0x0021b980: jal 0x00269820

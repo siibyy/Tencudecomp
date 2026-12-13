@@ -12,7 +12,7 @@ int FUN_001CF420(){
   // 0x001cf444: nop
   // 0x001cf448: sll $v0, $s0, 1
   // 0x001cf44c: addu $v0, $v0, $s1
-  // 0x001cf450: unknown op=0x21 raw=0x84431068
+  // 0x001cf450: lh $v1, 4200($v0)
   // 0x001cf454: addiu $v0, $zero, 1
   // 0x001cf458: beq $v1, $v0, -> 0x001cf6b8
   // 0x001cf45c: nop

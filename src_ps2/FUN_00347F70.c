@@ -13,7 +13,7 @@ int FUN_00347F70(){
   // 0x00347f98: nop
   // 0x00347f9c: sll $v0, $s1, 2
   // 0x00347fa0: addu $v0, $v0, $s2
-  // 0x00347fa4: unknown op=0x31 raw=0xc4410080
+  // 0x00347fa4: lwc2 $vf1, 128($v0) // VU PS2
   // 0x00347fa8: lui $v0, 0x3ca3
   // 0x00347fac: ori $v0, $v0, 0xd70a
 }

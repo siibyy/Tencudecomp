@@ -8,9 +8,9 @@ int FUN_0021DC50(){
   // 0x0021dc64: nop
   // 0x0021dc68: bne $v0, $zero, -> 0x0021dc8c
   // 0x0021dc6c: nop
-  // 0x0021dc70: unknown op=0x29 raw=0xa60004f8
+  // 0x0021dc70: sh $zero, 1272($s0)
   // 0x0021dc74: addiu $v0, $zero, 2
-  // 0x0021dc78: unknown op=0x29 raw=0xa60204c4
+  // 0x0021dc78: sh $v0, 1220($s0)
   // 0x0021dc7c: sw $zero, 1276($s0)
   // 0x0021dc80: daddu $v0, $zero, $zero // 64-bit PS2
   // 0x0021dc84: beq $zero, $zero, -> 0x0021de00

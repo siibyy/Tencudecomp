@@ -12,8 +12,8 @@ int FUN_00224EF0(){
   // 0x00224f14: addiu $a3, $a3, 984
   // 0x00224f18: jal 0x002e37c0
   // 0x00224f1c: nop
-  // 0x00224f20: unknown op=0x29 raw=0xa4400020
-  // 0x00224f24: unknown op=0x28 raw=0xa0400023
+  // 0x00224f20: sh $zero, 32($v0)
+  // 0x00224f24: sb $zero, 35($v0)
   // 0x00224f28: sw $s0, 36($v0)
   // 0x00224f2c: sw $zero, 68($v0)
 }

@@ -7,11 +7,11 @@ int FUN_0017BA80(){
   // 0x0017ba90: addiu $v0, $sp, 64
   // 0x0017ba94: lq $t0, 0($a0) // PS2 128-bit
   // 0x0017ba98: VU/COP2 0x7c480000
-  // 0x0017ba9c: unknown op=0x39 raw=0xe7ac0060
+  // 0x0017ba9c: swc1 $f12, 96($sp) // FPU float
   // 0x0017baa0: sw $zero, 192($sp)
-  // 0x0017baa4: unknown op=0x31 raw=0xc4800004
-  // 0x0017baa8: unknown op=0x11 raw=0x46000007
-  // 0x0017baac: unknown op=0x39 raw=0xe7a000c4
+  // 0x0017baa4: lwc2 $vf0, 4($a0) // VU PS2
+  // 0x0017baa8: COP1 FPU 0x46000007 // hitung 3D
+  // 0x0017baac: swc1 $f0, 196($sp) // FPU float
   // 0x0017bab0: sw $zero, 200($sp)
   // 0x0017bab4: lui $v0, 0x3f80
   // 0x0017bab8: sw $v0, 204($sp)

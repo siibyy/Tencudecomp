@@ -2,13 +2,13 @@
 int FUN_00172050(){
   // 0x00172050: addiu $v1, $zero, 2
   // 0x00172054: lui $at, 0x0050
-  // 0x00172058: unknown op=0x28 raw=0xa0230ee4
+  // 0x00172058: sb $v1, 3812($at)
   // 0x0017205c: lui $at, 0x0050
-  // 0x00172060: unknown op=0x28 raw=0xa0200ee5
+  // 0x00172060: sb $zero, 3813($at)
   // 0x00172064: lui $at, 0x0050
-  // 0x00172068: unknown op=0x25 raw=0x94230ee8
+  // 0x00172068: lhu $v1, 3816($at)
   // 0x0017206c: lui $at, 0x0050
-  // 0x00172070: unknown op=0x29 raw=0xa4230ee6
+  // 0x00172070: sh $v1, 3814($at)
   // 0x00172074: jr $ra
   // 0x00172078: nop
   // 0x0017207c: nop

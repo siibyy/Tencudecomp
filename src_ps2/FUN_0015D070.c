@@ -11,7 +11,7 @@ int FUN_0015D070(){
   // 0x0015d090: nop
   // 0x0015d094: lw $v1, -28756($gp)
   // 0x0015d098: lui $v0, 0x0400
-  // 0x0015d09c: unknown op=0x00 raw=0x00621024
+  // 0x0015d09c: and $v0, $v1, $v0
   // 0x0015d0a0: beq $v0, $zero, -> 0x0015d0b8
   // 0x0015d0a4: nop
   // 0x0015d0a8: lw $v1, -28460($gp)

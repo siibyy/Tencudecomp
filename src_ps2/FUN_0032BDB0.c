@@ -5,7 +5,7 @@ int FUN_0032BDB0(){
   // 0x0032bdb8: lui $v0, 0x0018
   // 0x0032bdbc: ori $a1, $v0, 0x1e23
   // 0x0032bdc0: lui $v0, 0x42aa
-  // 0x0032bdc4: unknown op=0x11 raw=0x44826000
+  // 0x0032bdc4: COP1 FPU 0x44826000 // hitung 3D
   // 0x0032bdc8: daddu $a2, $zero, $zero // 64-bit PS2
   // 0x0032bdcc: jal 0x001ac490
   // 0x0032bdd0: nop

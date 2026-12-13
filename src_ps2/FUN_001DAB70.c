@@ -12,7 +12,7 @@ int FUN_001DAB70(){
   // 0x001dab94: nop
   // 0x001dab98: sll $v1, $s0, 1
   // 0x001dab9c: addu $v1, $v1, $s1
-  // 0x001daba0: unknown op=0x21 raw=0x846407a8
+  // 0x001daba0: lh $a0, 1960($v1)
   // 0x001daba4: addiu $v1, $zero, 1
   // 0x001daba8: beq $a0, $v1, -> 0x001daea4
   // 0x001dabac: nop

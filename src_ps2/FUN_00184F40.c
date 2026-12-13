@@ -7,7 +7,7 @@ int FUN_00184F40(){
   // 0x00184f50: VU/COP2 0x7fb00000
   // 0x00184f54: daddu $s0, $a0, $zero // 64-bit PS2
   // 0x00184f58: addiu $s1, $zero, 1
-  // 0x00184f5c: unknown op=0x21 raw=0x8483007c
+  // 0x00184f5c: lh $v1, 124($a0)
   // 0x00184f60: beq $v1, $zero, -> 0x00185090
   // 0x00184f64: nop
   // 0x00184f68: lw $a0, -28464($gp)

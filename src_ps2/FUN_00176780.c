@@ -14,6 +14,6 @@ int FUN_00176780(){
   // 0x001767ac: jal 0x001024f0
   // 0x001767b0: nop
   // 0x001767b4: lw $a1, -29208($gp)
-  // 0x001767b8: unknown op=0x24 raw=0x90a40000
-  // 0x001767bc: unknown op=0x19 raw=0x64030001
+  // 0x001767b8: lbu $a0, 0($a1)
+  // 0x001767bc: daddiu $v1, $zero, 1 // 64-bit
 }

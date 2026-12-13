@@ -1,11 +1,11 @@
 // Tenchu Wrath of Heaven PS2 - FUN_00115458 size 64
 int FUN_00115458(){
   // 0x00115458: addiu $v1, $zero, 91
-  // 0x0011545c: unknown op=0x00 raw=0x0000000c
+  // 0x0011545c: syscall // panggil kernel PS2
   // 0x00115460: jr $ra
   // 0x00115464: nop
   // 0x00115468: addiu $v1, $zero, 116
-  // 0x0011546c: unknown op=0x00 raw=0x0000000c
+  // 0x0011546c: syscall // panggil kernel PS2
   // 0x00115470: jr $ra
   // 0x00115474: nop
   // 0x00115478: addiu $sp, $sp, -64

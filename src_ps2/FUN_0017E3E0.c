@@ -13,7 +13,7 @@ int FUN_0017E3E0(){
   // 0x0017e408: beq $v0, $zero, -> 0x0017e434
   // 0x0017e40c: nop
   // 0x0017e410: lui $at, 0x0050
-  // 0x0017e414: unknown op=0x20 raw=0x80230e61
-  // 0x0017e418: unknown op=0x28 raw=0xa0430020
+  // 0x0017e414: lb $v1, 3681($at)
+  // 0x0017e418: sb $v1, 32($v0)
   // 0x0017e41c: lui $at, 0x0050
 }

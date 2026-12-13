@@ -9,7 +9,7 @@ int FUN_0034A6D0(){
   // 0x0034a6e8: daddu $s2, $a0, $zero // 64-bit PS2
   // 0x0034a6ec: daddu $s1, $a1, $zero // 64-bit PS2
   // 0x0034a6f0: addiu $s0, $zero, 1
-  // 0x0034a6f4: unknown op=0x21 raw=0x84a301aa
+  // 0x0034a6f4: lh $v1, 426($a1)
   // 0x0034a6f8: beq $v1, $zero, -> 0x0034a818
   // 0x0034a6fc: nop
   // 0x0034a700: lw $a0, -28464($gp)

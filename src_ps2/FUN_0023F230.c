@@ -14,6 +14,6 @@ int FUN_0023F230(){
   // 0x0023f25c: andi $v0, $v0, 0x0040
   // 0x0023f260: beq $v0, $zero, -> 0x0023f2a8
   // 0x0023f264: nop
-  // 0x0023f268: unknown op=0x31 raw=0xc62c0124
+  // 0x0023f268: lwc2 $vf12, 292($s1) // VU PS2
   // 0x0023f26c: jal 0x001511c0
 }

@@ -12,8 +12,8 @@ int FUN_00229600(){
   // 0x00229624: sd $ra, 16($sp) // PS2 64-bit Store Doubleword
   // 0x00229628: VU/COP2 0x7fb00000
   // 0x0022962c: daddu $s0, $a0, $zero // 64-bit PS2
-  // 0x00229630: unknown op=0x21 raw=0x87838ef4
-  // 0x00229634: unknown op=0x21 raw=0x87828ef0
+  // 0x00229630: lh $v1, -28940($gp)
+  // 0x00229634: lh $v0, -28944($gp)
   // 0x00229638: addiu $v0, $v0, 1
-  // 0x0022963c: unknown op=0x00 raw=0x0043082a
+  // 0x0022963c: slt $at, $v0, $v1 // 1 kalau rs < rt
 }

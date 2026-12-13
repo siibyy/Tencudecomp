@@ -5,7 +5,7 @@ int FUN_001B9BE0(){
   // 0x001b9be8: VU/COP2 0x7fb10010
   // 0x001b9bec: VU/COP2 0x7fb00000
   // 0x001b9bf0: daddu $s0, $a0, $zero // 64-bit PS2
-  // 0x001b9bf4: unknown op=0x21 raw=0x848300f4
+  // 0x001b9bf4: lh $v1, 244($a0)
   // 0x001b9bf8: beq $v1, $zero, -> 0x001b9cc8
   // 0x001b9bfc: nop
   // 0x001b9c00: lw $a0, -28464($gp)

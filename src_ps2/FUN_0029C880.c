@@ -13,7 +13,7 @@ int FUN_0029C880(){
   // 0x0029c8a8: addiu $v0, $sp, 336
   // 0x0029c8ac: lq $t0, 0($a2) // PS2 128-bit
   // 0x0029c8b0: VU/COP2 0x7c480000
-  // 0x0029c8b4: unknown op=0x29 raw=0xa7a0007c
+  // 0x0029c8b4: sh $zero, 124($sp)
   // 0x0029c8b8: addiu $v0, $sp, 320
-  // 0x0029c8bc: unknown op=0x36 raw=0xd8c80000
+  // 0x0029c8bc: ldc1 $f8, 0($a2) // FPU double
 }

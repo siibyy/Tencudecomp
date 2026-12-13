@@ -6,14 +6,14 @@ int FUN_00286F70(){
   // 0x00286f7c: VU/COP2 0x7fb20050
   // 0x00286f80: VU/COP2 0x7fb10040
   // 0x00286f84: VU/COP2 0x7fb00030
-  // 0x00286f88: unknown op=0x39 raw=0xe7bc0020
-  // 0x00286f8c: unknown op=0x39 raw=0xe7bb001c
-  // 0x00286f90: unknown op=0x39 raw=0xe7ba0018
-  // 0x00286f94: unknown op=0x39 raw=0xe7b90014
-  // 0x00286f98: unknown op=0x39 raw=0xe7b80010
-  // 0x00286f9c: unknown op=0x39 raw=0xe7b7000c
-  // 0x00286fa0: unknown op=0x39 raw=0xe7b60008
-  // 0x00286fa4: unknown op=0x39 raw=0xe7b50004
-  // 0x00286fa8: unknown op=0x39 raw=0xe7b40000
+  // 0x00286f88: swc1 $f28, 32($sp) // FPU float
+  // 0x00286f8c: swc1 $f27, 28($sp) // FPU float
+  // 0x00286f90: swc1 $f26, 24($sp) // FPU float
+  // 0x00286f94: swc1 $f25, 20($sp) // FPU float
+  // 0x00286f98: swc1 $f24, 16($sp) // FPU float
+  // 0x00286f9c: swc1 $f23, 12($sp) // FPU float
+  // 0x00286fa0: swc1 $f22, 8($sp) // FPU float
+  // 0x00286fa4: swc1 $f21, 4($sp) // FPU float
+  // 0x00286fa8: swc1 $f20, 0($sp) // FPU float
   // 0x00286fac: daddu $s3, $a0, $zero // 64-bit PS2
 }

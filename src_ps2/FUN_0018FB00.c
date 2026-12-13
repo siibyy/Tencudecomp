@@ -13,7 +13,7 @@ int FUN_0018FB00(){
   // 0x0018fb28: addiu $v0, $v1, 208
   // 0x0018fb2c: lq $t0, 32($a0) // PS2 128-bit
   // 0x0018fb30: VU/COP2 0x7c480000
-  // 0x0018fb34: unknown op=0x31 raw=0xc46100d4
+  // 0x0018fb34: lwc2 $vf1, 212($v1) // VU PS2
   // 0x0018fb38: lui $v0, 0x4000
-  // 0x0018fb3c: unknown op=0x11 raw=0x44820000
+  // 0x0018fb3c: COP1 FPU 0x44820000 // hitung 3D
 }

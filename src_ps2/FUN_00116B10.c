@@ -4,7 +4,7 @@ int FUN_00116B10(){
   // 0x00116b14: addiu $v1, $zero, 112
   // 0x00116b18: addiu $a0, $zero, 28
   // 0x00116b1c: MMI PS2 0x70c31818
-  // 0x00116b20: unknown op=0x00 raw=0x00a42018
+  // 0x00116b20: mult $a1, $a0
   // 0x00116b24: addiu $sp, $sp, -16
   // 0x00116b28: lui $v0, 0x0050
   // 0x00116b2c: sd $ra, 0($sp) // PS2 64-bit Store Doubleword

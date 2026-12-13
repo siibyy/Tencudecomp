@@ -4,10 +4,10 @@ int FUN_00123DF8(){
   // 0x00123dfc: addiu $v0, $a0, -32
   // 0x00123e00: addiu $a1, $a1, -8647
   // 0x00123e04: addu $a1, $a0, $a1
-  // 0x00123e08: unknown op=0x24 raw=0x90a30000
+  // 0x00123e08: lbu $v1, 0($a1)
   // 0x00123e0c: andi $v1, $v1, 0x0002
   // 0x00123e10: jr $ra
-  // 0x00123e14: unknown op=0x00 raw=0x0083100a
+  // 0x00123e14: movz $v0, $a0, $v1 // pindah kalau nol
   // 0x00123e18: addiu $sp, $sp, -32
   // 0x00123e1c: sd $s0, 0($sp) // PS2 64-bit Store Doubleword
   // 0x00123e20: sd $ra, 16($sp) // PS2 64-bit Store Doubleword

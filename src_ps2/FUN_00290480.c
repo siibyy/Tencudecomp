@@ -3,10 +3,10 @@ int FUN_00290480(){
   // 0x00290480: addiu $sp, $sp, -32
   // 0x00290484: sd $ra, 0($sp) // PS2 64-bit Store Doubleword
   // 0x00290488: addiu $v1, $sp, 16
-  // 0x0029048c: unknown op=0x36 raw=0xd8a80000
-  // 0x00290490: unknown op=0x36 raw=0xd8c90000
-  // 0x00290494: unknown op=0x12 raw=0x4bc9426c
-  // 0x00290498: unknown op=0x3e raw=0xf8690000
+  // 0x0029048c: ldc1 $f8, 0($a1) // FPU double
+  // 0x00290490: ldc1 $f9, 0($a2) // FPU double
+  // 0x00290494: COP2 VU 0x4bc9426c // Vector Unit PS2
+  // 0x00290498: lwu $t1, 0($v1) // PS2 LWU
   // 0x0029049c: sw $zero, 28($sp)
   // 0x002904a0: lq $t0, 0($a2) // PS2 128-bit
   // 0x002904a4: VU/COP2 0x7c880020

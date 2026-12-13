@@ -10,7 +10,7 @@ int FUN_0011E870(){
   // 0x0011e88c: nop
   // 0x0011e890: bgez $a0, -> 0x0011e89c
   // 0x0011e894: daddu $v0, $a0, $zero // 64-bit PS2
-  // 0x0011e898: unknown op=0x00 raw=0x00021023
+  // 0x0011e898: subu $v0, $zero, $v0
   // 0x0011e89c: jr $ra
   // 0x0011e8a0: nop
   // 0x0011e8a4: nop

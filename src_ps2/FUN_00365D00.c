@@ -13,7 +13,7 @@ int FUN_00365D00(){
   // 0x00365d28: jal 0x00240520
   // 0x00365d2c: nop
   // 0x00365d30: lui $at, 0x0046
-  // 0x00365d34: unknown op=0x31 raw=0xc420b280
-  // 0x00365d38: unknown op=0x39 raw=0xe7a00060
+  // 0x00365d34: lwc2 $vf0, -19840($at) // VU PS2
+  // 0x00365d38: swc1 $f0, 96($sp) // FPU float
   // 0x00365d3c: lui $at, 0x0046
 }

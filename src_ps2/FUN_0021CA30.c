@@ -11,9 +11,9 @@ int FUN_0021CA30(){
   // 0x0021ca50: addiu $a1, $s0, 32
   // 0x0021ca54: jal 0x00152070
   // 0x0021ca58: nop
-  // 0x0021ca5c: unknown op=0x31 raw=0xc6020124
-  // 0x0021ca60: unknown op=0x11 raw=0x46020041
+  // 0x0021ca5c: lwc2 $vf2, 292($s0) // VU PS2
+  // 0x0021ca60: COP1 FPU 0x46020041 // hitung 3D
   // 0x0021ca64: lui $v1, 0x4049
   // 0x0021ca68: ori $v1, $v1, 0x0fdb
-  // 0x0021ca6c: unknown op=0x11 raw=0x44830000
+  // 0x0021ca6c: COP1 FPU 0x44830000 // hitung 3D
 }

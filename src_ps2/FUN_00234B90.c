@@ -12,7 +12,7 @@ int FUN_00234B90(){
   // 0x00234bb4: andi $v0, $v0, 0x8000
   // 0x00234bb8: beq $v0, $zero, -> 0x00234be8
   // 0x00234bbc: nop
-  // 0x00234bc0: unknown op=0x25 raw=0x94660002
+  // 0x00234bc0: lhu $a2, 2($v1)
   // 0x00234bc4: daddu $a1, $zero, $zero // 64-bit PS2
   // 0x00234bc8: jal 0x0023bf20
   // 0x00234bcc: nop

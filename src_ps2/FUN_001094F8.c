@@ -13,7 +13,7 @@ int FUN_001094F8(){
   // 0x00109520: ori $v0, $v0, 0xffff
   // 0x00109524: daddu $t3, $zero, $zero // 64-bit PS2
   // 0x00109528: lw $t8, 2064($s0)
-  // 0x0010952c: unknown op=0x00 raw=0x00822024
-  // 0x00109530: unknown op=0x00 raw=0x03051818
+  // 0x0010952c: and $a0, $a0, $v0
+  // 0x00109530: mult $t8, $a1
   // 0x00109534: addu $a1, $v1, $s0
 }

@@ -12,7 +12,7 @@ int FUN_0028CB40(){
   // 0x0028cb64: nop
   // 0x0028cb68: lw $a0, 160($s0)
   // 0x0028cb6c: addiu $v1, $zero, -65
-  // 0x0028cb70: unknown op=0x00 raw=0x00831824
+  // 0x0028cb70: and $v1, $a0, $v1
   // 0x0028cb74: sw $v1, 160($s0)
   // 0x0028cb78: ld $ra, 16($sp) // PS2 64-bit Load Doubleword
   // 0x0028cb7c: lq $s0, 0($sp) // PS2 128-bit

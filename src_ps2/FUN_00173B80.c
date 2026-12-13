@@ -10,7 +10,7 @@ int FUN_00173B80(){
   // 0x00173b9c: sw $zero, 0($v1)
   // 0x00173ba0: addiu $a1, $a1, 1
   // 0x00173ba4: nop
-  // 0x00173ba8: unknown op=0x0a raw=0x28a30004
+  // 0x00173ba8: slti $v1, $a1, 4
   // 0x00173bac: bne $v1, $zero, -> 0x00173b8c
   // 0x00173bb0: nop
   // 0x00173bb4: lui $at, 0x0050

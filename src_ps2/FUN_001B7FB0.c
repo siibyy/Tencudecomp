@@ -15,5 +15,5 @@ int FUN_001B7FB0(){
   // 0x001b7fe0: beq $v0, $zero, -> 0x001b7ff8
   // 0x001b7fe4: nop
   // 0x001b7fe8: addiu $v1, $zero, 17
-  // 0x001b7fec: unknown op=0x28 raw=0xa043001a
+  // 0x001b7fec: sb $v1, 26($v0)
 }

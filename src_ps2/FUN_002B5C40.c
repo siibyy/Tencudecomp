@@ -12,8 +12,4 @@ int FUN_002B5C40(){
   // 0x002b5c64: beq $zero, $zero, -> 0x002b5d30
   // 0x002b5c68: nop
   // 0x002b5c6c: lw $v0, -27904($gp)
-  // 0x002b5c70: unknown op=0x00 raw=0x02021023
-  // 0x002b5c74: unknown op=0x00 raw=0x00028903
-  // 0x002b5c78: bgez $v0, -> 0x002b5c88
-  // 0x002b5c7c: nop
-}
+  // 0x002b5c70: subu $v0, $s0, $v0

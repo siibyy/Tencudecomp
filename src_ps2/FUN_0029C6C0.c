@@ -6,8 +6,8 @@ int FUN_0029C6C0(){
   // 0x0029c6cc: lw $v0, 160($a0)
   // 0x0029c6d0: ori $v0, $v0, 0x0020
   // 0x0029c6d4: sw $v0, 160($a0)
-  // 0x0029c6d8: unknown op=0x25 raw=0x94a20320
-  // 0x0029c6dc: unknown op=0x29 raw=0xa48200b4
+  // 0x0029c6d8: lhu $v0, 800($a1)
+  // 0x0029c6dc: sh $v0, 180($a0)
   // 0x0029c6e0: beq $a3, $zero, -> 0x0029c6f8
   // 0x0029c6e4: nop
   // 0x0029c6e8: lui $a1, 0x002a

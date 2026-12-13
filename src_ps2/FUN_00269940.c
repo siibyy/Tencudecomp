@@ -14,6 +14,6 @@ int FUN_00269940(){
   // 0x0026996c: VU/COP2 0x7c890030
   // 0x00269970: beq $a1, $zero, -> 0x00269b4c
   // 0x00269974: nop
-  // 0x00269978: unknown op=0x25 raw=0x94a3016a
-  // 0x0026997c: unknown op=0x00 raw=0x0066082a
+  // 0x00269978: lhu $v1, 362($a1)
+  // 0x0026997c: slt $at, $v1, $a2 // 1 kalau rs < rt
 }

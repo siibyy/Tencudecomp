@@ -8,7 +8,7 @@ int FUN_0024F270(){
   // 0x0024f284: nop
   // 0x0024f288: beq $zero, $zero, -> 0x0024f354
   // 0x0024f28c: nop
-  // 0x0024f290: unknown op=0x21 raw=0x87839004
+  // 0x0024f290: lh $v1, -28668($gp)
   // 0x0024f294: bne $v1, $zero, -> 0x0024f2b4
   // 0x0024f298: nop
   // 0x0024f29c: lui $v0, 0x0025

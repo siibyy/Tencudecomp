@@ -13,7 +13,7 @@ int FUN_00173F10(){
   // 0x00173f38: nop
   // 0x00173f3c: nop
   // 0x00173f40: addiu $v1, $zero, 5118
-  // 0x00173f44: unknown op=0x25 raw=0x97828dd0
-  // 0x00173f48: unknown op=0x00 raw=0x00621023
-  // 0x00173f4c: unknown op=0x0a raw=0x28410005
+  // 0x00173f44: lhu $v0, -29232($gp)
+  // 0x00173f48: subu $v0, $v1, $v0
+  // 0x00173f4c: slti $at, $v0, 5
 }

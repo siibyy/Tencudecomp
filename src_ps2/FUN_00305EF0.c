@@ -1,9 +1,9 @@
 // Tenchu Wrath of Heaven PS2 - FUN_00305EF0 size 64
 int FUN_00305EF0(){
-  // 0x00305ef0: unknown op=0x31 raw=0xc4a00000
-  // 0x00305ef4: unknown op=0x31 raw=0xc4a30004
-  // 0x00305ef8: unknown op=0x31 raw=0xc4a10008
-  // 0x00305efc: unknown op=0x21 raw=0x87829004
+  // 0x00305ef0: lwc2 $vf0, 0($a1) // VU PS2
+  // 0x00305ef4: lwc2 $vf3, 4($a1) // VU PS2
+  // 0x00305ef8: lwc2 $vf1, 8($a1) // VU PS2
+  // 0x00305efc: lh $v0, -28668($gp)
   // 0x00305f00: beq $a0, $v0, -> 0x00305f14
   // 0x00305f04: nop
   // 0x00305f08: addiu $v0, $zero, -1

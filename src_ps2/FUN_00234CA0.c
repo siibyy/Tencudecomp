@@ -2,14 +2,14 @@
 int FUN_00234CA0(){
   // 0x00234ca0: srl $v1, $a1, 8
   // 0x00234ca4: andi $v1, $v1, 0x0007
-  // 0x00234ca8: unknown op=0x28 raw=0xa0830388
+  // 0x00234ca8: sb $v1, 904($a0)
   // 0x00234cac: jr $ra
   // 0x00234cb0: nop
   // 0x00234cb4: nop
   // 0x00234cb8: nop
   // 0x00234cbc: nop
-  // 0x00234cc0: unknown op=0x00 raw=0x00801026
-  // 0x00234cc4: unknown op=0x0b raw=0x2c420001
+  // 0x00234cc0: xor $v0, $a0, $zero
+  // 0x00234cc4: sltiu $v0, $v0, 1
   // 0x00234cc8: jr $ra
   // 0x00234ccc: nop
   // 0x00234cd0: lw $v1, 800($a0)

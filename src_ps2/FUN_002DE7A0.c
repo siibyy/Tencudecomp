@@ -10,7 +10,7 @@ int FUN_002DE7A0(){
   // 0x002de7bc: sw $zero, 28($a0)
   // 0x002de7c0: lw $v0, -28760($gp)
   // 0x002de7c4: addu $v0, $v0, $a1
-  // 0x002de7c8: unknown op=0x24 raw=0x9042017c
+  // 0x002de7c8: lbu $v0, 380($v0)
   // 0x002de7cc: andi $s0, $v0, 0x0003
   // 0x002de7d0: lw $v0, -28736($gp)
   // 0x002de7d4: andi $v0, $v0, 0x8000

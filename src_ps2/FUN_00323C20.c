@@ -11,7 +11,7 @@ int FUN_00323C20(){
   // 0x00323c40: addiu $s0, $zero, 8
   // 0x00323c44: lw $v1, 32($a0)
   // 0x00323c48: addu $v1, $a2, $v1
-  // 0x00323c4c: unknown op=0x24 raw=0x9065017c
+  // 0x00323c4c: lbu $a1, 380($v1)
   // 0x00323c50: addiu $v1, $zero, 2
   // 0x00323c54: bne $a1, $v1, -> 0x00323c60
   // 0x00323c58: nop

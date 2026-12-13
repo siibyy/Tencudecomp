@@ -11,7 +11,7 @@ int FUN_00158C40(){
   // 0x00158c60: jal 0x002097d0
   // 0x00158c64: nop
   // 0x00158c68: addiu $s0, $s0, 1
-  // 0x00158c6c: unknown op=0x0a raw=0x2a020002
+  // 0x00158c6c: slti $v0, $s0, 2
   // 0x00158c70: bne $v0, $zero, -> 0x00158c58
   // 0x00158c74: nop
   // 0x00158c78: addiu $v0, $zero, 1

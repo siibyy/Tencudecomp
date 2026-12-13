@@ -13,7 +13,3 @@ int FUN_002B7BE0(){
   // 0x002b7c08: ori $t1, $t0, 0x0013
   // 0x002b7c0c: lw $t0, -27984($gp)
   // 0x002b7c10: or $t0, $t1, $t0
-  // 0x002b7c14: unknown op=0x00 raw=0x0008403c
-  // 0x002b7c18: unknown op=0x00 raw=0x0008403e
-  // 0x002b7c1c: sd $t0, 16($a0) // PS2 64-bit Store Doubleword
-}

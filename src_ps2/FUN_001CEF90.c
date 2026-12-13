@@ -14,6 +14,6 @@ int FUN_001CEF90(){
   // 0x001cefbc: nop
   // 0x001cefc0: sll $v0, $s0, 1
   // 0x001cefc4: addu $v0, $v0, $s2
-  // 0x001cefc8: unknown op=0x21 raw=0x84430b7c
+  // 0x001cefc8: lh $v1, 2940($v0)
   // 0x001cefcc: addiu $v0, $zero, 1
 }

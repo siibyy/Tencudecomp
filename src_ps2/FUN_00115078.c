@@ -14,6 +14,6 @@ int FUN_00115078(){
   // 0x001150a4: daddu $t3, $v0, $zero // 64-bit PS2
   // 0x001150a8: addiu $v1, $t2, -12864
   // 0x001150ac: sw $s0, 20($v1)
-  // 0x001150b0: unknown op=0x20 raw=0x82220000
+  // 0x001150b0: lb $v0, 0($s1)
   // 0x001150b4: beq $v0, $zero, -> 0x001150e8
 }

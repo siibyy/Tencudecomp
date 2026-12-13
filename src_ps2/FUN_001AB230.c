@@ -4,7 +4,7 @@ int FUN_001AB230(){
   // 0x001ab234: sll $a0, $a0, 1
   // 0x001ab238: addiu $v1, $gp, -32040
   // 0x001ab23c: addu $v1, $v1, $a0
-  // 0x001ab240: unknown op=0x29 raw=0xa4650000
+  // 0x001ab240: sh $a1, 0($v1)
   // 0x001ab244: jr $ra
   // 0x001ab248: nop
   // 0x001ab24c: nop

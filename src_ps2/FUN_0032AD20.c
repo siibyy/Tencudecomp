@@ -11,7 +11,7 @@ int FUN_0032AD20(){
   // 0x0032ad40: daddu $s3, $a1, $zero // 64-bit PS2
   // 0x0032ad44: daddu $s2, $a2, $zero // 64-bit PS2
   // 0x0032ad48: addiu $s1, $zero, 1
-  // 0x0032ad4c: unknown op=0x21 raw=0x84a30050
+  // 0x0032ad4c: lh $v1, 80($a1)
   // 0x0032ad50: beq $v1, $zero, -> 0x0032af80
   // 0x0032ad54: nop
   // 0x0032ad58: lw $a0, -28464($gp)

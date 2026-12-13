@@ -12,8 +12,8 @@ int FUN_002DEDB0(){
   // 0x002dedd4: jal 0x002e50a0
   // 0x002dedd8: nop
   // 0x002deddc: daddu $s0, $v0, $zero // 64-bit PS2
-  // 0x002dede0: unknown op=0x29 raw=0xa4520010
-  // 0x002dede4: unknown op=0x29 raw=0xa4510012
+  // 0x002dede0: sh $s2, 16($v0)
+  // 0x002dede4: sh $s1, 18($v0)
   // 0x002dede8: sw $zero, 28($v0)
-  // 0x002dedec: unknown op=0x21 raw=0x84440010
+  // 0x002dedec: lh $a0, 16($v0)
 }

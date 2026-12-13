@@ -11,9 +11,9 @@ int FUN_002E6D70(){
   // 0x002e6d90: nop
   // 0x002e6d94: nop
   // 0x002e6d98: sll $v1, $a3, 2
-  // 0x002e6d9c: unknown op=0x11 raw=0x44830000
+  // 0x002e6d9c: COP1 FPU 0x44830000 // hitung 3D
   // 0x002e6da0: nop
-  // 0x002e6da4: unknown op=0x11 raw=0x46800320
+  // 0x002e6da4: COP1 FPU 0x46800320 // hitung 3D
   // 0x002e6da8: sll $v1, $t0, 2
-  // 0x002e6dac: unknown op=0x11 raw=0x44830000
+  // 0x002e6dac: COP1 FPU 0x44830000 // hitung 3D
 }

@@ -8,7 +8,7 @@ int FUN_0023F770(){
   // 0x0023f784: lui $v1, 0x0067
   // 0x0023f788: addiu $v1, $v1, -640
   // 0x0023f78c: addu $v1, $v1, $a0
-  // 0x0023f790: unknown op=0x29 raw=0xa4650000
+  // 0x0023f790: sh $a1, 0($v1)
   // 0x0023f794: sll $a0, $a2, 2
   // 0x0023f798: lui $v1, 0x0067
   // 0x0023f79c: addiu $v1, $v1, -768

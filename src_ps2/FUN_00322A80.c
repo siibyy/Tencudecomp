@@ -11,7 +11,7 @@ int FUN_00322A80(){
   // 0x00322aa0: nop
   // 0x00322aa4: sll $v0, $v1, 1
   // 0x00322aa8: addu $v0, $v0, $t0
-  // 0x00322aac: unknown op=0x21 raw=0x84423cc0
+  // 0x00322aac: lh $v0, 15552($v0)
   // 0x00322ab0: beq $v0, $zero, -> 0x00322acc
   // 0x00322ab4: nop
   // 0x00322ab8: addiu $v1, $v1, 1

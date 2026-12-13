@@ -11,9 +11,3 @@ int FUN_001004F0(){
   // 0x00100510: sd $s3, 64($sp) // PS2 64-bit Store Doubleword
   // 0x00100514: sll $t1, $t1, 16
   // 0x00100518: sd $s2, 48($sp) // PS2 64-bit Store Doubleword
-  // 0x0010051c: unknown op=0x00 raw=0x0005b403
-  // 0x00100520: sd $s0, 16($sp) // PS2 64-bit Store Doubleword
-  // 0x00100524: unknown op=0x00 raw=0x00079403
-  // 0x00100528: sd $s1, 32($sp) // PS2 64-bit Store Doubleword
-  // 0x0010052c: unknown op=0x00 raw=0x00068403
-}

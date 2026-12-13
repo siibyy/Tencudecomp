@@ -13,7 +13,7 @@ int FUN_002A4A00(){
   // 0x002a4a28: lui $v0, 0x0164
   // 0x002a4a2c: addiu $v0, $v0, -23552
   // 0x002a4a30: addu $a2, $v0, $v1
-  // 0x002a4a34: unknown op=0x29 raw=0xa4c00000
+  // 0x002a4a34: sh $zero, 0($a2)
   // 0x002a4a38: lw $v0, 808($a1)
-  // 0x002a4a3c: unknown op=0x24 raw=0x90430000
+  // 0x002a4a3c: lbu $v1, 0($v0)
 }

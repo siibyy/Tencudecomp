@@ -14,6 +14,3 @@ int FUN_002B7D40(){
   // 0x002b7d6c: ori $t2, $t1, 0x0013
   // 0x002b7d70: lw $t1, -27984($gp)
   // 0x002b7d74: or $t1, $t2, $t1
-  // 0x002b7d78: unknown op=0x00 raw=0x0009483c
-  // 0x002b7d7c: unknown op=0x00 raw=0x0009483e
-}

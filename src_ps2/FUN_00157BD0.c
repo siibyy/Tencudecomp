@@ -3,7 +3,7 @@ int FUN_00157BD0(){
   // 0x00157bd0: lw $v1, -29280($gp)
   // 0x00157bd4: beq $v1, $zero, -> 0x00157be0
   // 0x00157bd8: nop
-  // 0x00157bdc: unknown op=0x29 raw=0xa4600048
+  // 0x00157bdc: sh $zero, 72($v1)
   // 0x00157be0: jr $ra
   // 0x00157be4: nop
   // 0x00157be8: nop

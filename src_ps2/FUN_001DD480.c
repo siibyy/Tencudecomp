@@ -14,6 +14,6 @@ int FUN_001DD480(){
   // 0x001dd4ac: sll $v1, $s1, 1
   // 0x001dd4b0: addu $v1, $v1, $s0
   // 0x001dd4b4: addiu $s3, $v1, 420
-  // 0x001dd4b8: unknown op=0x21 raw=0x846401a4
+  // 0x001dd4b8: lh $a0, 420($v1)
   // 0x001dd4bc: addiu $v1, $zero, 1
 }

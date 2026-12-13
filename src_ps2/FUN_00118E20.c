@@ -10,7 +10,7 @@ int FUN_00118E20(){
   // 0x00118e3c: addiu $s2, $s1, -11456
   // 0x00118e40: jal 0x001187d8
   // 0x00118e44: addiu $a0, $zero, 34
-  // 0x00118e48: unknown op=0x15 raw=0x54400003
+  // 0x00118e48: bnel $v0, $zero, -> 0x00118e58
   // 0x00118e4c: sw $s0, -11456($s1)
   // 0x00118e50: beq $zero, $zero, -> 0x00118ecc
   // 0x00118e54: daddu $v0, $zero, $zero // 64-bit PS2

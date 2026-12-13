@@ -14,6 +14,6 @@ int FUN_0020DFC0(){
   // 0x0020dfec: sw $v0, -1504($at)
   // 0x0020dff0: lui $at, 0x003b
   // 0x0020dff4: sw $s0, -1492($at)
-  // 0x0020dff8: unknown op=0x21 raw=0x8462000e
+  // 0x0020dff8: lh $v0, 14($v1)
   // 0x0020dffc: lui $at, 0x003b
 }

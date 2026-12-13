@@ -9,8 +9,8 @@ int FUN_001C91A0(){
   // 0x001c91b8: nop
   // 0x001c91bc: bne $v0, $zero, -> 0x001c9248
   // 0x001c91c0: nop
-  // 0x001c91c4: unknown op=0x21 raw=0x87839004
-  // 0x001c91c8: unknown op=0x0b raw=0x2c610011
+  // 0x001c91c4: lh $v1, -28668($gp)
+  // 0x001c91c8: sltiu $at, $v1, 17
   // 0x001c91cc: beq $at, $zero, -> 0x001c9248
   // 0x001c91d0: nop
   // 0x001c91d4: lui $a0, 0x0047

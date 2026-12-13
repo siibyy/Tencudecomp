@@ -10,10 +10,10 @@ int FUN_001D7220(){
   // 0x001d723c: addiu $v1, $sp, 192
   // 0x001d7240: lq $t0, 48($v0) // PS2 128-bit
   // 0x001d7244: VU/COP2 0x7c680000
-  // 0x001d7248: unknown op=0x31 raw=0xc7a100c4
+  // 0x001d7248: lwc2 $vf1, 196($sp) // VU PS2
   // 0x001d724c: lui $v0, 0x4220
-  // 0x001d7250: unknown op=0x11 raw=0x44820000
+  // 0x001d7250: COP1 FPU 0x44820000 // hitung 3D
   // 0x001d7254: nop
-  // 0x001d7258: unknown op=0x11 raw=0x46000801
-  // 0x001d725c: unknown op=0x39 raw=0xe7a000c4
+  // 0x001d7258: COP1 FPU 0x46000801 // hitung 3D
+  // 0x001d725c: swc1 $f0, 196($sp) // FPU float
 }

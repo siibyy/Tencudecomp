@@ -8,7 +8,7 @@ int FUN_0035B880(){
   // 0x0035b894: andi $v1, $v1, 0x0001
   // 0x0035b898: bne $v1, $zero, -> 0x0035b8ac
   // 0x0035b89c: nop
-  // 0x0035b8a0: unknown op=0x24 raw=0x92030061
+  // 0x0035b8a0: lbu $v1, 97($s0)
   // 0x0035b8a4: bne $v1, $zero, -> 0x0035b8c0
   // 0x0035b8a8: nop
   // 0x0035b8ac: daddu $a0, $s0, $zero // 64-bit PS2
