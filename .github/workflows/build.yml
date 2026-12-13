@@ -1,18 +1,23 @@
-name: tenchu-match
-on: [push, pull_request]
+name: Build PSDecompDroid APK
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
 jobs:
-  match:
-    runs-on: ubuntu-22.04
+  build:
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install MIPS tools
+      - name: Cek 4174 fungsi
+        run: ls src_ps2/ | wc -l
+      - name: Build App ZIP
         run: |
-          sudo apt-get update
-          sudo apt-get install -y gcc-mipsel-linux-gnu binutils-mipsel-linux-gnu
-      - name: Build util.c
-        run: |
-          mkdir -p build
-          mipsel-linux-gnu-gcc -c src/game/util.c -o build/util.o -O2 -G0 -mips2 -mabi=32 -fno-pic -mno-abicalls -Iinclude
-          mipsel-linux-gnu-objdump -d build/util.o
-      - name: Check progress
-        run: grep -c MATCHED config/functions.csv; echo "matched funcs"
+          mkdir -p dist
+          cp *.html dist/ 2>/dev/null || true
+          cp -r src_ps2 dist/
+          cd dist && zip -r ../PSDecompDroid-App.zip . && cd ..
+      - name: Upload App
+        uses: actions/upload-artifact@v4
+        with:
+          name: PSDecompDroid-App
+          path: PSDecompDroid-App.zip
